@@ -1,36 +1,39 @@
-<section id="method-overview" style="background:#ffffff;color:#1a1a1a;font-family:Arial, Helvetica, sans-serif;padding:88px 112px 140px;display:flex;flex-direction:column;gap:28px">
+<section id="method-overview" style="background:#ffffff;color:#1a1a1a;font-family:Arial, Helvetica, sans-serif;padding:88px 112px 140px;display:flex;flex-direction:column;gap:12px">
 <h2 style="font-size:52px;font-weight:700;line-height:1.15">Research Methodology: Overview</h2>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:20px">
-<div style="display:flex;flex-direction:column;gap:16px;padding:24px;border:3px solid #1a1a1a">
-<p style="font-size:24px;color:#4a4a4a">Phase 1 · RO1</p>
-<h3 style="font-size:28px;font-weight:700;line-height:1.2">Investigate information loss</h3>
-<p style="font-size:24px;line-height:1.3"><b>Data:</b> Pulsewatch (PPG, window labels); Icentia11k (ECG beat labels)</p>
-<p style="font-size:24px;line-height:1.3"><b>Analyses:</b> waveform vs interval model; filter threshold sweep; premature vs PAC-only count</p>
-<p style="font-size:24px;line-height:1.3"><b>Outputs:</b> morphology loss; share of ectopic beats filtered; count bias by burden</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+<div style="display:flex;flex-direction:column;gap:5px;padding:12px 20px;border:3px solid #1a1a1a">
+<h3 style="font-size:24px;font-weight:700;line-height:1.2">Phase 1 · RO1 · Investigate information loss</h3>
+<p style="font-size:22px;line-height:1.28"><b>Question:</b> what is lost between the PPG waveform and filtered beat intervals?</p>
+<p style="font-size:22px;line-height:1.28"><b>Data:</b> Pulsewatch (wrist PPG, rhythm label per 30-s window); Icentia11k (ECG, label on every beat).</p>
+<p style="font-size:22px;line-height:1.28"><b>Analyses:</b> the same recordings classified from the waveform and from intervals alone; cleaning filters applied across thresholds; all premature beats counted against PACs only.</p>
+<p style="font-size:22px;line-height:1.28"><b>Outputs:</b> morphology loss (accuracy lost without pulse shape); share of ectopic beats the filters delete; count bias (error from non-atrial beats) by ectopy burden.</p>
+<p style="font-size:22px;line-height:1.28;color:#9b1c1c"><b>Hands on:</b> loss rates that justify keeping flagged beats as model input.</p>
 </div>
-<div style="display:flex;flex-direction:column;gap:16px;padding:24px;border:3px solid #1a1a1a">
-<p style="font-size:24px;color:#4a4a4a">Phase 2 · RO2</p>
-<h3 style="font-size:28px;font-weight:700;line-height:1.2">Develop two-scale ST-GNN</h3>
-<p style="font-size:24px;line-height:1.3"><b>Model:</b> beat-graph per window; epoch-graph over the day; flag as input; frozen retention correction; coverage gate</p>
-<p style="font-size:24px;line-height:1.3"><b>Compared with:</b> classical, rule-based and sequence baselines; ablations (remove a part, retest)</p>
-<p style="font-size:24px;line-height:1.3"><b>Outputs:</b> daily-rate error; bias and limits of agreement</p>
+<div style="display:flex;flex-direction:column;gap:5px;padding:12px 20px;border:3px solid #1a1a1a">
+<h3 style="font-size:24px;font-weight:700;line-height:1.2">Phase 2 · RO2 · Develop two-scale ST-GNN</h3>
+<p style="font-size:22px;line-height:1.28"><b>Question:</b> can a model estimate the daily ectopy rate from intervals and their quality flags?</p>
+<p style="font-size:22px;line-height:1.28"><b>Model:</b> a beat-graph links beats within each window; an epoch-graph links windows across the day. The flag is an input, a frozen retention correction adjusts for beats lost silently, and a coverage gate withholds thin days.</p>
+<p style="font-size:22px;line-height:1.28"><b>Compared with:</b> classical, rule-based and sequence baselines; ablations (remove a part, retest).</p>
+<p style="font-size:22px;line-height:1.28"><b>Outputs:</b> error of the daily rate against ECG labels; bias and limits of agreement (systematic error and its spread).</p>
+<p style="font-size:22px;line-height:1.28;color:#9b1c1c"><b>Hands on:</b> a frozen model (fixed before testing) for Phase 4.</p>
 </div>
-<div style="display:flex;flex-direction:column;gap:16px;padding:24px;border:3px solid #1a1a1a">
-<p style="font-size:24px;color:#4a4a4a">Phase 3 · RO3</p>
-<h3 style="font-size:28px;font-weight:700;line-height:1.2">Evaluate deployability</h3>
-<p style="font-size:24px;line-height:1.3"><b>Cohort:</b> ischaemic stroke or TIA; 7-day continuous wear; recruit about 40, analyse ≥34</p>
-<p style="font-size:24px;line-height:1.3"><b>Measures:</b> yield; computability; day-to-day stability; activity; ESVEA proportion</p>
-<p style="font-size:24px;line-height:1.3"><b>Outputs:</b> feasibility against progression criteria; abstention rate (days left unreported)</p>
+<div style="display:flex;flex-direction:column;gap:5px;padding:12px 20px;border:3px solid #1a1a1a">
+<h3 style="font-size:24px;font-weight:700;line-height:1.2">Phase 3 · RO3 · Construct and evaluate the dataset</h3>
+<p style="font-size:22px;line-height:1.28"><b>Question:</b> do post-stroke survivors yield enough usable watch data over 7 days?</p>
+<p style="font-size:22px;line-height:1.28"><b>Cohort:</b> adults after ischaemic stroke or TIA; 7 days of continuous wear; recruit about 40 to analyse ≥34.</p>
+<p style="font-size:22px;line-height:1.28"><b>Measures:</b> yield (analysable hours per day); computability (days with a computable rate); day-to-day stability; change with activity; ESVEA proportion.</p>
+<p style="font-size:22px;line-height:1.28"><b>Outputs:</b> a post-stroke beat-interval dataset; feasibility judged against pre-set progression criteria and published wear benchmarks; abstention rate (days left unreported).</p>
+<p style="font-size:22px;line-height:1.28;color:#9b1c1c"><b>Hands on:</b> the cohort dataset and real coverage patterns for Phase 4.</p>
 </div>
-<div style="display:flex;flex-direction:column;gap:16px;padding:24px;border:3px solid #1a1a1a">
-<p style="font-size:24px;color:#4a4a4a">Phase 4 · RO4</p>
-<h3 style="font-size:28px;font-weight:700;line-height:1.2">Substitute and validate</h3>
-<p style="font-size:24px;line-height:1.3"><b>4a:</b> held-out (unseen during development) Icentia11k patients degraded to smartwatch-like intervals; validated against ECG labels</p>
-<p style="font-size:24px;line-height:1.3"><b>4b:</b> cohort; wearable vs score-based selections</p>
-<p style="font-size:24px;line-height:1.3"><b>Outputs:</b> reclassification rate; agreement and composition</p>
+<div style="display:flex;flex-direction:column;gap:5px;padding:12px 20px;border:3px solid #1a1a1a">
+<h3 style="font-size:24px;font-weight:700;line-height:1.2">Phase 4 · RO4 · Substitute and validate</h3>
+<p style="font-size:22px;line-height:1.28"><b>Question:</b> does the watch estimate change who is classed as ESVEA, and how do its selections compare with scores?</p>
+<p style="font-size:22px;line-height:1.28"><b>4a, Icentia11k:</b> held-out patients (unseen during development) are degraded to smartwatch-like intervals, re-estimated, and checked against ECG labels.</p>
+<p style="font-size:22px;line-height:1.28"><b>4b, cohort:</b> patients selected by the wearable are compared with those selected by clinical risk scores.</p>
+<p style="font-size:22px;line-height:1.28"><b>Outputs:</b> reclassification rate (share whose ESVEA status changes); agreement between selections, and the profile of patients they disagree on.</p>
 </div>
 </div>
-<p style="font-size:24px;line-height:1.3;color:#3a3a3a">Design: three retrospective secondary-data analyses (RO1, RO2, RO4a) and one prospective observational cohort (RO3, RO4b).</p>
+<p style="font-size:22px;line-height:1.28;color:#3a3a3a">Design: three retrospective secondary-data analyses (RO1, RO2, RO4a), where ECG truth exists, and one prospective observational cohort (RO3, RO4b), where it does not.</p>
 <p style="position:absolute;right:112px;bottom:56px;width:200px;text-align:right;font-size:24px;color:#6b6b6b">12</p>
-<aside>Backup: Appendix D4 (what each source brings; why the order is fixed). About 1 minute. Four phases in order, each feeding the next: RO1 measures the loss, RO2 builds the estimator, RO3 tests delivery in patients, RO4 asks whether it changes classification. RO4 now has a retrospective arm (4a) with ECG truth, and a prospective descriptive arm (4b).</aside>
+<aside>Backup: Appendix D4 (what each source brings; why the order is fixed). About 1 minute. Read each card as question, method, output, and what it hands on (in red). Four phases in order, each feeding the next: RO1 measures the loss, RO2 builds the estimator, RO3 builds the cohort dataset and tests delivery in patients, RO4 asks whether it changes classification. RO4 now has a retrospective arm (4a) with ECG truth, and a prospective descriptive arm (4b).</aside>
 </section>
