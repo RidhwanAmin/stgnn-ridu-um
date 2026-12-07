@@ -23,3 +23,5 @@ Copy of all 56 slides and the `deck.json` index of the Claude Slides deck https:
 The four references removed from the proposal (Kapsecker, Montanaro, Ye, Abedi) were never on the slides.
 
 Speaker notes on `ro2`, `app-eq`, `app-b3` (E1) and `preliminary` (E11) carry a "Pending supervisor reconfirmation" line. Remove it once supervisors confirm (see `proposal/SUPERVISOR_RECONFIRMATION_E1_E11.md`). The deck is shared with anyone with the link, and speaker notes are visible to anyone who opens it.
+
+The architecture image on `ro2` uses a different asset id on each deck link: `/_blob/3429b8e21a1d1c08f7492b962faa8857` on the revised copy (this repo copy) and `/_blob/74d64a6b246c2a7b59dbfa8fde082517` on the original link. Swap the id when publishing `ro2.html` to the original.
