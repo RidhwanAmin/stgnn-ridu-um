@@ -33,16 +33,18 @@ To our knowledge, no available dataset holds device-reported beat intervals with
 
 ## How RO3 is evaluated
 
-The cohort has no concurrent ECG, so no model can be scored against a reference in RO3. The dataset is instead:
+The cohort has no concurrent ECG, so accuracy cannot be scored in RO3. The dataset is evaluated in three ways:
 
 1. judged against pre-specified traffic-light progression criteria: the proportion of participants with at least 3 valid days, red at 50% or below, amber 51 to 74%, green 75% or above (Lewis et al., 2021); and
 2. described beside published figures: watch worn on 21.2 of 30 days after stroke (Ding et al., 2023), 71.5% analysable smartwatch PPG over 24 hours (Merschel & Reinhardt, 2022), and ESVEA in 25.3% of a stroke cohort (Haeusler et al., 2025; plausibility check only).
 
-Model benchmarking remains in RO2 (classical, rule-based and sequence baselines, with ablations) and in the first part of RO4 (against ECG labels).
+3. used to benchmark models: the frozen RO2 estimator is run on the dataset beside the best non-graph baseline from RO2 and a naive estimator that deletes flagged beats and scales the remainder to 24 hours. The models are compared on the share of days with a reportable estimate, day-to-day stability (ICC(2,1)) and agreement in ESVEA class (Cohen's κ).
+
+This compares reliability, not accuracy. Accuracy benchmarking remains in RO2 (classical, rule-based and sequence baselines, with ablations) and in the first part of RO4 (against ECG labels).
 
 ## One point to confirm
 
-If "benchmarking model" in comment 2 means a comparison model inside RO3 itself, that would need a reference signal the cohort does not have. Please confirm that criteria and published figures are acceptable for RO3, or advise what comparison is expected.
+Benchmark models in RO3 can be compared on reliability only, because the cohort has no reference count. Please confirm this is the comparison intended in comment 2.
 
 ## Also stated, for transparency
 
