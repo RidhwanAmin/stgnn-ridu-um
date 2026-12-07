@@ -14,7 +14,7 @@ function runs(text, base = {}) {
 const lines = fs.readFileSync("qa.txt", "utf8").split("\n");
 const c = [];
 c.push(new Paragraph({ spacing: { after: 240 }, children: [new TextRun({ text: "Proposal Defence: Likely Questions and Answers", bold: true, size: pt(24), font: FONT })] }));
-c.push(new Paragraph({ spacing: { after: 360 }, children: [new TextRun({ text: "About 10 minutes of questions · 20 questions in four tiers · answers 30 to 50 seconds", size: pt(14), color: "555555", font: FONT })] }));
+c.push(new Paragraph({ spacing: { after: 360 }, children: [new TextRun({ text: "About 10 minutes of questions · 21 questions in four tiers · answers 30 to 50 seconds", size: pt(14), color: "555555", font: FONT })] }));
 c.push(new Paragraph({ spacing: { after: 200, line: 360 }, children: runs("Prepare **Tier 1** first: these five are almost certain. Bold marks the sentence to say first. Grey lines name the slide to open; they are not read aloud.", { size: pt(14) }) }));
 let firstTier = true, inItem = false;
 lines.forEach((l, i) => {

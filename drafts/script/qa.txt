@@ -21,65 +21,70 @@ It is a fair concern, and it is listed as a risk. **The simulation is likely opt
 > Show: slide 18; Appendix C4
 
 # Tier 2: likely
-## 6 | Why 7 days, and why 34 participants?
+## 6 | Only about 1 in 5 patients with ESVEA developed AF. Why build the study on ESVEA?
+That figure is exactly why the measurement should move to the smartwatch. ESVEA triples the chance of finding AF, **18.5% against 5.9%**, so it is a useful selector. But it is a selector, not a diagnosis: most patients flagged will not develop AF. **If the selection step itself uses a Holter, most of that scarce capacity is spent on patients who will never have AF.** A watch that the patient already wears after discharge makes the selection step cheap, so the Holter is kept for the patients who need it. And a watch can measure for seven days instead of one: one day of ECG detects only **44.6%** of ESVEA. That is why RO3 builds the first post-stroke smartwatch dataset, to test whether this measurement can actually be delivered.
+> Show: slide 2 and slide 3; slide 17
+> If pressed: the study does not need ESVEA to be perfect. It asks whether ESVEA can be measured from a smartwatch well enough to compare with ECG thresholds; whether watch-based selection improves AF yield needs a future outcome study.
+
+## 7 | Why 7 days, and why 34 participants?
 Seven days because sensitivity for a high daily PAC frequency rises from **76.6% on one day to 88.8% after seven**, which matches the Holter duration in MonDAFIS. The sample follows the traffic-light method for feasibility outcomes: testing against a red boundary of 50%, with an expected green of 75%, at 90% power and one-sided alpha of 0.05, needs **about 34 analysable participants**. Recruiting about 40 allows for withdrawal.
 > Show: slide 17
 
-## 7 | Why 480 beats per day as the primary ESVEA threshold, rather than 30 per hour?
+## 8 | Why 480 beats per day as the primary ESVEA threshold, rather than 30 per hour?
 **480 per day is the stroke-cohort criterion from MonDAFIS**, the threshold shown to select stroke patients for prolonged monitoring, and it is a daily quantity, which matches a daily estimate. Binici's 30 per hour is reported as a secondary threshold. Runs are reported separately, because filtering breaks runs apart. I match the definition before any comparison.
 > Show: slide 2; Appendix C3
 
-## 8 | How trustworthy are the Icentia11k labels?
+## 9 | How trustworthy are the Icentia11k labels?
 The beats are detected automatically, reviewed by technologists and approved by a senior technologist. **They are technologist-reviewed, not cardiologist-adjudicated, and I say so.** About 24% of beats are unclassifiable; they are excluded, with a sensitivity analysis. Its strength is scale: 11,000 patients with a label on every beat, which no PPG dataset offers.
 > Show: slide 13
 
-## 9 | Icentia11k segments have no clock time. How does the model learn a day?
+## 10 | Icentia11k segments have no clock time. How does the model learn a day?
 Correct, the segments are random samples of about 70 minutes, untimed. So the reference is a **patient-level rate times 24**, not a true day. For training, segments from the same patient are assembled into pseudo-days, so the epoch scale **learns to aggregate under gaps, not a time-of-day pattern**. Real order across days is tested on Pulsewatch windows, which carry local time.
 > Show: Appendix B4
 
-## 10 | Without the waveform, how do you tell a PAC from a PVC or motion artefact?
+## 11 | Without the waveform, how do you tell a PAC from a PVC or motion artefact?
 That is exactly what RO1 measures. The origin part compares a count of all premature beats with the PAC-only count, so **the bias from not seeing the P wave is quantified**, by burden. Motion artefact is separated using the quality flag together with the accelerometer.
 > Show: slide 14; Appendix D1
 
-## 11 | What if the Garmin does not log intervals for 24 hours?
+## 12 | What if the Garmin does not log intervals for 24 hours?
 The device has not been received yet, so this is a real risk. It is verified on non-participant wear **before the ethics submission**, which checks export, flags, gap encoding, 24-hour logging and 7-day battery. If the device, ethics or 24-hour logging is not secured by semester 4, **RO3 becomes a device-verification dataset and RO4b is deferred. RO1, RO2 and RO4a do not depend on the cohort**, so the main contributions survive.
 > Show: slide 22
 
 # Tier 3: possible
-## 12 | Your pilot AUROC is near 1.00. Is there leakage?
+## 13 | Your pilot AUROC is near 1.00. Is there leakage?
 **The splits are by subject, never by window**, so no subject appears in both training and test. Thresholds were fixed on validation subjects and not re-tuned. I would add two caveats myself: most cohorts have only one AF subject, and the design was iterated while viewing those holdouts, so they are not untouched. The important finding is the opposite of overconfidence: recall fell to 45% on MIMIC-III, so the threshold did not transfer.
 > Show: slide 19
 
-## 13 | The Pulsewatch pre-check did not pass. Does that weaken RO2?
+## 14 | The Pulsewatch pre-check did not pass. Does that weaken RO2?
 It weakens one input, and I report it plainly. The motion effect on beat retention was measurable, but **its level depended on which peak detector was used**, so no retention value is claimed. In RO2, retention is estimated with a detector sensitivity analysis before the model is frozen. The estimator still runs without it; the correction is tested by ablation.
 > Show: slide 21; Appendix D5
 
-## 14 | Why not measure net reclassification improvement or a clinical outcome?
+## 15 | Why not measure net reclassification improvement or a clinical outcome?
 Net reclassification improvement needs events and non-events. **At 34 participants, we would expect about 3 AF events**, which cannot support it. So RO4b is descriptive: agreement between the wearable and the clinical scores at equal monitoring capacity. The substitution question with real truth is answered in RO4a.
 > Show: slide 18
 
-## 15 | What if the ST-GNN performs no better than the baselines?
+## 16 | What if the ST-GNN performs no better than the baselines?
 Then H2 is rejected and **that is reported as a result**. The retention correction and coverage gate are evaluated on the best baseline instead, so they stand without the graph. RO1, RO3 and RO4a remain fully informative. The contribution was never the graph alone.
 > Show: slide 22
 
-## 16 | What about premature beats that produce no wrist pulse?
+## 17 | What about premature beats that produce no wrist pulse?
 That is pulse deficit: a very early beat may not fill the ventricle enough to give a pulse, so the watch sees one long interval. No reported beat stands in for it, so **the estimator cannot correct it. Instead, RO4a measures the bias it causes**, sweeping the threshold around 55% of the RR interval, because no PAC-specific rate has been published.
 > Show: slide 18
 
 # Tier 4: broader
-## 17 | What is the clinical value in Malaysia?
+## 18 | What is the clinical value in Malaysia?
 After stroke, finding AF changes treatment to an anticoagulant. Prolonged monitoring capacity in Malaysia sits mainly in tertiary centres. **A wearable step that helps decide who needs that monitoring**, without using Holter capacity, fits local practice. This study is the first step: it shows whether such an estimate can be made and delivered.
 > Show: slide 6
 
-## 18 | Can you finish by May 2029? What is most at risk?
+## 19 | Can you finish by May 2029? What is most at risk?
 The plan is on slide 23: RO1 in semesters 2 and 3, RO2 in 3 and 4, data collection from 4 to 6, and **thesis submission on 8 May 2029**. **The most at-risk part is RO3**, because it depends on the device, ethics and recruitment. That is why device verification starts now, and why the fallback keeps RO1, RO2 and RO4a independent of the cohort.
 > Show: slide 23 and slide 22
 
-## 19 | Ethics: what if a participant's watch shows something worrying?
+## 20 | Ethics: what if a participant's watch shows something worrying?
 Watch data are **not reviewed in real time**, and participants are told clearly that the study is not clinical monitoring. Any concerns go through usual care. Data are pseudonymised at collection, under PPUM medical research ethics approval, written consent and the PDPA 2010.
 > Show: slide 22; Appendix C5
 
-## 20 | What will you publish, and which paper comes first?
+## 21 | What will you publish, and which paper comes first?
 Three journal papers and one conference paper are planned. **The RO1 information-loss paper comes first, in semester 3**, together with a conference paper on the preliminary results. The RO2 model follows in semester 5, and the RO3 dataset and feasibility paper in semester 6. Universiti Malaya requires at least one accepted indexed publication before graduation, so the RO1 paper is the first target.
 > Show: slide 23
 
