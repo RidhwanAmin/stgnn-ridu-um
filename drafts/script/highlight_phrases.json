@@ -1,0 +1,141 @@
+{
+"2": [
+"25.3%",
+"3.3%",
+"18.5% vs 5.9%",
+"measurable in far more patients than AF"
+],
+"3": [
+"a limited resource, so it must be allocated",
+"Ectopy as selector:",
+"Clinical scores as the alternative:",
+"first-day sensitivity for ESVEA was 44.6%",
+"coverage (share of usable recording) is partial"
+],
+"4": [
+"every threshold was derived on Holter ECG",
+"have not been quantified",
+"Missing time is not random",
+"cannot currently be compared with ECG-derived thresholds"
+],
+"5": [
+"RO1: To investigate the information lost",
+"RO2: To develop and evaluate a two-scale beat-interval ST-GNN",
+"To construct a 7-day smartwatch beat-interval dataset",
+"Benchmark models:",
+"in ESVEA classification and patient selection"
+],
+"6": [
+"Selecting post-stroke survivors for prolonged rhythm monitoring",
+"Beat intervals and per-beat quality flags from a consumer smartwatch",
+"Concurrent Holter alongside the watch",
+"Selection without consuming Holter capacity",
+"A coverage gate (rule withholding thin days)"
+],
+"7": [
+"every ectopy measure needs a Holter",
+"none excellent on external validation",
+"unstable across cohorts"
+],
+"8": [
+"sensitivity 83%",
+"PAC and PVC merged; scores 30-s windows, not counts",
+"above 94% midnight to 6 AM",
+"Frequent PACs lowest about 6 AM, peak about 3 PM",
+"no study reports a smartwatch-derived daily PAC count"
+],
+"9": [
+"1. Measurement",
+"2. Delivery",
+"3. Method",
+"4. Utility",
+"found no smartwatch or PPG daily PAC count validated against ECG"
+],
+"10": [
+"Daily PAC count with its error against ECG",
+"The graph is a means, tested against baselines, not the claim."
+],
+"11": [
+"Clinical risk scores",
+"Atrial ectopy burden (ESVEA)",
+"Smartwatch beat intervals",
+"Two-scale ST-GNN: daily ectopy rate with observation model",
+"Condition (moderating construct):"
+],
+"12": [
+"Phase 1 · RO1 · Investigate information loss",
+"Phase 2 · RO2 · Develop two-scale ST-GNN",
+"Phase 3 · RO3 · Construct and evaluate the dataset",
+"Phase 4 · RO4 · Substitute and validate"
+],
+"13": [
+"ECG beat labels → reference ESVEA status",
+"MAE (mean absolute error)",
+"None (no concurrent ECG); judged against pre-set criteria",
+"about 24% are unclassifiable"
+],
+"14": [
+"Beat intervals discard the P wave",
+"1. Morphology",
+"2. Filtering",
+"3. Origin"
+],
+"15": [
+"Input (a):",
+"Beat scale (b, c):",
+"Epoch scale (c):",
+"Output (d):",
+"coverage gate withholds a day with too little data"
+],
+"16": [
+"1 · Watch output",
+"2 · Beat graph",
+"3 · Epoch graph",
+"4 · Beat probabilities",
+"5 · Daily estimate",
+"≥480 per day"
+],
+"17": [
+"7 days continuous wear",
+"Proportion of participants with ≥3 valid days",
+"Red ≤50% · Amber 51 to 74% · Green ≥75%",
+"Benchmark models:"
+],
+"18": [
+"RO4a · Substitution (Icentia11k)",
+"Flags and silent loss",
+"Pulse deficit",
+"RO4b · Selection (cohort)",
+"no outcome is collected"
+],
+"19": [
+"33 held-out subjects",
+"AUROC ≥ 0.995",
+"45% / 15%",
+"Ranking transferred; the operating point did not.",
+"Why it matters here:"
+],
+"20": [
+"About 7 times more PAC intervals removed than normal ones",
+"Loss depends on burden:",
+"67 of 298 (22.5%)"
+],
+"21": [
+"Flagged beats stay as model input",
+"scores are calibrated",
+"Not passed",
+"before the model is frozen"
+],
+"22": [
+"7-day wear not tolerated",
+"Fallback:",
+"Ethics:"
+],
+"23": [
+"the first decomposition of ectopy lost from waveform to filtered intervals",
+"the first coverage-aware estimator of daily atrial ectopy",
+"A post-stroke smartwatch beat-interval dataset",
+"How often a wearable estimate reclassifies ESVEA",
+"thesis submission 8 May 2029"
+]
+}

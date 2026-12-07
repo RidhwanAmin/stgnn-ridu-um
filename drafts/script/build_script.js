@@ -1,7 +1,7 @@
 const fs = require("fs");
 const {
   Document, Packer, Paragraph, TextRun, AlignmentType, Footer, PageNumber,
-  BorderStyle, TabStopType, PageBreak,
+  BorderStyle, TabStopType, PageBreak, ShadingType,
 } = require("docx");
 
 const FONT = "Arial";
@@ -30,6 +30,7 @@ children.push(new Paragraph({ spacing: { after: 360 }, children: [new TextRun({ 
 children.push(new Paragraph({ spacing: { after: 120 }, children: [new TextRun({ text: "How to use", bold: true, size: pt(16), font: FONT })] }));
 for (const l of [
   "Read the normal text aloud. Bold marks the number or message to stress.",
+  "Yellow lines (Point to: ...) name the highlighted part of the slide to gesture at before you say the next paragraph. Do not read them out.",
   "Grey words explain a clinical or technical term the first time it is used. Say them for a general panel; drop them if the panel is clinical.",
   "Grey italic lines starting \"If asked\" are for questions only. Do not read them out.",
   "The clock lines show where you should be. If you are behind, shorten the literature slides (7 to 10).",
@@ -53,7 +54,11 @@ for (const b of blocks) {
   const body = lines.slice(1).filter((l) => l.trim() !== "");
   body.forEach((l, i) => {
     const lastLine = i === body.length - 1;
-    if (l.startsWith("? ")) {
+    if (l.startsWith("@ ")) {
+      children.push(new Paragraph({ keepNext: true, keepLines: true, spacing: { before: 60, after: 100 },
+        shading: { type: ShadingType.CLEAR, color: "auto", fill: "FFF59D" },
+        children: [new TextRun({ text: l.slice(2), bold: true, size: pt(13), font: FONT, color: "333333" })] }));
+    } else if (l.startsWith("? ")) {
       children.push(new Paragraph({ keepLines: true, spacing: { after: 200, line: 300 }, indent: { left: 360 },
         children: runs(l.slice(2), { size: pt(13), italics: true, color: "777777" }) }));
     } else if (l.startsWith("CLOCK |")) {
