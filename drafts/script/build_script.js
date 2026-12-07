@@ -10,11 +10,12 @@ const src = fs.readFileSync("script.txt", "utf8");
 
 function runs(text, base = {}) {
   const out = [];
-  const re = /(\*\*[^*]+\*\*)/g;
+  const re = /(\*\*[^*]+\*\*|\[\[[^\]]+\]\])/g;
   let last = 0, m;
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(new TextRun({ text: text.slice(last, m.index), font: FONT, ...base }));
-    out.push(new TextRun({ text: m[0].slice(2, -2), bold: true, font: FONT, ...base }));
+    if (m[0].startsWith("[[")) out.push(new TextRun({ text: m[0].slice(2, -2), font: FONT, ...base, color: "666666" }));
+    else out.push(new TextRun({ text: m[0].slice(2, -2), bold: true, font: FONT, ...base }));
     last = m.index + m[0].length;
   }
   if (last < text.length) out.push(new TextRun({ text: text.slice(last), font: FONT, ...base }));
@@ -29,6 +30,7 @@ children.push(new Paragraph({ spacing: { after: 360 }, children: [new TextRun({ 
 children.push(new Paragraph({ spacing: { after: 120 }, children: [new TextRun({ text: "How to use", bold: true, size: pt(16), font: FONT })] }));
 for (const l of [
   "Read the normal text aloud. Bold marks the number or message to stress.",
+  "Grey words explain a clinical or technical term the first time it is used. Say them for a general panel; drop them if the panel is clinical.",
   "Grey italic lines starting \"If asked\" are for questions only. Do not read them out.",
   "The clock lines show where you should be. If you are behind, shorten the literature slides (7 to 10).",
 ]) children.push(new Paragraph({ bullet: { level: 0 }, spacing: { after: 120, line: 360 }, children: runs(l, { size: pt(14) }) }));
