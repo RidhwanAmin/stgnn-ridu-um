@@ -38,9 +38,9 @@ The cohort has no concurrent ECG, so accuracy cannot be scored in RO3. The datas
 1. judged against pre-specified traffic-light progression criteria: the proportion of participants with at least 3 valid days, red at 50% or below, amber 51 to 74%, green 75% or above (Lewis et al., 2021); and
 2. described beside published figures: watch worn on 21.2 of 30 days after stroke (Ding et al., 2023), 71.5% analysable smartwatch PPG over 24 hours (Merschel & Reinhardt, 2022), and ESVEA in 25.3% of a stroke cohort (Haeusler et al., 2025; plausibility check only).
 
-3. used to benchmark models: the frozen RO2 estimator is run on the dataset beside the best non-graph baseline from RO2 and a naive estimator that deletes flagged beats and scales the remainder to 24 hours. The models are compared on the share of days with a reportable estimate, day-to-day stability (ICC(2,1)) and agreement in ESVEA class (Cohen's κ).
+3. used to benchmark models: the frozen RO2 estimator is run on the dataset beside published models re-implemented for RO2 (the Poincaré rule, Han et al., 2020; GRU-D, Che et al., 2018; a transformer, Hu et al., 2022) and a delete-and-scale estimator using a percent-deviation filter (Karlsson et al., 2012). The models are compared on the share of days with a reportable estimate, day-to-day stability (ICC(2,1)) and agreement in ESVEA class (Cohen's κ).
 
-This compares reliability, not accuracy. Accuracy benchmarking remains in RO2 (classical, rule-based and sequence baselines, with ablations) and in the first part of RO4 (against ECG labels).
+This compares reliability, not accuracy. Results reported in other papers on other cohorts are quoted as context only, because their data and task differ. Accuracy benchmarking remains in RO2 (classical, rule-based and sequence baselines, with ablations) and in the first part of RO4 (against ECG labels).
 
 ## One point to confirm
 
