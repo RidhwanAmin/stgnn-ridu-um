@@ -1,7 +1,6 @@
 # Reply to Dr Bryan's comments of 16 November 2026 on the proposal defence slides
 
-Prepared 7 December 2026. Deck: https://claude.ai/artifact/PNQnHfZgoEkA8Cq8LQFLxA
-(the original link, https://claude.ai/artifact/4RuYVim5WsRqG5aQLYJGas, now shows the same slides).
+Prepared 7 December 2026. Deck: https://claude.ai/artifact/4RuYVim5WsRqG5aQLYJGas
 The proposal document was revised in the same pass, so the slides and Table 1.1 agree.
 
 ## Summary

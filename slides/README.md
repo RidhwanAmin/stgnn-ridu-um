@@ -24,4 +24,4 @@ The four references removed from the proposal (Kapsecker, Montanaro, Ye, Abedi) 
 
 Speaker notes on `ro2`, `app-eq`, `app-b3` (E1) and `preliminary` (E11) carry a "Pending supervisor reconfirmation" line. Remove it once supervisors confirm (see `proposal/SUPERVISOR_RECONFIRMATION_E1_E11.md`). The deck is shared with anyone with the link, and speaker notes are visible to anyone who opens it.
 
-The architecture image on `ro2` uses a different asset id on each deck link: `/_blob/3429b8e21a1d1c08f7492b962faa8857` on the revised copy (this repo copy) and `/_blob/74d64a6b246c2a7b59dbfa8fde082517` on the original link. Swap the id when publishing `ro2.html` to the original.
+The 'revised copy' deck (PNQnHfZgoEkA8Cq8LQFLxA) was deleted on 7 December 2026 after its content was merged here. The only live deck is https://claude.ai/artifact/4RuYVim5WsRqG5aQLYJGas, and `slides/project/` is its exact copy (publish with `root` = `slides`).
