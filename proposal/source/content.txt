@@ -1,6 +1,6 @@
 ABSTRACT
 
-Atrial ectopy burden predicts atrial fibrillation (AF) after ischaemic stroke and helps decide who receives prolonged rhythm monitoring, yet every threshold was derived on Holter electrocardiography (ECG), the scarce resource being allocated. Smartwatches report beat intervals with a per-beat quality flag, but the error of a derived daily ectopic-beat count is unknown, and their analysable data are concentrated at night while premature atrial contractions (PACs) peak in the afternoon. The aim is to establish whether smartwatch beat intervals, analysed with an estimator that models signal quality and unobserved time, can yield a daily atrial ectopy estimate whose error is characterised against ECG labels under simulated smartwatch losses and whose coverage after stroke is adequate, as a step towards comparison with ECG-derived thresholds. The objectives are to investigate the ectopy information lost when a photoplethysmographic (PPG) waveform is reduced to filtered beat intervals (RO1); to develop a two-scale spatio-temporal graph neural network (ST-GNN) that uses the quality flag and unobserved time as inputs (RO2); to evaluate the deployability of a 7-day smartwatch protocol in post-stroke survivors (RO3); and to evaluate and validate substituting a wearable estimate for the ECG count, by how often it reclassifies excessive supraventricular ectopic activity (ESVEA) and how wearable-based selections agree with clinical scores (RO4). The design combines the Pulsewatch and Icentia11k datasets with a prospective cohort of about 40 adults after ischaemic stroke or transient ischaemic attack. In pilot work on 33 held-out subjects from four PPG cohorts, a beat-graph classifier ranked AF above other rhythms well (AUROC 0.995 or higher where non-AF windows existed, one AF subject per cohort), but AF recall at a threshold fixed on validation subjects ranged from 45% to 100% across devices, and in 298 Icentia11k patients a 20% deviation filter removed 60.9% of PAC coupling intervals against 8.8% of normal intervals. The expected contribution is, to our knowledge, the first coverage-aware estimator of daily atrial ectopy from smartwatch intervals, with its error characterised under simulated device losses.
+Atrial ectopy burden predicts atrial fibrillation (AF) after ischaemic stroke and helps decide who receives prolonged rhythm monitoring, yet every threshold was derived on Holter electrocardiography (ECG), the scarce resource being allocated. Smartwatches report beat intervals with a per-beat quality flag, but the error of a derived daily ectopic-beat count is unknown, and their analysable data are concentrated at night while premature atrial contractions (PACs) peak in the afternoon. The aim is to establish whether smartwatch beat intervals, analysed with an estimator that models signal quality and unobserved time, can yield a daily atrial ectopy estimate whose error is characterised against ECG labels under simulated smartwatch losses and whose coverage after stroke is adequate, as a step towards comparison with ECG-derived thresholds. The objectives are to investigate the ectopy information lost when a photoplethysmographic (PPG) waveform is reduced to filtered beat intervals (RO1); to develop a two-scale spatio-temporal graph neural network (ST-GNN) that uses the quality flag and unobserved time as inputs (RO2); to construct a 7-day smartwatch beat-interval dataset from post-stroke survivors and evaluate it against pre-specified progression criteria (RO3); and to evaluate and validate substituting a wearable estimate for the ECG count in excessive supraventricular ectopic activity (ESVEA) classification and patient selection (RO4). The design combines the Pulsewatch and Icentia11k datasets with a prospective cohort of about 40 adults after ischaemic stroke or transient ischaemic attack. In pilot work on 33 held-out subjects from four PPG cohorts, a beat-graph classifier ranked AF above other rhythms well (AUROC 0.995 or higher where non-AF windows existed, one AF subject per cohort), but AF recall at a threshold fixed on validation subjects ranged from 45% to 100% across devices, and in 298 Icentia11k patients a 20% deviation filter removed 60.9% of PAC coupling intervals against 8.8% of normal intervals. The expected contribution is, to our knowledge, the first coverage-aware estimator of daily atrial ectopy from smartwatch intervals, with its error characterised under simulated device losses.
 
 **Keywords:** atrial ectopy; photoplethysmography; graph neural network; informative missingness; stroke; wearable monitoring
 
@@ -26,22 +26,22 @@ Beat intervals carry ectopy: PACs are the most common cause of false AF detectio
 
 Smartwatch observation is also informative rather than random: analysable PPG is night-weighted and falls with activity, while PACs peak in the afternoon and rise with daily activity (Johnson et al., 2021; Larsen et al., 2016; Merschel & Reinhardt, 2022).
 
-Consequently, a smartwatch-derived ectopy value cannot yet be compared with ECG-derived thresholds or used for selection. This study therefore quantifies the information lost from PPG waveform to filtered beat intervals, develops a two-scale spatio-temporal graph neural network (ST-GNN) that estimates the ectopy rate using quality flags and unobserved time as input, and evaluates its deployability and selection value after stroke.
+Consequently, a smartwatch-derived ectopy value cannot yet be compared with ECG-derived thresholds or used for selection. This study therefore quantifies the information lost from PPG waveform to filtered beat intervals, develops a two-scale spatio-temporal graph neural network (ST-GNN) that estimates the ectopy rate using quality flags and unobserved time as input, constructs and evaluates a 7-day smartwatch beat-interval dataset from post-stroke survivors, and evaluates the selection value of the estimate.
 
 ## 1.3 Research Questions and Objectives
 
-The aim of this study is to establish whether smartwatch beat intervals, analysed with an estimator that models signal quality and unobserved time, can yield a daily atrial ectopy estimate whose error is characterised against ECG labels under simulated smartwatch losses and whose coverage in post-stroke survivors is adequate, as a step towards comparison with ECG-derived ESVEA thresholds. Four research questions are paired with objectives (Table 1.1): RO1 measures the loss, RO2 builds an estimator that uses the quality flag, RO3 tests the protocol in the target population, and RO4 asks whether the estimate changes clinical classification.
+The aim of this study is to establish whether smartwatch beat intervals, analysed with an estimator that models signal quality and unobserved time, can yield a daily atrial ectopy estimate whose error is characterised against ECG labels under simulated smartwatch losses and whose coverage in post-stroke survivors is adequate, as a step towards comparison with ECG-derived ESVEA thresholds. Four research questions are paired with objectives (Table 1.1): RO1 measures the loss, RO2 builds an estimator that uses the quality flag, RO3 constructs and evaluates a smartwatch dataset in the target population, and RO4 asks whether the estimate changes clinical classification.
 
 TABLE|Table 1.1: Research questions and research objectives
 W|50|50
 Research question | Research objective
 RQ1: How much ectopy information is lost when a PPG waveform is reduced to a quality-filtered beat-interval series? | RO1: To investigate the information lost when a PPG waveform is reduced to a filtered beat-interval series, separating the loss from absent pulse morphology from the loss due to beat rejection.
 RQ2: Can a two-scale beat-interval ST-GNN that uses per-beat quality flags as input estimate atrial ectopy rate more accurately than sequence-based baselines? | RO2: To develop and evaluate a two-scale beat-interval ST-GNN (beat-graph and epoch-graph) that estimates atrial ectopy rate from interval sequences and their quality flags.
-RQ3: Can a 7-day smartwatch protocol in post-stroke survivors yield enough analysable and stable data to compute a per-day ESVEA classification? | RO3: To evaluate the deployability of a 7-day smartwatch protocol in post-stroke survivors by analysing data yield, threshold computability and day-to-day stability against pre-specified progression criteria.
-RQ4: Does substituting a smartwatch-derived ectopy estimate for the ECG-derived count change ESVEA classification, and how do wearable-based selections compare with clinical risk scores? | RO4: To evaluate and validate the substitution of a smartwatch-derived ectopy estimate for the ECG-derived count: (a) ESVEA reclassification under simulated device losses, and (b) agreement with score-based selections in post-stroke survivors.
+RQ3: Can a 7-day smartwatch protocol in post-stroke survivors produce a beat-interval dataset with enough analysable and stable data to compute a per-day ESVEA classification? | RO3: To construct a 7-day smartwatch beat-interval dataset from post-stroke survivors and evaluate its data yield, threshold computability and day-to-day stability against pre-specified progression criteria.
+RQ4: Does substituting a smartwatch-derived ectopy estimate for the ECG-derived count change ESVEA classification, and how do wearable-based selections compare with clinical risk scores? | RO4: To evaluate and validate the substitution of a smartwatch-derived ectopy estimate for the ECG-derived count in ESVEA classification and patient selection.
 ENDTABLE
 
-Three hypotheses are tested. H1: in Icentia11k patients not used in the preliminary analysis, PAC retention after filtering varies with ectopy burden, so no single correction factor restores the count. H2: on subject-wise held-out data, the two-scale ST-GNN with the quality flag as input has a lower mean absolute error of the daily-equivalent count (Table B.1) than the best non-graph baseline. H3: at least 75% of participants yield three or more valid days, tested against a null of 50% or below. RQ4 is descriptive and carries no hypothesis. Abbreviations are listed in Appendix D.
+Three hypotheses are tested. H1: in Icentia11k patients not used in the preliminary analysis, PAC retention after filtering varies with ectopy burden, so no single correction factor restores the count. H2: on subject-wise held-out data, the two-scale ST-GNN with the quality flag as input has a lower mean absolute error of the daily-equivalent count (Table B.1) than the best non-graph baseline. H3: at least 75% of participants yield three or more valid days, tested against a null of 50% or below. RQ4 is descriptive and carries no hypothesis; RO4 is addressed in two parts, ESVEA reclassification under simulated device losses (RO4a) and agreement with score-based selections in the cohort (RO4b). Abbreviations are listed in Appendix D.
 
 ## 1.4 Scope and Delimitations
 
@@ -113,7 +113,7 @@ TABLE|Table 2.1: Summary of research gaps
 W|14|38|38|10
 Gap | What the literature establishes | What remains unaddressed | RO
 1. Measurement | Beat intervals carry ectopy; window-level PAC/PVC sensitivity 83% to 94% (Han et al., 2026; Bhurane et al., 2026) | Daily-count error and the loss caused by quality filtering | RO1, RO2
-2. Delivery | Wear and PPG quality are partial and night-weighted (Ding et al., 2023; Merschel & Reinhardt, 2022) | Whether a 7-day protocol gives enough coverage and stability after stroke | RO3
+2. Delivery | Wear and PPG quality are partial and night-weighted (Ding et al., 2023; Merschel & Reinhardt, 2022) | A post-stroke dataset of smartwatch beat intervals with quality flags, and whether a 7-day protocol gives enough coverage and stability | RO3
 3. Method | Beat models assume complete sequences (Hu et al., 2022; Kraft et al., 2026); missing data are usually deleted (Nijman et al., 2022) | A count model using the quality flag and unobserved time as inputs | RO2
 4. Utility | Scores discriminate inconsistently (Helbitz et al., 2025); ectopy terms remain Holter-based (Maille et al., 2026) | ESVEA reclassification under device losses; agreement with scores | RO4
 ENDTABLE
@@ -132,7 +132,7 @@ Schoels et al. (2025) | HRV from 1 h of stroke-unit ECG predicts AF (external AU
 Siejko et al. (2025) | Implanted monitor estimates daily PVC burden (r = 0.95 against Holter) despite 80.1% beat sensitivity | ECG device; PVCs; near-complete recordings | The same count-level logic for PACs on PPG intervals with informative missingness
 ENDTABLE
 
-The contributions are of three types. Methodologically, the study treats the quality flag as evidence: a frozen retention model corrects for beats the device never reports, and a coverage gate decides when a daily value can be reported (Section 3.4, Equations 3.1 to 3.4). Empirically, it decomposes the ectopy lost from waveform to filtered intervals (RO1) and characterises the error of a daily count from smartwatch-like intervals against ECG labels (RO2, RO4a); error on real smartwatch data needs concurrent ECG and is a stated limitation. It also reports whether a 7-day protocol yields enough valid data after stroke (RO3). The graph architecture is a means, tested against baselines, not a claimed contribution.
+The contributions are of three types. Methodologically, the study treats the quality flag as evidence: a frozen retention model corrects for beats the device never reports, and a coverage gate decides when a daily value can be reported (Section 3.4, Equations 3.1 to 3.4). Empirically, it decomposes the ectopy lost from waveform to filtered intervals (RO1) and characterises the error of a daily count from smartwatch-like intervals against ECG labels (RO2, RO4a); error on real smartwatch data needs concurrent ECG and is a stated limitation. It also constructs a 7-day smartwatch beat-interval dataset from post-stroke survivors and reports whether the protocol yields enough valid data (RO3). The graph architecture is a means, tested against baselines, not a claimed contribution.
 
 PAGEBREAK
 
@@ -193,9 +193,9 @@ RQ2.3 Which components account for any difference? | Component ablation | Remove
 RQ2.4 Does treating the quality flag as an input change accuracy? | Flag as filter vs input vs input with correction | Same encoder under three regimes | Reliability as input
 ENDTABLE
 
-## 3.5 Phase 3: Deployability Study (RO3)
+## 3.5 Phase 3: Dataset Construction and Deployability Study (RO3)
 
-RO3 is a prospective observational feasibility study (Table 3.3). Eligible participants are adults after ischaemic stroke or TIA without known AF, approached consecutively after discharge at Pusat Perubatan Universiti Malaya (PPUM; University of Malaya Medical Centre). Eligibility is broad because a cryptogenic-only smartwatch study found 92.5% of candidates ineligible (Huntelaar et al., 2024), and consecutive sampling avoids enriching for high-risk patients (Pinsky & Gallas, 2012). ESUS status is recorded so that ESUS-specific scores are computed only in that subgroup.
+RO3 is a prospective observational feasibility study that constructs the study dataset (Table 3.3): seven days of smartwatch beat intervals with per-beat quality flags, gap markers and accelerometer data, linked to routine clinical records. To our knowledge, no available dataset holds device-reported beat intervals with quality flags from post-stroke survivors; Pulsewatch holds raw PPG from a different device. The dataset is needed because RO4b cannot be run without it and RO4a takes its coverage pattern from it. As the cohort has no concurrent ECG, the dataset is evaluated against pre-specified progression criteria (Lewis et al., 2021) and described beside published benchmarks, namely wear on 21.2 of 30 days after stroke (Ding et al., 2023) and 71.5% analysable smartwatch PPG over 24 hours (Merschel & Reinhardt, 2022), rather than against a reference model. A de-identified release with a data descriptor will be sought, subject to ethics approval and participant consent. Eligible participants are adults after ischaemic stroke or TIA without known AF, approached consecutively after discharge at Pusat Perubatan Universiti Malaya (PPUM; University of Malaya Medical Centre). Eligibility is broad because a cryptogenic-only smartwatch study found 92.5% of candidates ineligible (Huntelaar et al., 2024), and consecutive sampling avoids enriching for high-risk patients (Pinsky & Gallas, 2012). ESUS status is recorded so that ESUS-specific scores are computed only in that subgroup.
 
 TABLE|Table 3.3: RO3 monitoring protocol
 W|22|78
@@ -238,7 +238,7 @@ W|8|7|28|33|24
 Objective | Hypothesis | Primary metrics | Statistical treatment | Deliverable
 RO1 | H1 | Change in F1 and AUROC between representations; share of ectopic and normal beats removed; count discrepancy | DeLong test for AUROC; paired bootstrap for F1; mixed-effects logistic regression of PAC retention on burden (H1); Bland–Altman bias and limits | Loss decomposition and retention curves (paper 1)
 RO2 | H2 | Beat level: PAC sensitivity, PPV, F1, precision-recall AUC. Patient level: mean absolute error of the daily-equivalent count; calibration slope and intercept across burden levels | Subject-wise splits; seeds averaged; primary contrast (H2) by paired subject-level bootstrap 95% CI; other contrasts and ablations with Holm correction | Estimator, code and daily-count error profile (paper 2)
-RO3 | H3 | Proportion with at least 3 valid days (primary); yield; computability; day-to-day agreement; ESVEA proportion | One-sided test against the red boundary; Wilson 95% CI; intraclass correlation ICC(2,1); linear mixed-effects model for activity | Feasibility report and registered protocol (paper 3)
+RO3 | H3 | Proportion with at least 3 valid days (primary); yield; computability; day-to-day agreement; ESVEA proportion | One-sided test against the red boundary; Wilson 95% CI; intraclass correlation ICC(2,1); linear mixed-effects model for activity | Dataset with data descriptor, feasibility report and registered protocol (paper 3)
 RO4a | None | Reclassification of ESVEA status; sensitivity and specificity of wearable ESVEA | Rates with Wilson 95% CI across the severity sweep; κ against ECG-derived status | Reclassification across device-loss severities
 RO4b | None | Agreement and overlap between selections; association with atrial substrate (left atrial volume index, P-wave duration and NT-proBNP from routine records) | Cohen κ and Jaccard index; logistic regression and rank correlation with 95% CI | Selection agreement analysis
 ENDTABLE
@@ -265,7 +265,7 @@ ECG-to-PPG domain shift for the RO2 estimator | High | Medium | Window-level tra
 About 24% of Icentia11k beats unclassifiable | High | Low | Excluded; sensitivity analysis on high-confidence records
 ENDTABLE
 
-If ethics approval, the device or 24-hour interval logging is not secured by semester 4, RO3 becomes a device-verification study with coverage modelled from Pulsewatch wear data, RO4a proceeds unchanged and RO4b is deferred. RO1, RO2 and RO4a do not depend on the prospective cohort, so the central methodological and measurement contributions are preserved.
+If ethics approval, the device or 24-hour interval logging is not secured by semester 4, RO3 becomes a device-verification dataset from non-participant wear, with coverage modelled from Pulsewatch wear data, RO4a proceeds unchanged and RO4b is deferred. RO1, RO2 and RO4a do not depend on the prospective cohort, so the central methodological and measurement contributions are preserved.
 
 PAGEBREAK
 
@@ -317,7 +317,7 @@ Icentia11k is a general ambulatory population (Table 4.3), so this is not a stro
 
 ## 5.1 Expected Research Outcomes
 
-RO1 is expected to quantify, to our knowledge for the first time, how much ectopy information is lost to absent morphology and to filtering. RO2 is expected to produce a coverage-aware two-scale ST-GNN and an error profile for a daily ectopy count under simulated smartwatch losses. RO3 and RO4 are expected to show whether a 7-day protocol meets progression criteria, how often a wearable estimate reclassifies ESVEA under device losses, and how its selections differ from clinical scores. If H2 is rejected, the retention correction and coverage gate are still evaluated on the best baseline, RO1, RO3 and RO4a remain informative, and the negative result is reported as evidence for simpler models.
+RO1 is expected to quantify, to our knowledge for the first time, how much ectopy information is lost to absent morphology and to filtering. RO2 is expected to produce a coverage-aware two-scale ST-GNN and an error profile for a daily ectopy count under simulated smartwatch losses. RO3 is expected to produce a post-stroke smartwatch beat-interval dataset; RO3 and RO4 are expected to show whether a 7-day protocol meets progression criteria, how often a wearable estimate reclassifies ESVEA under device losses, and how its selections differ from clinical scores. If H2 is rejected, the retention correction and coverage gate are still evaluated on the best baseline, RO1, RO3 and RO4a remain informative, and the negative result is reported as evidence for simpler models.
 
 ## 5.2 Conclusion
 
@@ -334,7 +334,7 @@ Literature review and proposal |  | ■ | ■ |  |  |  |  |
 Information-loss analyses | RO1 |  | ■ | ■ |  |  |  |
 ST-GNN development and ablations | RO2 |  |  | ■ | ■ |  |  |
 Device verification, ethics and recruitment | RO3 |  | ■ | ■ | ■ |  |  |
-7-day monitoring and analysis | RO3 |  |  |  | ■ | ■ | ■ |
+7-day data collection and dataset analysis | RO3 |  |  |  | ■ | ■ | ■ |
 Substitution and validation analyses | RO4 |  |  |  |  | ■ | ■ |
 Candidature defence |  |  |  |  | ■ |  |  |
 Thesis writing and submission |  |  |  |  |  |  | ■ | ■
@@ -350,7 +350,7 @@ M2 Ethics approval obtained and protocol registered | S3
 M3 RO1 paper submitted | S3
 M4 RO2 model frozen before RO4a | S4
 M5 Candidature defence | S4
-M6 RO3 recruitment complete | S5
+M6 RO3 recruitment and dataset collection complete | S5
 M7 Thesis submitted | S7 (8 May 2029)
 ENDTABLE
 
