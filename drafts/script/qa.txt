@@ -1,0 +1,96 @@
+# Tier 1: almost certain
+## 1 | What is novel here? Has anyone already done this?
+Smartwatch studies so far classify short windows, for example Han and colleagues reached **83%** sensitivity for premature beats in 30-second windows on Pulsewatch. **No study reports a smartwatch-derived daily PAC count validated against ECG.** Our searches of PubMed, Consensus and Wiley Scholar Gateway in October 2026 found none. The novelty is the daily count with its error characterised, the quality flag and unobserved time treated as inputs, and a coverage gate that says when not to report. The graph itself is not the claim.
+> Show: slide 9 (gaps) and slide 10 (closest prior work)
+
+## 2 | Why a graph neural network rather than a simpler sequence model?
+A premature beat is defined by its neighbours: a short interval, then a pause. A beat graph links each beat to its neighbours in time and to beats with similar intervals, so the model reads a beat against its context. But **I do not assume the graph is better. That is hypothesis H2.** The ST-GNN is compared with published models re-implemented on the same data: logistic regression, SVM, random forest, the Poincaré rule, BiLSTM, GRU-D and a transformer, with ablations. If H2 is rejected, the retention correction and coverage gate are evaluated on the best baseline, and the negative result is reported.
+> Show: slide 15; Appendix B2 and B4
+
+## 3 | Where is your ground truth, if the cohort has no ECG?
+Each objective is judged against the best reference its data allow. **For RO1, RO2 and RO4a, the truth is ECG beat labels in Icentia11k.** For RO3 and RO4b there is no concurrent ECG, by design, so I do not claim accuracy there. RO3 is judged against pre-set feasibility criteria, and RO4b reports agreement only. The accuracy question is still answered, in RO4a, by degrading held-out Icentia11k patients to smartwatch-like intervals and checking against their ECG labels.
+> Show: slide 13 (validation matrix)
+> If pressed: why not add a Holter? A concurrent Holter is outside the scope by design; the aim is a step towards comparison with ECG thresholds, not a device validation study.
+
+## 4 | How is RO3 evaluated, and why is it an objective at all?
+RO3 constructs a 7-day smartwatch beat-interval dataset from post-stroke survivors. **To our knowledge no such dataset exists, and RO4 needs it.** It is evaluated in three ways. First, against pre-set traffic-light criteria: the proportion with at least 3 valid days, green at 75% or above. Second, beside published figures: 21.2 of 30 days worn after stroke, and 71.5% analysable signal. Third, with benchmark models: the ST-GNN beside the Poincaré rule, GRU-D and a transformer, compared on computable days, stability and agreement in ESVEA class. That compares reliability, not accuracy, because there is no reference ECG.
+> Show: slide 5 and slide 17
+
+## 5 | Is the RO4a simulation realistic? Icentia11k is ECG, not PPG.
+It is a fair concern, and it is listed as a risk. **The simulation is likely optimistic, and I state that as a limitation.** To reduce it, four operators are each calibrated from data: flags and silent loss from the Garmin specification and Pulsewatch, coverage gaps from the night-weighted pattern, pulse deficit around 55% of the RR interval, and PPG peak timing noise measured on Pulsewatch. Results are reported across a severity sweep, not one setting, and the held-out patients are never used in training.
+> Show: slide 18; Appendix C4
+
+# Tier 2: likely
+## 6 | Why 7 days, and why 34 participants?
+Seven days because sensitivity for a high daily PAC frequency rises from **76.6% on one day to 88.8% after seven**, which matches the Holter duration in MonDAFIS. The sample follows the traffic-light method for feasibility outcomes: testing against a red boundary of 50%, with an expected green of 75%, at 90% power and one-sided alpha of 0.05, needs **about 34 analysable participants**. Recruiting about 40 allows for withdrawal.
+> Show: slide 17
+
+## 7 | Why 480 beats per day as the primary ESVEA threshold, rather than 30 per hour?
+**480 per day is the stroke-cohort criterion from MonDAFIS**, the threshold shown to select stroke patients for prolonged monitoring, and it is a daily quantity, which matches a daily estimate. Binici's 30 per hour is reported as a secondary threshold. Runs are reported separately, because filtering breaks runs apart. I match the definition before any comparison.
+> Show: slide 2; Appendix C3
+
+## 8 | How trustworthy are the Icentia11k labels?
+The beats are detected automatically, reviewed by technologists and approved by a senior technologist. **They are technologist-reviewed, not cardiologist-adjudicated, and I say so.** About 24% of beats are unclassifiable; they are excluded, with a sensitivity analysis. Its strength is scale: 11,000 patients with a label on every beat, which no PPG dataset offers.
+> Show: slide 13
+
+## 9 | Icentia11k segments have no clock time. How does the model learn a day?
+Correct, the segments are random samples of about 70 minutes, untimed. So the reference is a **patient-level rate times 24**, not a true day. For training, segments from the same patient are assembled into pseudo-days, so the epoch scale **learns to aggregate under gaps, not a time-of-day pattern**. Real order across days is tested on Pulsewatch windows, which carry local time.
+> Show: Appendix B4
+
+## 10 | Without the waveform, how do you tell a PAC from a PVC or motion artefact?
+That is exactly what RO1 measures. The origin part compares a count of all premature beats with the PAC-only count, so **the bias from not seeing the P wave is quantified**, by burden. Motion artefact is separated using the quality flag together with the accelerometer.
+> Show: slide 14; Appendix D1
+
+## 11 | What if the Garmin does not log intervals for 24 hours?
+The device has not been received yet, so this is a real risk. It is verified on non-participant wear **before the ethics submission**, which checks export, flags, gap encoding, 24-hour logging and 7-day battery. If the device, ethics or 24-hour logging is not secured by semester 4, **RO3 becomes a device-verification dataset and RO4b is deferred. RO1, RO2 and RO4a do not depend on the cohort**, so the main contributions survive.
+> Show: slide 22
+
+# Tier 3: possible
+## 12 | Your pilot AUROC is near 1.00. Is there leakage?
+**The splits are by subject, never by window**, so no subject appears in both training and test. Thresholds were fixed on validation subjects and not re-tuned. I would add two caveats myself: most cohorts have only one AF subject, and the design was iterated while viewing those holdouts, so they are not untouched. The important finding is the opposite of overconfidence: recall fell to 45% on MIMIC-III, so the threshold did not transfer.
+> Show: slide 19
+
+## 13 | The Pulsewatch pre-check did not pass. Does that weaken RO2?
+It weakens one input, and I report it plainly. The motion effect on beat retention was measurable, but **its level depended on which peak detector was used**, so no retention value is claimed. In RO2, retention is estimated with a detector sensitivity analysis before the model is frozen. The estimator still runs without it; the correction is tested by ablation.
+> Show: slide 21; Appendix D5
+
+## 14 | Why not measure net reclassification improvement or a clinical outcome?
+Net reclassification improvement needs events and non-events. **At 34 participants, we would expect about 3 AF events**, which cannot support it. So RO4b is descriptive: agreement between the wearable and the clinical scores at equal monitoring capacity. The substitution question with real truth is answered in RO4a.
+> Show: slide 18
+
+## 15 | What if the ST-GNN performs no better than the baselines?
+Then H2 is rejected and **that is reported as a result**. The retention correction and coverage gate are evaluated on the best baseline instead, so they stand without the graph. RO1, RO3 and RO4a remain fully informative. The contribution was never the graph alone.
+> Show: slide 22
+
+## 16 | What about premature beats that produce no wrist pulse?
+That is pulse deficit: a very early beat may not fill the ventricle enough to give a pulse, so the watch sees one long interval. No reported beat stands in for it, so **the estimator cannot correct it. Instead, RO4a measures the bias it causes**, sweeping the threshold around 55% of the RR interval, because no PAC-specific rate has been published.
+> Show: slide 18
+
+# Tier 4: broader
+## 17 | What is the clinical value in Malaysia?
+After stroke, finding AF changes treatment to an anticoagulant. Prolonged monitoring capacity in Malaysia sits mainly in tertiary centres. **A wearable step that helps decide who needs that monitoring**, without using Holter capacity, fits local practice. This study is the first step: it shows whether such an estimate can be made and delivered.
+> Show: slide 6
+
+## 18 | Can you finish by May 2029? What is most at risk?
+The plan is on slide 23: RO1 in semesters 2 and 3, RO2 in 3 and 4, data collection from 4 to 6, and **thesis submission on 8 May 2029**. **The most at-risk part is RO3**, because it depends on the device, ethics and recruitment. That is why device verification starts now, and why the fallback keeps RO1, RO2 and RO4a independent of the cohort.
+> Show: slide 23 and slide 22
+
+## 19 | Ethics: what if a participant's watch shows something worrying?
+Watch data are **not reviewed in real time**, and participants are told clearly that the study is not clinical monitoring. Any concerns go through usual care. Data are pseudonymised at collection, under PPUM medical research ethics approval, written consent and the PDPA 2010.
+> Show: slide 22; Appendix C5
+
+## 20 | What will you publish, and which paper comes first?
+Three journal papers and one conference paper are planned. **The RO1 information-loss paper comes first, in semester 3**, together with a conference paper on the preliminary results. The RO2 model follows in semester 5, and the RO3 dataset and feasibility paper in semester 6. Universiti Malaya requires at least one accepted indexed publication before graduation, so the RO1 paper is the first target.
+> Show: slide 23
+
+# How to answer
+## Five habits
+Pause for two seconds before answering.
+Restate the question in one line, to check you heard it right.
+**Give the answer in the first sentence**, then one or two reasons.
+Point to the slide that supports it, and open it if helpful.
+**Admit limits plainly.** "That is a limitation, and here is how it is handled" is a strong answer.
+## Three phrases for difficult questions
+"That is outside the scope of this study, but it is a natural next step."
+"I do not have that number with me. I will check and follow up with the panel."
+"Thank you, that is a useful suggestion. I will discuss it with my supervisors."
