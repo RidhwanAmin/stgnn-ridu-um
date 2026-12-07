@@ -1,0 +1,28 @@
+<section id="ro1" style="background:#ffffff;color:#1a1a1a;font-family:Arial, Helvetica, sans-serif;padding:88px 112px 140px;display:flex;flex-direction:column;gap:24px">
+<h2 style="font-size:52px;font-weight:700;line-height:1.15">RO1: Information Loss in Three Parts</h2>
+<p style="font-size:26px;line-height:1.35">Beat intervals discard the P wave that separates PACs from other premature beats. RO1 measures the resulting loss in three parts, each on the dataset that holds the truth for it.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px">
+<div style="display:flex;flex-direction:column;gap:12px;padding:24px;border:3px solid #1a1a1a">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">1. Morphology</h3>
+<p style="font-size:24px;color:#4a4a4a">RQ1.1 · Pulsewatch</p>
+<p style="font-size:24px;line-height:1.3">The same recordings are classified once from the PPG waveform and once from beat intervals alone.</p>
+<p style="font-size:24px;line-height:1.3">The difference in performance is the loss from absent pulse shape.</p>
+<p style="font-size:24px;line-height:1.3">Pulsewatch labels merge PACs and PVCs in 30-second windows, so this part measures premature-beat loss.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:24px;border:3px solid #1a1a1a">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">2. Filtering</h3>
+<p style="font-size:24px;color:#4a4a4a">RQ1.2 · Icentia11k</p>
+<p style="font-size:24px;line-height:1.3">Two deployed rejection rules are applied at each threshold: a percent-deviation filter (drops beats far from median) (Karlsson et al., 2012) and an adaptive threshold (Lipponen &amp; Tarvainen, 2019).</p>
+<p style="font-size:24px;line-height:1.3">The share of ectopic and normal beats removed is recorded as a <b>retention curve</b>.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:24px;border:3px solid #1a1a1a">
+<h3 style="font-size:28px;font-weight:700;line-height:1.2">3. Origin</h3>
+<p style="font-size:24px;color:#4a4a4a">RQ1.3 · Icentia11k</p>
+<p style="font-size:24px;line-height:1.3">A count of all premature beats, whatever their origin, is compared with the PAC-only count.</p>
+<p style="font-size:24px;line-height:1.3">The comparison is stratified by ectopy burden, giving the count bias when PACs cannot be told from other premature beats.</p>
+</div>
+</div>
+<p style="font-size:24px;line-height:1.3;color:#3a3a3a">First results for part 2 are reported on slide 20, Preliminary Findings (2). They are why the estimator keeps flagged beats as input.</p>
+<p style="position:absolute;right:112px;bottom:56px;width:200px;text-align:right;font-size:24px;color:#6b6b6b">14</p>
+<aside>About 45 seconds. RO1 separates the losses: morphology (the P wave is gone in intervals), filtering (rejection rules delete beats that look abnormal, which are often the ectopic ones) and origin (without the P wave, a PAC cannot be told from another premature beat). The Garmin flags abnormal beats rather than deleting them, so the estimator keeps flagged beats as input, and RO1's filter results justify that choice. Part 1 runs on Pulsewatch because it has the waveform; parts 2 and 3 run on Icentia11k because it has beat labels.</aside>
+</section>
