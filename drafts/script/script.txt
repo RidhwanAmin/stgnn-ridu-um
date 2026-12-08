@@ -1,302 +1,302 @@
-## 1 | Title | 0:40
-Assalamualaikum and good morning. I am Ridhwan Amin Azhari. My research is on **estimating atrial ectopy burden**, [[extra early beats from the upper chambers,]] from smartwatch beat intervals, [[the time between heartbeats,]] using a graph neural network, [[a model of how beats relate,]] in post-stroke survivors.
+## 1 | Title | 0:45
+Assalamualaikum and good morning. I am Ridhwan Amin Azhari.
 
-In one sentence: a smartwatch worn after discharge could give the ectopy measure that today needs a Holter, [[a portable heart-rhythm recorder,]] **if we can estimate it honestly, and say when the watch recorded too little**.
+My research asks whether a smartwatch can measure **atrial ectopy**, [[extra early heartbeats that start in the heart's upper chambers,]] after stroke. The watch reports beat intervals, [[the time between one heartbeat and the next,]] which I analyse with a graph neural network, [[a model of how beats relate]].
 
-## 2 | Background: Atrial Ectopy and the Monitoring Decision | 0:50
+In one sentence: a watch already worn at home could replace the Holter, [[a portable heart-rhythm recorder,]] that ectopy measurement needs today, **if we can estimate it honestly, and say when the watch recorded too little**.
+
+## 2 | Background: Atrial Ectopy and the Monitoring Decision | 1:00
 @ (click) Point to: Excessive supraventricular ectopic activity (ESVEA)
-After an ischaemic stroke, [[caused by a blocked artery,]] finding atrial fibrillation, [[an irregular rhythm that causes clots,]] changes treatment to a blood thinner. But AF is often hidden. What we can see much earlier is excessive supraventricular ectopic activity, or **ESVEA**: the upper chambers producing too many early beats.
+After an ischaemic stroke, [[a stroke caused by a blocked artery,]] we look for atrial fibrillation, or AF, [[an irregular rhythm that forms clots,]] because finding it changes treatment to anticoagulation, [[blood thinners]]. But AF comes and goes silently, so short recordings miss it. An earlier, more common sign is excessive supraventricular ectopic activity, or **ESVEA**: the upper chambers producing too many early beats.
 @ (click) Point to: 25.3%
 In a large stroke cohort, ESVEA was found in **25.3%** of patients,
 @ (click) Point to: 3.3%
 while AF was found in only **3.3%** on the same Holter.
 @ (click) Point to: 18.5% vs 5.9%
-And by 24 months, new AF appeared in **18.5%** of patients with ESVEA against **5.9%** without.
+By 24 months, new AF appeared in **18.5%** of patients with ESVEA, against **5.9%** without.
 @ (click) Point to: measurable in far more patients than AF
-So ectopy shows up in far more patients than AF, and earlier.
+So ectopy shows up in more patients, and earlier, which helps decide who to monitor.
 
-## 3 | Background: Monitoring Capacity and the Smartwatch | 0:50
+## 3 | Background: Monitoring Capacity and the Smartwatch | 0:55
 @ (click) Point to: a limited resource, so it must be allocated + Duration drives yield:
-Monitoring for longer finds more AF, but equipment is limited, so hospitals must choose who gets it.
+Longer monitoring finds more AF, but equipment is limited, so hospitals must choose who gets it.
 @ (click) Point to: Ectopy as selector: + 40% beyond 1,500
-The first way to choose is by ectopy: AF risk reaches 40% with frequent early beats, but ectopy is counted on a Holter, the same scarce equipment.
+The first way to choose is by ectopy: AF risk reaches 40% with many early beats, but ectopy is counted on a Holter, the same limited equipment.
 @ (click) Point to: Clinical scores as the alternative: + 0.54 to 0.94 across cohorts
-The second is clinical risk scores, [[points from age and history,]] whose accuracy varies from 0.54 to 0.94, where 1 is perfect.
+The second is clinical risk scores, [[points from age, blood pressure and history,]] whose accuracy varies from 0.54 to 0.94, where 1 is perfect.
 @ (click) Point to: One ECG (electrical heart recording) day is not enough: + first-day sensitivity for ESVEA was 44.6%
-One day of ECG, [[the heart's electrical recording,]] catches only **44.6%** of ESVEA cases.
+One day of ECG, [[the heart's electrical recording,]] finds only **44.6%** of patients with ESVEA.
 @ (click) Point to: The smartwatch: + coverage (share of usable recording) is partial
-A smartwatch could measure ectopy daily, but records usable data for only part of the day. **Can it count ectopy, and does it record enough?**
+A smartwatch could measure ectopy daily at home, but records usable data for only part of the day. **Can it count ectopy, and does it record enough?**
 
-## 4 | Problem Statement | 0:50
+## 4 | Problem Statement | 0:45
 @ (click) Point to: Atrial ectopy burden is among the strongest selectors + every threshold was derived on Holter ECG
-So there are three problems. First, ectopy is one of the best ways to choose who to monitor, but every cut-off was set on Holter ECG, the equipment in short supply.
+So there are three problems. First, every ectopy cut-off was set on Holter recordings, the equipment in short supply.
 @ (click) Point to: performance is reported only as window classification + have not been quantified
-Second, smartwatch studies only label 30-second windows. **Nobody has measured how accurate a daily count of extra beats is.**
+Second, watch studies only label 30-second windows. **Nobody has measured how accurate a daily watch count is.**
 @ (click) Point to: Missing time is not random + the hours it misses are those richest in ectopy
-Third, the hours the watch misses are not random. It records best at night, but premature atrial beats, [[early upper-chamber beats,]] peak in the afternoon, so a simple estimate counts too few.
+Third, the hours a watch misses are not random. It records best at night, but premature atrial beats, [[early upper-chamber beats,]] peak in the afternoon, so a simple average counts too few.
 @ (click) Point to: cannot currently be compared with ECG-derived thresholds
-Consequently, a smartwatch-derived ectopy value **cannot yet be compared with the ECG cut-offs**, or used to choose patients for monitoring.
-CLOCK | By here: 3:10
+Consequently, a watch-based ectopy value **cannot yet be compared with the ECG cut-offs**, or used to choose patients.
+CLOCK | By here: 3:25
 
-## 5 | Aim, Research Questions and Objectives | 1:30
+## 5 | Aim, Research Questions and Objectives | 1:20
 @ (click) Point to: Aim:
-The aim: a daily ectopy estimate from smartwatch beat intervals, with measured error and enough recorded hours after stroke.
+The aim: a daily ectopy estimate from smartwatch intervals, with measured error and enough recorded hours after stroke.
 @ (click) Point to: RO1: To investigate the information lost
-**RO1** is to investigate the information lost when a PPG waveform, [[the watch's optical pulse signal,]] is reduced to a filtered beat-interval series.
+**RO1** is to investigate the information lost when a PPG waveform, [[the light-based pulse signal the watch reads,]] is reduced to a filtered beat-interval series.
 @ (click) Point to: RO2: To develop and evaluate a two-scale beat-interval ST-GNN
-**RO2** is to develop and evaluate a two-scale beat-interval ST-GNN that estimates the atrial ectopy rate from interval sequences and their quality flags, [[markers on uncertain beats]].
+**RO2** is to develop and evaluate a two-scale beat-interval ST-GNN that estimates the atrial ectopy rate from interval sequences and their quality flags, [[the watch's marks on beats it is unsure of]].
 @ (click) Point to: To construct a 7-day smartwatch beat-interval dataset
 **RO3** is to construct a 7-day smartwatch beat-interval dataset from post-stroke survivors, and to evaluate its data yield, threshold computability [[(whether a daily ESVEA call can be made)]] and day-to-day stability against pre-specified progression criteria.
 @ (click) Point to: Benchmark models:
-On that dataset, the ST-GNN is compared with **benchmark models**: the Poincaré rule, GRU-D and a transformer, [[a classic rule and two published deep models]].
+On that dataset, the ST-GNN is compared with **benchmark models**, published methods re-run on our data: the Poincaré rule, GRU-D and a transformer.
 @ (click) Point to: in ESVEA classification and patient selection
-**RO4** is to evaluate and validate the substitution of a smartwatch-derived ectopy estimate for the ECG-derived count in ESVEA classification and patient selection.
-
-RO1 to RO3 each test a prediction set in advance; RO4 only reports how often ESVEA results change.
+**RO4** is to evaluate and validate the substitution of a smartwatch-derived ectopy estimate for the ECG-derived count in ESVEA classification and patient selection. RO1 to RO3 each test a prediction set in advance; RO4 only reports how often ESVEA results change.
 ? If asked why RO3 is an objective: to our knowledge no dataset holds device-reported beat intervals with quality flags from post-stroke survivors, and RO4 needs it.
 
-## 6 | Scope and Significance | 0:40
+## 6 | Scope and Significance | 0:50
 @ (click) Point to: Selecting post-stroke survivors for prolonged rhythm monitoring + Predicting recurrence; deciding anticoagulation
 The question is who gets longer monitoring, not who gets blood thinners.
 @ (click) Point to: Beat intervals and per-beat quality flags from a consumer smartwatch + Raw PPG waveform; on-device ECG
-We use the beat intervals and quality flags a consumer smartwatch reports, not the raw pulse signal.
+We use only what a smartwatch reports: beat intervals and quality flags, not the raw pulse signal.
 @ (click) Point to: Concurrent Holter alongside the watch + ECG beat labels in Icentia11k (RO1, RO2, RO4a)
-**Our patients do not wear an ECG alongside the watch.** So accuracy is tested where true beats are known, in Icentia11k, [[11,000 patients with every beat labelled]].
+Checking a watch count needs an ECG worn at the same time, showing every real beat. **Our patients wear only the watch.** So accuracy is tested on Icentia11k, [[an ECG dataset of 11,000 patients with every beat labelled,]] made to look like watch data.
 @ (click) Point to: Selection without consuming Holter capacity
 The significance: choosing patients without using Holter equipment,
 @ (click) Point to: A coverage gate (rule withholding thin days)
-and a coverage gate: if the watch recorded too few hours that day, no count is reported.
-CLOCK | By here: 5:20
+and a coverage gate: if the watch recorded too few hours on a day, no count is reported.
+CLOCK | By here: 5:35
 
 ## 7 | Literature Review: Selecting Patients for Monitoring | 0:55
 @ (click) Point to: Gladstone et al. (2015) + Atrial premature beats the only significant AF predictor at 30 days + Ectopy from a single 24-h Holter
-On choosing patients: Gladstone found atrial premature beats the only significant AF predictor at 30 days, but from a single 24-hour Holter.
+On choosing patients: Gladstone found early atrial beats the only significant AF predictor, but from a single 24-hour Holter.
 @ (click) Point to: Shimada et al. (2024) + AF 15.5%, 44.0%, 71.4% per year by PAC group + Ectopy from one Holter
 Shimada showed more early beats meant more AF, from 15.5% to 71.4% a year, again from one Holter.
 @ (click) Point to: Haeusler et al. (2025) + ESVEA 25.3% vs AF 3.3% + In-hospital Holter only, not after discharge
-Haeusler's MonDAFIS cohort used in-hospital Holter only, not after discharge.
+Haeusler's MonDAFIS used Holter in hospital only, not after discharge.
 @ (click) Point to: Maille et al. (2026) + PAC >200/24 h scores 2 points + Holter-derived; internal validation only
-The newest score, PAVA, gives points for PACs, but they are still Holter-derived.
+The newest score, PAVA, gives points for early beats, but still counts them on a Holter.
 @ (click) Point to: Mele et al. (2025) + Best AUROC 0.697; no score adequate + Scores unstable; single centre
-For clinical scores, Mele compared nine; the best scored 0.697, and none was adequate.
+Of clinical scores, Mele compared nine; the best reached 0.697, none good enough.
 @ (click) Point to: Helbitz et al. (2025) + none excellent on external validation
-The largest synthesis, of 58 models, found none excellent on external validation.
+The largest review, of 58 models, found none excellent when tested in new hospitals.
 @ (click) Point to: every ectopy measure needs a Holter + unstable across cohorts
-So ectopy predicts AF consistently, but **every ectopy measure needs a Holter**, and scores that avoid monitoring are **unstable across cohorts**.
+So ectopy predicts AF consistently, but **every ectopy measure needs a Holter**, and scores that avoid recording are **unstable across cohorts**.
 
 ## 8 | Literature Review: Wearable Ectopy and Coverage | 1:15
 @ (click) Point to: Mittal et al. (2021) + PACs the most common cause of false AF + Subcutaneous ECG, not PPG
-On wearables: Mittal found PACs the commonest cause of false AF alarms, though on implanted ECG, not PPG.
+On wearables: Mittal found early atrial beats the commonest cause of false AF alarms, though on implanted ECG, not a watch.
 @ (click) Point to: Han et al. (2026) + sensitivity 83% + PAC and PVC merged; scores 30-s windows, not counts
-The closest work, Han and colleagues, reached **83%** sensitivity on Pulsewatch, [[a smartwatch and ECG dataset from stroke survivors,]] but merges atrial and ventricular beats, [[early beats from the lower chambers,]] and scores 30-second windows, not counts.
+The closest work, Han and colleagues, reached **83%** sensitivity, [[the share of cases detected,]] on Pulsewatch, [[a smartwatch and ECG dataset from stroke survivors]]. But it merges atrial and ventricular beats, [[from the lower chambers,]] and labels 30-second windows, not daily counts.
 @ (click) Point to: Vargova et al. (2026) + Beat-level PAC vs PVC, F1 0.76 on real PPG + Beat class, not a daily count; abstract
-Vargova separated PAC from PVC beat by beat from intervals alone, but gives a beat class, not a daily count.
+Vargova separated the two beat by beat, but gives labels, not a daily count.
 @ (click) Point to: Ding et al. (2023) + Watch worn on 21.2 of 30 days + Days worn, not analysable hours
-Ding found stroke survivors wore the watch on 21.2 of 30 days, but counted days worn, not the hours of usable signal.
+Ding found stroke survivors wore the watch on 21.2 of 30 days, but counted days, not usable hours.
 @ (click) Point to: Merschel & Reinhardt (2022) + above 94% midnight to 6 AM + Healthy adults, not stroke survivors
-The last two rows belong together. Analysable smartwatch signal is above 94% between midnight and 6 AM,
+The last two rows belong together. Usable watch signal is above 94% between midnight and 6 AM,
 @ (click) Point to: Larsen et al. (2016) + Frequent PACs lowest about 6 AM, peak about 3 PM
-while frequent premature atrial beats are lowest at about 6 AM and peak at about 3 PM. **The watch sees best when ectopy is lowest.**
+while frequent early atrial beats are lowest at about 6 AM and peak at about 3 PM. **The watch sees best when ectopy is lowest.**
 @ (click) Point to: stops at window classification + night-weighted while PACs peak by day + no study reports a smartwatch-derived daily PAC count
-So wearable studies stop at labelling short windows, and no study reports a smartwatch-derived daily PAC count.
+So no study reports a daily watch count of early atrial beats.
 
-## 9 | Summary of Research Gaps | 0:40
+## 9 | Summary of Research Gaps | 0:35
 @ (click) Point to: 1. Measurement + Beat intervals carry ectopy + The error of a derived daily ectopic-beat count + RO1, RO2
-Four gaps, one per objective. **Measurement**: beat intervals carry ectopy, but the error of a daily count is unknown.
+Four gaps, one per objective. **Measurement**: the error of a daily count is unknown.
 @ (click) Point to: 2. Delivery + Wear and PPG quality are partial and night-weighted + A post-stroke dataset of smartwatch beat intervals with quality flags + RO3
-**Delivery**: watches are not worn all day, signal comes mostly at night, and no stroke-survivor smartwatch dataset exists.
+**Delivery**: watches are not worn all day, signal comes mostly at night, and no stroke-survivor watch dataset exists.
 @ (click) Point to: 3. Method + missing data are usually deleted + treats the per-beat quality flag and unobserved time as inputs to a count
-**Method**: models usually discard missing data; none uses the quality flags and the unrecorded hours as information.
+**Method**: models discard missing data; none uses flags and unrecorded hours as information.
 @ (click) Point to: 4. Utility + Scores discriminate inconsistently + How often a wearable estimate reclassifies ESVEA + RO4
-**Utility**: risk scores are inconsistent, and how often a watch estimate changes ESVEA status is unknown.
+**Utility**: scores are inconsistent, and how often a watch estimate changes ESVEA status is unknown.
 @ (click) Point to: found no smartwatch or PPG daily PAC count validated against ECG
-Our searches in October 2026 found no smartwatch daily PAC count validated against ECG.
+Our October 2026 searches found no watch daily count checked against ECG.
 
-## 10 | Closest Prior Work and What This Study Adds | 0:50
+## 10 | Closest Prior Work and What This Study Adds | 0:55
 @ (click) Point to: Han et al. (2026) + PACs and PVCs merged; windows, not counts + Daily PAC count with its error against ECG
-On novelty: Han merges PACs and PVCs in windows; this study adds a **daily PAC count with its error against ECG**.
+On novelty: Han labels windows and merges beat types; this study gives a **daily count of early atrial beats with its error measured against ECG**.
 @ (click) Point to: Chen et al. (2024) + PAC/PVC sensitivity 0.664 + Count error measured at each ectopy burden
 Chen's sensitivity, 0.664, dropped on new data; we measure count error at low and high ectopy.
 @ (click) Point to: Bhurane et al. (2026) + Window classification + Count-level validation against ECG truth
-Bhurane classifies windows; we validate counts against ECG.
+Bhurane labels windows on the device; we check counts against ECG.
 @ (click) Point to: Schoels et al. (2025) + In-hospital ECG; ectopic beats interpolated away + Ectopy estimated explicitly from wearable intervals after discharge
-Schoels used in-hospital ECG; we estimate ectopy after discharge.
+Schoels used ECG in hospital; we estimate ectopy from a watch after discharge.
 @ (click) Point to: Siejko et al. (2025) + daily PVC burden r = 0.95 vs Holter despite 80.1% beat sensitivity + Same count-level logic for PACs
-Siejko showed an imperfect detector still gives an accurate daily count, r = 0.95; we apply that to PACs.
+Siejko showed an imperfect detector still gives an accurate daily count, r = 0.95; we apply that to atrial beats.
 @ (click) Point to: Contributions: + methodological + empirical
-The contributions: a new method, new measurements, and feasibility evidence after stroke.
+The contributions: a new method, new measurements, and feasibility evidence.
 @ (click) Point to: The graph is a means, tested against baselines, not the claim.
 **The graph model is a tool, tested against simpler models. It is not the main claim.**
-CLOCK | By here: 9:00
+CLOCK | By here: 9:15
 
 ## 11 | Conceptual Framework | 0:30
 @ (click) Point to: Clinical risk scores + Atrial ectopy burden (ESVEA)
-There are two ways to choose patients: clinical risk scores, or the amount of atrial ectopy.
+There are two ways to choose patients for monitoring: clinical risk scores, or the amount of atrial ectopy.
 @ (click) Point to: Holter or in-hospital ECG + Smartwatch beat intervals
 Ectopy currently needs a Holter. We test the smartwatch instead.
 @ (click) Point to: Two-scale ST-GNN: daily ectopy rate with observation model
-The bold boxes are the contribution.
+The bold boxes are our contribution.
 @ (click) Point to: Input (independent construct): + Output (dependent construct):
-Input: beat intervals with quality flags. Output: the daily ectopy rate and ESVEA status.
+Input: beat intervals with flags. Output: the daily ectopy rate and ESVEA status.
 @ (click) Point to: Condition (moderating construct):
-**How many hours the watch recorded decides whether a value is reported.**
+**And the hours the watch recorded decide whether a value is reported at all.**
 
-## 12 | Research Methodology: Overview | 0:55
+## 12 | Research Methodology: Overview | 1:00
 @ (click) Point to: Phase 1 · RO1 · Investigate information loss + the same recordings classified from the waveform and from intervals alone + share of ectopic beats the filters delete + loss rates that justify keeping flagged beats as model input
-Four phases, each feeding the next.
-
-**Phase 1** compares pulse signal with beat intervals and measures how many extra beats cleaning filters delete, which is why uncertain beats are kept.
+Four phases, each feeding the next. **Phase 1** compares pulse signal with beat intervals and measures how many early beats cleaning filters delete, which is why uncertain beats are kept.
 @ (click) Point to: Phase 2 · RO2 · Develop two-scale ST-GNN + a beat-graph links beats within each window; an epoch-graph links windows across the day + published classical, rule-based and sequence models, re-implemented + a frozen model (fixed before testing)
-**Phase 2** develops the two-scale ST-GNN: a beat-graph links beats within each window, and an epoch-graph links windows across the day. It is compared with published models and fixed before testing.
+**Phase 2** develops the two-scale ST-GNN: a beat graph links beats within each short window, and an epoch graph links the windows across the day. It is compared with published models, then fixed.
 @ (click) Point to: Phase 3 · RO3 · Construct and evaluate the dataset + do post-stroke survivors yield enough usable watch data over 7 days? + a post-stroke beat-interval dataset + ST-GNN against published benchmark models on reliability
-**Phase 3** asks whether post-stroke survivors yield enough usable watch data over 7 days. It produces the dataset and compares the ST-GNN with benchmark models on consistency.
+**Phase 3** asks whether stroke survivors give enough usable watch data over 7 days. It produces the dataset and compares the ST-GNN with benchmark models on consistency.
 @ (click) Point to: Phase 4 · RO4 · Substitute and validate + 4a, Icentia11k: + 4b, cohort: + reclassification rate
-**Phase 4** tests whether the watch estimate can replace the ECG count: 4a on ECG data made to look like watch data, 4b against clinical scores.
+**Phase 4** tests whether the watch estimate can replace the ECG count: in 4a, on ECG data made to look like watch data; in 4b, against clinical risk scores.
 
-## 13 | Validation Matrix: Where the Truth Comes From | 0:35
+## 13 | Validation Matrix: Where the Truth Comes From | 0:40
 @ (click) Point to: Expert window labels; ECG beat labels + ECG beat labels, summed to one reference rate per patient + ECG beat labels → reference ESVEA status
 For RO1, RO2 and RO4a, **the truth is ECG labels on every beat**.
 @ (click) Point to: MAE (mean absolute error) of the daily-equivalent count
-For RO2 the primary metric is the mean absolute error, [[the average size of the error,]] of the daily count, which is the patient's hourly rate times 24.
+For RO2, the main measure is the mean absolute error, [[the average size of the error,]] of the daily count.
 @ (click) Point to: None (no concurrent ECG); judged against pre-set criteria + None (agreement only)
-For RO3 and RO4b there is **no reference**, so RO3 is judged against targets set in advance, and RO4b reports agreement.
+For RO3 and RO4b there is **no reference**, because no ECG is worn with the watch. So RO3 is judged against targets set in advance, and RO4b reports agreement.
 @ (click) Point to: Label quality: + about 24% are unclassifiable
 Icentia11k beats were checked by technicians; about 24% are unclassifiable and left out.
 ? If asked about days: Icentia11k segments carry no clock time, so the reference is a patient-level rate, not a true day.
-CLOCK | By here: 11:00
+CLOCK | By here: 11:25
 
-## 14 | RO1: Information Loss in Three Parts | 0:50
+## 14 | RO1: Information Loss in Three Parts | 0:55
 @ (click) Point to: Beat intervals discard the P wave that separates PACs from other premature beats + RO1 measures the resulting loss in three parts
-Beat intervals lose the P wave, [[the ECG mark of the upper chambers,]] which separates PACs from other early beats. RO1 measures this loss in three parts.
+A beat interval loses the P wave, [[the ECG mark of the upper chambers,]] which separates atrial from other early beats. RO1 measures this loss in three parts.
 @ (click) Point to: 1. Morphology + classified once from the PPG waveform and once from beat intervals alone + the loss from absent pulse shape
-**Morphology**, on Pulsewatch: the same recordings are classified once from the PPG waveform and once from beat intervals alone. The difference is the loss from pulse shape.
+**Morphology**, on Pulsewatch: the same recordings are classified once from the pulse signal and once from beat intervals alone. The difference is the loss from pulse shape.
 @ (click) Point to: 2. Filtering + Two deployed rejection rules are applied at each threshold + recorded as a retention curve
-**Filtering**, on Icentia11k: two cleaning rules used in practice are applied at each strictness level, and we record how many extra and normal beats each one removes.
+**Filtering**, on Icentia11k: two cleaning rules used in practice are applied at different strictness levels, and we record how many early and normal beats each removes.
 @ (click) Point to: 3. Origin + compared with the PAC-only count + stratified by ectopy burden
-**Origin**: a count of all early beats is compared with the count of atrial early beats only, in patients with low and high ectopy.
+**Origin**: a count of all early beats is compared with the count of early atrial beats only, in patients with low and high ectopy.
 
 ## 15 | RO2: The Two-Scale ST-GNN, from One Beat to a Daily Rate | 1:15
 @ (click) Point to: Design aim: + estimate a daily atrial ectopy rate from the intervals a watch reports, and state when it cannot
-The core slide. The aim: a daily ectopy rate, and saying when data are too few.
+The core of RO2: a daily ectopy rate, and saying when data are too few.
 @ (click) Point to: Input (a): + beat intervals, the per-beat quality flag and motion + filtering deletes 61% of PAC intervals against 9% of normal ones
-Follow one beat. The **input** is the beat interval, its quality flag and motion. Uncertain beats are kept, because filtering deletes 61% of PAC intervals against 9% of normal ones.
+Follow one beat. The **input** is its interval, quality flag and movement. Uncertain beats are kept, because cleaning filters delete 61% of early atrial intervals against 9% of normal ones.
 @ (click) Point to: Beat scale (b, c): + each window becomes a graph + a PAC is defined by its neighbours
-At the **beat scale**, each window becomes a graph. Beats are linked to neighbours and to similar beats, because an early beat shows as a short gap then a long pause.
+At the **beat scale**, each short window becomes a graph: beats link to neighbours and similar beats, because an early beat shows as a short gap then a long pause.
 @ (click) Point to: Epoch scale (c): + link windows across the day + ESVEA is a daily quantity, but the watch observes the day in fragments
-At the **epoch scale**, [[the whole day,]] windows are linked across the day, because ESVEA is per day but the watch sees the day in pieces.
+At the **epoch scale**, [[the whole day,]] the windows are linked across the day, because ESVEA is per day, but the watch sees it in pieces.
 @ (click) Point to: Output (d): + calibrated PAC probability
-The **output** is a calibrated PAC probability, [[adjusted to match real frequencies,]] for each beat.
+The **output** is a calibrated probability, [[adjusted to match how often it is right,]] that each beat is an early atrial beat.
 @ (click) Point to: Estimate (d): + weighted for beats lost silently at motion + divided by observed time per block
-These are added up, adjusted for beats dropped during movement, and divided by the hours recorded.
+These are added up, adjusted for beats dropped during movement, and divided by hours recorded.
 @ (click) Point to: the coverage gate withholds a day with too little data
 Finally, **the coverage gate gives no value for a day with too few recorded hours**.
 ? If asked: the retention correction and the gate are fixed, not trained, so each part can be tested by ablation.
 
-## 16 | RO2: How the Input Moves Through the Model | 1:00
+## 16 | RO2: How the Input Moves Through the Model | 0:50
 @ (click) Point to: 1 · Watch output + The watch reports beats, not a waveform. + interval, quality flag and motion; gaps marked as unobserved time
-Follow the red beat. For each beat, the watch reports an interval, a quality flag and motion, with gaps marked.
+Follow the red beat. The watch reports its interval, flag and movement, with gaps marked.
 @ (click) Point to: 2 · Beat graph + beats joined to neighbours in time and to beats with similar intervals + one node per beat, read against its context
 Each window becomes a graph, so each beat is judged against the beats around it.
 @ (click) Point to: 3 · Epoch graph + Windows are joined across the day; gaps stay visible to the model.
-Windows are joined across the day, and gaps stay visible to the model.
+Windows join across the day; gaps stay visible.
 @ (click) Point to: 4 · Beat probabilities + The event head scores every beat; scores are calibrated before use.
-Every beat gets a probability, adjusted to each device.
+Every beat gets a probability, adjusted before use.
 @ (click) Point to: 5 · Daily estimate + summed in each 6-hour block + a daily count, or no value if any block is too thin
-The probabilities are summed in each 6-hour block and divided by observed time. If any 6-hour block has too few recorded hours, that day gets no value.
+Probabilities are summed per 6-hour block and divided by hours recorded; a block with too few hours means no value that day.
 @ (click) Point to: ≥480 per day + against classical, rule-based and sequence baselines and by ablation
 A patient has ESVEA when the count over valid days is **480 or more per day**. The graph is tested against simpler models and by ablation, [[removing one part at a time]].
 
 ## 17 | RO3: Dataset Construction and Deployability Protocol | 1:00
 @ (click) Point to: Intervals, per-beat flags, gaps and accelerometer, linked to routine records
-RO3 builds the dataset: beat intervals, flags, gaps and movement data, linked to hospital records.
+RO3 builds the dataset: intervals, flags, gaps and movement, linked to hospital records.
 @ (click) Point to: Adults after ischaemic stroke or TIA, no known AF; consecutive sampling
-Participants are adults after ischaemic stroke or TIA, [[a mini-stroke,]] with no known AF, sampled consecutively at PPUM.
+Participants are adults after ischaemic stroke or TIA, [[a mini-stroke,]] with no known AF, approached one after another at PPUM.
 @ (click) Point to: 7 days continuous wear; one short daily charging window
-They wear a Garmin watch continuously for **7 days**, with one short daily charging window.
+They wear a Garmin watch for **7 days**, taking it off once a day to charge.
 @ (click) Point to: Recruit about 40 to analyse ≥34
-We recruit about 40 to analyse at least 34.
+We recruit about 40 so that at least 34 can be analysed.
 @ (click) Point to: Primary feasibility outcome + Proportion of participants with ≥3 valid days
-The primary outcome is the proportion of participants with **at least 3 valid days**:
+The main outcome is the share of participants with **at least 3 valid days**:
 @ (click) Point to: Red ≤50% · Amber 51 to 74% · Green ≥75%
-red at 50% or below, amber from 51 to 74%, and green at 75% or above.
+50% or below is red, 51 to 74% amber, and 75% or above green.
 @ (click) Point to: Benchmark models: + Poincaré rule, GRU-D, transformer + compared on computable days, day-to-day stability
-For **benchmark models**, the ST-GNN is compared with the Poincaré rule, GRU-D and a transformer on how many days give a value, how stable the values are, and whether they agree on ESVEA. This measures consistency, not accuracy.
+For **benchmark models**, the ST-GNN is compared with the Poincaré rule, GRU-D and a transformer on days with a value, stability and ESVEA agreement: consistency, not accuracy.
 ? If asked about the device: it has not yet been received; it is verified on non-participant wear before the ethics submission.
 
 ## 18 | RO4: Substitution and Validation | 0:45
 @ (click) Point to: RO4a · Substitution (Icentia11k) + Held-out patients (not used in RO1 or RO2) + degraded and re-estimated by the frozen RO2 model
-In **RO4a**, Icentia11k patients never used in development are given the typical data losses of a smartwatch and estimated again,
+In **RO4a**, unseen Icentia11k patients get a watch's typical data losses and are estimated again,
 @ (click) Point to: Flags and silent loss + Coverage gaps + Pulse deficit + Interval timing noise
-using four kinds of loss: flagged and dropped beats, coverage gaps, pulse deficit, [[an early beat too weak to reach the wrist,]] and timing noise.
+using four kinds of loss: flagged and dropped beats, gaps in wear, pulse deficit, [[an early beat too weak to reach the wrist,]] and timing noise.
 @ (click) Point to: Metrics: reclassification rate
-The main result is **how often the ESVEA class changes**.
+The main result is **how often a patient's ESVEA status changes** compared with the ECG.
 @ (click) Point to: RO4b · Selection (cohort) + Wearable-based selection vs clinical risk scores + at equal monitoring capacity
-In **RO4b**, the wearable-based selection is compared with clinical risk scores when each method may choose the same number of patients.
+In **RO4b**, patients chosen by the watch are compared with those chosen by risk scores, each choosing the same number.
 @ (click) Point to: Descriptive: no outcome is collected
-This part only describes agreement, because we do not follow patients up for AF.
+This only describes agreement, as we do not follow patients up for AF.
 ? If asked why no net reclassification improvement: it needs events and non-events, and the cohort is too small for that.
-CLOCK | By here: 15:50
+CLOCK | By here: 16:10
 
-## 19 | Preliminary Findings (1): Cross-Device Pilot | 0:55
+## 19 | Preliminary Findings (1): Cross-Device Pilot | 0:50
 @ (click) Point to: 33 held-out subjects + subject-level splits
-First, a beat-graph model was tested on **33 unseen subjects** from four cohorts, split by patient.
+First pilot: a beat-graph model was tested on **33 unseen subjects** from four groups, split by patient.
 @ (click) Point to: Ranking transferred; the operating point did not.
-Note the two results in red.
+The two results in red are the key ones.
 @ (click) Point to: AF vs rest AUROC + 1.000 (1.000 to 1.000) + 0.995 (0.989 to 1.000) + 0.995 (0.993 to 0.997) + AUROC ≥ 0.995
-**Ranking transferred**: the model still ranked AF above other rhythms; the AUROC, [[ranking accuracy, 0.5 to 1,]] was 0.995 or higher on every device.
+**Ranking transferred**: the model still ranked AF above other rhythms; AUROC, [[ranking accuracy, 0.5 to 1,]] was 0.995 or higher on every device.
 @ (click) Point to: AF recall at validation thresholds 0.393 / 0.505 + 45% / 15% + recall at 0.393 fell to 45
-**The operating point did not**: a cut-off fixed on one device missed AF on another. Recall, [[share of AF caught,]] fell to **45%** on MIMIC-III, [[an intensive-care database]].
+**The operating point did not**: a cut-off from one device missed AF on another. Recall, [[the share of AF caught,]] fell to **45%** on MIMIC-III, [[an intensive-care database]].
 @ (click) Point to: Why it matters here: + Scores are therefore calibrated
-Why it matters here: our estimate adds up probabilities, so the scores must be adjusted to each device.
+Why it matters: our estimate sums probabilities, so scores must be adjusted per device.
 @ (click) Point to: What this pilot does not show: + the task is AF rather than ectopy burden
-What this pilot does not show: the task is AF rather than ectopy burden.
+What it does not show: it studied AF windows, not ectopy counts.
 
 ## 20 | Preliminary Findings (2): Filtering Removes Ectopy | 0:45
 @ (click) Point to: First RQ1.2 analysis on Icentia11k beat labels: 298 patients
-Second, in 298 Icentia11k patients:
+Second, a standard cleaning filter in 298 Icentia11k patients.
 @ (click) Point to: Coupling interval ending at a PAC + 60.9 + Normal to normal + 8.8
-At the usual 20% threshold, the filter removes **60.9%** of PAC intervals against **8.8%** of normal intervals.
+At the usual 20% setting it removes **60.9%** of intervals at early atrial beats, against **8.8%** of normal intervals.
 @ (click) Point to: About 7 times more PAC intervals removed than normal ones + no threshold keeps most PACs
-That is about seven times more, and no threshold keeps most PACs.
+That is about seven times more, and no setting keeps most early beats.
 @ (click) Point to: Loss depends on burden: + 78.5 + 60.0
-And the loss depends on how much ectopy a patient has: **78.5%** in patients without ESVEA against **60.0%** with ESVEA.
+The loss depends on ectopy level: **78.5%** removed in patients without ESVEA, against **60.0%** in those with it.
 @ (click) Point to: One correction factor therefore cannot restore the count
-So no single correction can restore the count, and uncertain beats are kept as model input.
+So no single correction restores the count; uncertain beats are kept.
 @ (click) Point to: Enough high-burden patients for RO4a: + 67 of 298 (22.5%)
-Also, 67 of the 298 patients reach the ESVEA cut-off, enough for RO4a.
+67 of 298 reach the ESVEA cut-off, enough for RO4a.
 @ (click) Point to: Limits: + these are ECG intervals, not PPG
-One limit: these are ECG intervals, not PPG.
+One limit: these are ECG intervals, not watch intervals.
 
-## 21 | Preliminary Findings (3): From Results to the Full Study | 0:45
+## 21 | Preliminary Findings (3): From Results to the Full Study | 0:40
 @ (click) Point to: Filtering loss, 298 Icentia11k patients (slide 20) + Flagged beats stay as model input + H1 tested on new patients (set P1)
-The filtering result is why uncertain beats stay in, and its prediction, H1, is tested on new patients.
+The filtering result is why uncertain beats stay in; its prediction, H1, is tested on new patients.
 @ (click) Point to: Cross-device pilot, 33 held-out subjects (slide 19) + scores are calibrated
 The pilot is why scores are adjusted to each device.
 @ (click) Point to: Pulsewatch retention pre-check, 8 subjects + Not passed + estimated in RO2 with a detector sensitivity analysis
-Our early check of how many beats the watch keeps during movement **did not pass**: the answer changed with the beat-detection method, so RO2 tests several methods.
+Our check of beats kept during movement **did not pass**: it depended on the detection method, so RO2 tests several.
 @ (click) Point to: Icentia11k clock-time check + training uses pseudo-days
 Icentia11k recordings have no time of day, so training uses artificial days built from each patient's recordings.
 @ (click) Point to: only then is the held-out set (P3) opened for RO4a
 And the patients kept aside for testing are used only after the model is fixed.
-CLOCK | By here: 18:15
+CLOCK | By here: 18:25
 
-## 22 | Risks, Ethics and Data Access | 0:45
+## 22 | Risks, Ethics and Data Access | 0:35
 @ (click) Point to: 7-day wear not tolerated (Tse et al., 2024) + Wear log; scheduled contacts; recruit about 40
-The principal risk is that continuous 7-day wear is not tolerated; we use a wear log, scheduled contacts and recruit about 40.
+The main risk is 7-day wear not tolerated; we use a wear log, check-ins, and recruit about 40.
 @ (click) Point to: Under-recruitment at PPUM + Device not yet received + ST-GNN no better than baselines
-The others are recruiting enough patients, the device not yet received, and the model not beating simpler models; each has a plan.
+Others: recruitment, the device, and the model not beating simpler ones; each has a plan.
 @ (click) Point to: Fallback: + RO3 becomes a device-verification dataset
-The **fallback** is this: if ethics approval or the device is not secured by semester 4, RO3 becomes a device-testing dataset, and RO1, RO2 and RO4a go ahead unchanged.
+The **fallback**: if ethics approval or the device is not ready by semester 4, RO3 becomes a device-testing dataset; RO1, RO2 and RO4a go ahead unchanged.
 @ (click) Point to: Ethics: + participants are told the study is not clinical monitoring
-On ethics: approval from the PPUM ethics committee, written consent, and participants are told the watch is not monitored by clinicians.
+On ethics: PPUM ethics approval, written consent, and participants told no clinician watches their data.
 
 ## 23 | Expected Contributions, Schedule and Publications | 0:40
 @ (click) Point to: the first decomposition of ectopy lost from waveform to filtered intervals
-The contributions, one per objective. To our knowledge, the first breakdown of how much ectopy is lost from pulse signal to filtered intervals.
+Contributions, one per objective.
 @ (click) Point to: the first coverage-aware estimator of daily atrial ectopy
+To our knowledge, the first breakdown of how much ectopy is lost from pulse signal to filtered intervals.
+
 To our knowledge, the first daily ectopy estimate from smartwatch intervals that accounts for unrecorded hours.
 @ (click) Point to: A post-stroke smartwatch beat-interval dataset
-A post-stroke smartwatch beat-interval dataset.
+A smartwatch dataset from stroke survivors.
 @ (click) Point to: How often a wearable estimate reclassifies ESVEA
 And how often a watch estimate changes a patient's ESVEA status.
 @ (click) Point to: thesis submission 8 May 2029
@@ -305,7 +305,7 @@ We are now in semester 2. **Thesis submission is 8 May 2029.**
 Three journal papers and one conference paper are planned.
 
 ## 24 | Thank you | 0:20
-To close: ectopy guides who gets monitored, but it has not been validated on smartwatches, not tested after stroke, and no method accounts for the hours the watch misses. This study addresses all three.
+To close: ectopy guides who gets monitored, but it is unmeasured by smartwatch, untested at home after stroke, and no method accounts for missed hours. This study addresses all three.
 
 Thank you. I welcome your questions and comments.
 

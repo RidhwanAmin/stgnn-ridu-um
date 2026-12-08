@@ -6,7 +6,11 @@ const {
 
 const FONT = "Arial";
 const pt = (n) => n * 2; // docx sizes are half-points
-const src = fs.readFileSync("script.txt", "utf8");
+const IN = process.argv[2] || "script.txt";
+const OUT = process.argv[3] || "../Proposal_Defence_Script_20min.docx";
+const TITLE = process.argv[4] || "Proposal Defence: Presentation Script";
+const SUB = process.argv[5] || "about 20 minutes";
+const src = fs.readFileSync(IN, "utf8");
 
 function runs(text, base = {}) {
   const out = [];
@@ -24,9 +28,9 @@ function runs(text, base = {}) {
 
 const children = [];
 // Cover
-children.push(new Paragraph({ spacing: { after: 240 }, children: [new TextRun({ text: "Proposal Defence: Presentation Script", bold: true, size: pt(24), font: FONT })] }));
+children.push(new Paragraph({ spacing: { after: 240 }, children: [new TextRun({ text: TITLE, bold: true, size: pt(24), font: FONT })] }));
 children.push(new Paragraph({ spacing: { after: 120 }, children: [new TextRun({ text: "Estimating Atrial Ectopy Burden from Smartwatch Beat Intervals", size: pt(16), font: FONT })] }));
-children.push(new Paragraph({ spacing: { after: 360 }, children: [new TextRun({ text: "Ridhwan Amin Azhari Bin Zabidi · about 20 minutes · 24 slides", size: pt(14), color: "555555", font: FONT })] }));
+children.push(new Paragraph({ spacing: { after: 360 }, children: [new TextRun({ text: `Ridhwan Amin Azhari Bin Zabidi · ${SUB} · 24 slides`, size: pt(14), color: "555555", font: FONT })] }));
 children.push(new Paragraph({ spacing: { after: 120 }, children: [new TextRun({ text: "How to use", bold: true, size: pt(16), font: FONT })] }));
 for (const l of [
   "Read the normal text aloud. Bold marks the number or message to stress.",
@@ -80,4 +84,4 @@ const doc = new Document({
     children,
   }],
 });
-Packer.toBuffer(doc).then((b) => { fs.writeFileSync("../Proposal_Defence_Script_20min.docx", b); console.log("written"); });
+Packer.toBuffer(doc).then((b) => { fs.writeFileSync(OUT, b); console.log("written"); });
