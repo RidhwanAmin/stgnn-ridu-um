@@ -25,7 +25,7 @@
    ]
   ],
   [
-   "So ectopy is measurable",
+   "So ectopy shows up",
    [
     "measurable in far more patients than AF"
    ]
@@ -33,14 +33,14 @@
  ],
  "3": [
   [
-   "Longer monitoring",
+   "Monitoring for longer",
    [
     "a limited resource, so it must be allocated",
     "Duration drives yield:"
    ]
   ],
   [
-   "The first way is ectopy",
+   "The first way to choose",
    [
     "Ectopy as selector:",
     "40% beyond 1,500"
@@ -61,7 +61,7 @@
    ]
   ],
   [
-   "A smartwatch could observe",
+   "A smartwatch could measure",
    [
     "The smartwatch:",
     "coverage (share of usable recording) is partial"
@@ -70,7 +70,7 @@
  ],
  "4": [
   [
-   "This leads to three",
+   "So there are three",
    [
     "Atrial ectopy burden is among the strongest selectors",
     "every threshold was derived on Holter ECG"
@@ -84,7 +84,7 @@
    ]
   ],
   [
-   "Third, missing time",
+   "Third, the hours the watch misses",
    [
     "Missing time is not random",
     "the hours it misses are those richest in ectopy"
@@ -99,13 +99,13 @@
  ],
  "5": [
   [
-   "The aim is",
+   "The aim:",
    [
     "Aim:"
    ]
   ],
   [
-   "There are four objectives",
+   "**RO1**",
    [
     "RO1: To investigate the information lost"
    ]
@@ -137,28 +137,28 @@
  ],
  "6": [
   [
-   "The clinical question",
+   "The question is",
    [
     "Selecting post-stroke survivors for prolonged rhythm monitoring",
     "Predicting recurrence; deciding anticoagulation"
    ]
   ],
   [
-   "The signal is",
+   "We use the beat intervals",
    [
     "Beat intervals and per-beat quality flags from a consumer smartwatch",
     "Raw PPG waveform; on-device ECG"
    ]
   ],
   [
-   "One boundary",
+   "**Our patients do not",
    [
     "Concurrent Holter alongside the watch",
     "ECG beat labels in Icentia11k (RO1, RO2, RO4a)"
    ]
   ],
   [
-   "The significance is",
+   "The significance:",
    [
     "Selection without consuming Holter capacity"
    ]
@@ -172,7 +172,7 @@
  ],
  "7": [
   [
-   "The first group",
+   "On choosing patients",
    [
     "Gladstone et al. (2015)",
     "Atrial premature beats the only significant AF predictor at 30 days",
@@ -204,7 +204,7 @@
    ]
   ],
   [
-   "The alternative is",
+   "For clinical scores",
    [
     "Mele et al. (2025)",
     "Best AUROC 0.697; no score adequate",
@@ -228,7 +228,7 @@
  ],
  "8": [
   [
-   "The second group",
+   "On wearables",
    [
     "Mittal et al. (2021)",
     "PACs the most common cause of false AF",
@@ -275,7 +275,7 @@
    ]
   ],
   [
-   "So wearable evidence",
+   "So wearable studies",
    [
     "stops at window classification",
     "night-weighted while PACs peak by day",
@@ -285,7 +285,7 @@
  ],
  "9": [
   [
-   "Four gaps follow",
+   "Four gaps, one",
    [
     "1. Measurement",
     "Beat intervals carry ectopy",
@@ -368,7 +368,7 @@
    ]
   ],
   [
-   "The contributions are",
+   "The contributions:",
    [
     "Contributions:",
     "methodological",
@@ -376,7 +376,7 @@
    ]
   ],
   [
-   "**The graph is a means",
+   "**The graph model is a tool",
    [
     "The graph is a means, tested against baselines, not the claim."
    ]
@@ -384,7 +384,7 @@
  ],
  "11": [
   [
-   "Two routes select",
+   "There are two ways",
    [
     "Clinical risk scores",
     "Atrial ectopy burden (ESVEA)"
@@ -404,14 +404,14 @@
    ]
   ],
   [
-   "The input is",
+   "Input: beat",
    [
     "Input (independent construct):",
     "Output (dependent construct):"
    ]
   ],
   [
-   "**Coverage is",
+   "**How many hours",
    [
     "Condition (moderating construct):"
    ]
@@ -419,7 +419,7 @@
  ],
  "12": [
   [
-   "The methodology has",
+   "Four phases",
    [
     "Phase 1 · RO1 · Investigate information loss",
     "the same recordings classified from the waveform and from intervals alone",
@@ -478,7 +478,7 @@
    ]
   ],
   [
-   "Icentia11k beats are",
+   "Icentia11k beats were",
    [
     "Label quality:",
     "about 24% are unclassifiable"
@@ -487,7 +487,7 @@
  ],
  "14": [
   [
-   "Beat intervals discard",
+   "Beat intervals lose",
    [
     "Beat intervals discard the P wave that separates PACs from other premature beats",
     "RO1 measures the resulting loss in three parts"
@@ -520,7 +520,7 @@
  ],
  "15": [
   [
-   "This is the core slide",
+   "The core slide",
    [
     "Design aim:",
     "estimate a daily atrial ectopy rate from the intervals a watch reports, and state when it cannot"
@@ -558,7 +558,7 @@
    ]
   ],
   [
-   "These are summed",
+   "These are added up",
    [
     "Estimate (d):",
     "weighted for beats lost silently at motion",
@@ -597,7 +597,7 @@
    ]
   ],
   [
-   "The event head",
+   "Every beat gets",
    [
     "4 · Beat probabilities",
     "The event head scores every beat; scores are calibrated before use."
@@ -612,7 +612,7 @@
    ]
   ],
   [
-   "ESVEA is called",
+   "A patient has ESVEA",
    [
     "≥480 per day",
     "against classical, rule-based and sequence baselines and by ablation"
@@ -621,7 +621,7 @@
  ],
  "17": [
   [
-   "RO3 constructs",
+   "RO3 builds",
    [
     "Intervals, per-beat flags, gaps and accelerometer, linked to routine records"
    ]
@@ -668,7 +668,7 @@
  ],
  "18": [
   [
-   "RO4 has two parts",
+   "In **RO4a**",
    [
     "RO4a · Substitution (Icentia11k)",
     "Held-out patients (not used in RO1 or RO2)",
@@ -676,7 +676,7 @@
    ]
   ],
   [
-   "using four operators",
+   "using four kinds of loss",
    [
     "Flags and silent loss",
     "Coverage gaps",
@@ -685,7 +685,7 @@
    ]
   ],
   [
-   "The main metric",
+   "The main result is",
    [
     "Metrics: reclassification rate"
    ]
@@ -699,7 +699,7 @@
    ]
   ],
   [
-   "This part is descriptive",
+   "This part only describes",
    [
     "Descriptive: no outcome is collected"
    ]
@@ -707,14 +707,14 @@
  ],
  "19": [
   [
-   "Two preliminary results",
+   "First, a beat-graph",
    [
     "33 held-out subjects",
     "subject-level splits"
    ]
   ],
   [
-   "The two results in red",
+   "Note the two",
    [
     "Ranking transferred; the operating point did not."
    ]
@@ -754,7 +754,7 @@
  ],
  "20": [
   [
-   "The second result",
+   "Second, in 298",
    [
     "First RQ1.2 analysis on Icentia11k beat labels: 298 patients"
    ]
@@ -784,7 +784,7 @@
    ]
   ],
   [
-   "So one correction",
+   "So no single correction",
    [
     "One correction factor therefore cannot restore the count"
    ]
@@ -806,7 +806,7 @@
  ],
  "21": [
   [
-   "Each result shaped",
+   "The filtering result",
    [
     "Filtering loss, 298 Icentia11k patients (slide 20)",
     "Flagged beats stay as model input",
@@ -821,7 +821,7 @@
    ]
   ],
   [
-   "The Pulsewatch retention pre-check",
+   "Our early check",
    [
     "Pulsewatch retention pre-check, 8 subjects",
     "Not passed",
@@ -829,14 +829,14 @@
    ]
   ],
   [
-   "Icentia11k segments are untimed",
+   "Icentia11k recordings have no time",
    [
     "Icentia11k clock-time check",
     "training uses pseudo-days"
    ]
   ],
   [
-   "And the held-out set",
+   "And the patients kept aside",
    [
     "only then is the held-out set (P3) opened for RO4a"
    ]
@@ -881,7 +881,7 @@
    ]
   ],
   [
-   "To our knowledge, the first coverage",
+   "To our knowledge, the first daily ectopy",
    [
     "the first coverage-aware estimator of daily atrial ectopy"
    ]
