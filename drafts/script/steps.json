@@ -163,18 +163,54 @@
   [
    "The first group",
    [
-    "every ectopy measure needs a Holter"
+    "Gladstone et al. (2015)",
+    "Atrial premature beats the only significant AF predictor at 30 days",
+    "Ectopy from a single 24-h Holter"
+   ]
+  ],
+  [
+   "Shimada showed",
+   [
+    "Shimada et al. (2024)",
+    "AF 15.5%, 44.0%, 71.4% per year by PAC group",
+    "Ectopy from one Holter"
+   ]
+  ],
+  [
+   "Haeusler's MonDAFIS",
+   [
+    "Haeusler et al. (2025)",
+    "ESVEA 25.3% vs AF 3.3%",
+    "In-hospital Holter only, not after discharge"
+   ]
+  ],
+  [
+   "The newest score",
+   [
+    "Maille et al. (2026)",
+    "PAC >200/24 h scores 2 points",
+    "Holter-derived; internal validation only"
    ]
   ],
   [
    "The alternative is",
    [
+    "Mele et al. (2025)",
+    "Best AUROC 0.697; no score adequate",
+    "Scores unstable; single centre"
+   ]
+  ],
+  [
+   "The largest synthesis",
+   [
+    "Helbitz et al. (2025)",
     "none excellent on external validation"
    ]
   ],
   [
-   "So scores that avoid",
+   "So ectopy predicts",
    [
+    "every ectopy measure needs a Holter",
     "unstable across cohorts"
    ]
   ]
@@ -183,30 +219,55 @@
   [
    "The second group",
    [
-    "sensitivity 83%"
+    "Mittal et al. (2021)",
+    "PACs the most common cause of false AF",
+    "Subcutaneous ECG, not PPG"
    ]
   ],
   [
-   "But it merges",
+   "The closest work",
    [
+    "Han et al. (2026)",
+    "sensitivity 83%",
     "PAC and PVC merged; scores 30-s windows, not counts"
+   ]
+  ],
+  [
+   "Vargova separated",
+   [
+    "Vargova et al. (2026)",
+    "Beat-level PAC vs PVC, F1 0.76 on real PPG",
+    "Beat class, not a daily count; abstract"
+   ]
+  ],
+  [
+   "Ding found",
+   [
+    "Ding et al. (2023)",
+    "Watch worn on 21.2 of 30 days",
+    "Days worn, not analysable hours"
    ]
   ],
   [
    "The last two rows",
    [
-    "above 94% midnight to 6 AM"
+    "Merschel & Reinhardt (2022)",
+    "above 94% midnight to 6 AM",
+    "Healthy adults, not stroke survivors"
    ]
   ],
   [
    "while frequent premature",
    [
+    "Larsen et al. (2016)",
     "Frequent PACs lowest about 6 AM, peak about 3 PM"
    ]
   ],
   [
-   "And no study reports",
+   "So wearable evidence",
    [
+    "stops at window classification",
+    "night-weighted while PACs peak by day",
     "no study reports a smartwatch-derived daily PAC count"
    ]
   ]
