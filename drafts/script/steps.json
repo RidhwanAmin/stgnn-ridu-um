@@ -35,30 +35,35 @@
   [
    "Longer monitoring",
    [
-    "a limited resource, so it must be allocated"
+    "a limited resource, so it must be allocated",
+    "Duration drives yield:"
    ]
   ],
   [
    "The first way is ectopy",
    [
-    "Ectopy as selector:"
+    "Ectopy as selector:",
+    "40% beyond 1,500"
    ]
   ],
   [
    "The second is clinical risk scores",
    [
-    "Clinical scores as the alternative:"
+    "Clinical scores as the alternative:",
+    "0.54 to 0.94 across cohorts"
    ]
   ],
   [
    "One day of ECG",
    [
+    "One ECG (electrical heart recording) day is not enough:",
     "first-day sensitivity for ESVEA was 44.6%"
    ]
   ],
   [
    "A smartwatch could observe",
    [
+    "The smartwatch:",
     "coverage (share of usable recording) is partial"
    ]
   ]
@@ -67,19 +72,22 @@
   [
    "This leads to three",
    [
+    "Atrial ectopy burden is among the strongest selectors",
     "every threshold was derived on Holter ECG"
    ]
   ],
   [
-   "Second, smartwatch studies",
+   "Second, smartwatch",
    [
+    "performance is reported only as window classification",
     "have not been quantified"
    ]
   ],
   [
    "Third, missing time",
    [
-    "Missing time is not random"
+    "Missing time is not random",
+    "the hours it misses are those richest in ectopy"
    ]
   ],
   [
@@ -131,19 +139,22 @@
   [
    "The clinical question",
    [
-    "Selecting post-stroke survivors for prolonged rhythm monitoring"
+    "Selecting post-stroke survivors for prolonged rhythm monitoring",
+    "Predicting recurrence; deciding anticoagulation"
    ]
   ],
   [
    "The signal is",
    [
-    "Beat intervals and per-beat quality flags from a consumer smartwatch"
+    "Beat intervals and per-beat quality flags from a consumer smartwatch",
+    "Raw PPG waveform; on-device ECG"
    ]
   ],
   [
    "One boundary",
    [
-    "Concurrent Holter alongside the watch"
+    "Concurrent Holter alongside the watch",
+    "ECG beat labels in Icentia11k (RO1, RO2, RO4a)"
    ]
   ],
   [
@@ -276,25 +287,36 @@
   [
    "Four gaps follow",
    [
-    "1. Measurement"
+    "1. Measurement",
+    "Beat intervals carry ectopy",
+    "The error of a derived daily ectopic-beat count",
+    "RO1, RO2"
    ]
   ],
   [
    "**Delivery**",
    [
-    "2. Delivery"
+    "2. Delivery",
+    "Wear and PPG quality are partial and night-weighted",
+    "A post-stroke dataset of smartwatch beat intervals with quality flags",
+    "RO3"
    ]
   ],
   [
    "**Method**",
    [
-    "3. Method"
+    "3. Method",
+    "missing data are usually deleted",
+    "treats the per-beat quality flag and unobserved time as inputs to a count"
    ]
   ],
   [
    "**Utility**",
    [
-    "4. Utility"
+    "4. Utility",
+    "Scores discriminate inconsistently",
+    "How often a wearable estimate reclassifies ESVEA",
+    "RO4"
    ]
   ],
   [
@@ -308,13 +330,49 @@
   [
    "On novelty",
    [
+    "Han et al. (2026)",
+    "PACs and PVCs merged; windows, not counts",
     "Daily PAC count with its error against ECG"
+   ]
+  ],
+  [
+   "Chen's sensitivity",
+   [
+    "Chen et al. (2024)",
+    "PAC/PVC sensitivity 0.664",
+    "Count error measured at each ectopy burden"
+   ]
+  ],
+  [
+   "Bhurane classifies",
+   [
+    "Bhurane et al. (2026)",
+    "Window classification",
+    "Count-level validation against ECG truth"
+   ]
+  ],
+  [
+   "Schoels used",
+   [
+    "Schoels et al. (2025)",
+    "In-hospital ECG; ectopic beats interpolated away",
+    "Ectopy estimated explicitly from wearable intervals after discharge"
+   ]
+  ],
+  [
+   "Siejko showed",
+   [
+    "Siejko et al. (2025)",
+    "daily PVC burden r = 0.95 vs Holter despite 80.1% beat sensitivity",
+    "Same count-level logic for PACs"
    ]
   ],
   [
    "The contributions are",
    [
-    "Contributions:"
+    "Contributions:",
+    "methodological",
+    "empirical"
    ]
   ],
   [
@@ -401,24 +459,28 @@
   [
    "For RO1, RO2 and RO4a",
    [
-    "Expert window labels; ECG beat labels"
+    "Expert window labels; ECG beat labels",
+    "ECG beat labels, summed to one reference rate per patient",
+    "ECG beat labels → reference ESVEA status"
    ]
   ],
   [
    "For RO2 the primary",
    [
-    "MAE (mean absolute error)"
+    "MAE (mean absolute error) of the daily-equivalent count"
    ]
   ],
   [
    "For RO3 and RO4b",
    [
-    "None (no concurrent ECG); judged against pre-set criteria"
+    "None (no concurrent ECG); judged against pre-set criteria",
+    "None (agreement only)"
    ]
   ],
   [
    "Icentia11k beats are",
    [
+    "Label quality:",
     "about 24% are unclassifiable"
    ]
   ]
@@ -784,7 +846,8 @@
   [
    "The principal risk",
    [
-    "7-day wear not tolerated"
+    "7-day wear not tolerated (Tse et al., 2024)",
+    "Wear log; scheduled contacts; recruit about 40"
    ]
   ],
   [
@@ -798,13 +861,15 @@
   [
    "The **fallback**",
    [
-    "Fallback:"
+    "Fallback:",
+    "RO3 becomes a device-verification dataset"
    ]
   ],
   [
    "On ethics",
    [
-    "Ethics:"
+    "Ethics:",
+    "participants are told the study is not clinical monitoring"
    ]
   ]
  ],
