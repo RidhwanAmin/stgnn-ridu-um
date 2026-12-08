@@ -364,27 +364,34 @@
  ],
  "14": [
   [
-   "RO1 measures",
+   "Beat intervals discard",
    [
-    "1. Morphology"
+    "Beat intervals discard the P wave that separates PACs from other premature beats",
+    "RO1 measures the resulting loss in three parts"
    ]
   ],
   [
-   "[[Intervals lose the P wave",
+   "**Morphology**",
    [
-    "Beat intervals discard the P wave"
+    "1. Morphology",
+    "classified once from the PPG waveform and once from beat intervals alone",
+    "the loss from absent pulse shape"
    ]
   ],
   [
    "**Filtering**",
    [
-    "2. Filtering"
+    "2. Filtering",
+    "Two deployed rejection rules are applied at each threshold",
+    "recorded as a retention curve"
    ]
   ],
   [
    "**Origin**",
    [
-    "3. Origin"
+    "3. Origin",
+    "compared with the PAC-only count",
+    "stratified by ectopy burden"
    ]
   ]
  ],
@@ -392,69 +399,100 @@
   [
    "This is the core slide",
    [
-    "Input (a):"
+    "Design aim:",
+    "estimate a daily atrial ectopy rate from the intervals a watch reports, and state when it cannot"
+   ]
+  ],
+  [
+   "Please follow one beat",
+   [
+    "Input (a):",
+    "beat intervals, the per-beat quality flag and motion",
+    "filtering deletes 61% of PAC intervals against 9% of normal ones"
    ]
   ],
   [
    "At the **beat scale**",
    [
-    "Beat scale (b, c):"
+    "Beat scale (b, c):",
+    "each window becomes a graph",
+    "a PAC is defined by its neighbours"
    ]
   ],
   [
    "At the **epoch scale**",
    [
-    "Epoch scale (c):"
+    "Epoch scale (c):",
+    "link windows across the day",
+    "ESVEA is a daily quantity, but the watch observes the day in fragments"
    ]
   ],
   [
    "The **output**",
    [
-    "Output (d):"
+    "Output (d):",
+    "calibrated PAC probability"
+   ]
+  ],
+  [
+   "These are summed",
+   [
+    "Estimate (d):",
+    "weighted for beats lost silently at motion",
+    "divided by observed time per block"
    ]
   ],
   [
    "Finally,",
    [
-    "coverage gate withholds a day with too little data"
+    "the coverage gate withholds a day with too little data"
    ]
   ]
  ],
  "16": [
   [
-   "This is the same model",
+   "Follow the red beat",
    [
-    "1 · Watch output"
+    "1 · Watch output",
+    "The watch reports beats, not a waveform.",
+    "interval, quality flag and motion; gaps marked as unobserved time"
    ]
   ],
   [
    "Each window becomes",
    [
-    "2 · Beat graph"
+    "2 · Beat graph",
+    "beats joined to neighbours in time and to beats with similar intervals",
+    "one node per beat, read against its context"
    ]
   ],
   [
    "Windows are joined",
    [
-    "3 · Epoch graph"
+    "3 · Epoch graph",
+    "Windows are joined across the day; gaps stay visible to the model."
    ]
   ],
   [
-   "Every beat gets",
+   "The event head",
    [
-    "4 · Beat probabilities"
+    "4 · Beat probabilities",
+    "The event head scores every beat; scores are calibrated before use."
    ]
   ],
   [
-   "In each 6-hour",
+   "The probabilities are summed",
    [
-    "5 · Daily estimate"
+    "5 · Daily estimate",
+    "summed in each 6-hour block",
+    "a daily count, or no value if any block is too thin"
    ]
   ],
   [
    "ESVEA is called",
    [
-    "≥480 per day"
+    "≥480 per day",
+    "against classical, rule-based and sequence baselines and by ablation"
    ]
   ]
  ],
@@ -468,13 +506,13 @@
   [
    "Participants are",
    [
-    "Adults after ischaemic stroke or TIA, no known AF"
+    "Adults after ischaemic stroke or TIA, no known AF; consecutive sampling"
    ]
   ],
   [
    "They wear a Garmin",
    [
-    "7 days continuous wear"
+    "7 days continuous wear; one short daily charging window"
    ]
   ],
   [
@@ -486,6 +524,7 @@
   [
    "The primary outcome",
    [
+    "Primary feasibility outcome",
     "Proportion of participants with ≥3 valid days"
    ]
   ],
@@ -498,7 +537,9 @@
   [
    "For **benchmark models**",
    [
-    "Benchmark models:"
+    "Benchmark models:",
+    "Poincaré rule, GRU-D, transformer",
+    "compared on computable days, day-to-day stability"
    ]
   ]
  ],
@@ -506,7 +547,9 @@
   [
    "RO4 has two parts",
    [
-    "RO4a · Substitution (Icentia11k)"
+    "RO4a · Substitution (Icentia11k)",
+    "Held-out patients (not used in RO1 or RO2)",
+    "degraded and re-estimated by the frozen RO2 model"
    ]
   ],
   [
@@ -519,15 +562,23 @@
    ]
   ],
   [
+   "The main metric",
+   [
+    "Metrics: reclassification rate"
+   ]
+  ],
+  [
    "In **RO4b**",
    [
-    "RO4b · Selection (cohort)"
+    "RO4b · Selection (cohort)",
+    "Wearable-based selection vs clinical risk scores",
+    "at equal monitoring capacity"
    ]
   ],
   [
    "This part is descriptive",
    [
-    "no outcome is collected"
+    "Descriptive: no outcome is collected"
    ]
   ]
  ],
