@@ -302,25 +302,37 @@
   [
    "The methodology has",
    [
-    "Phase 1 · RO1 · Investigate information loss"
+    "Phase 1 · RO1 · Investigate information loss",
+    "the same recordings classified from the waveform and from intervals alone",
+    "share of ectopic beats the filters delete",
+    "loss rates that justify keeping flagged beats as model input"
    ]
   ],
   [
    "**Phase 2**",
    [
-    "Phase 2 · RO2 · Develop two-scale ST-GNN"
+    "Phase 2 · RO2 · Develop two-scale ST-GNN",
+    "a beat-graph links beats within each window; an epoch-graph links windows across the day",
+    "published classical, rule-based and sequence models, re-implemented",
+    "a frozen model (fixed before testing)"
    ]
   ],
   [
    "**Phase 3**",
    [
-    "Phase 3 · RO3 · Construct and evaluate the dataset"
+    "Phase 3 · RO3 · Construct and evaluate the dataset",
+    "do post-stroke survivors yield enough usable watch data over 7 days?",
+    "a post-stroke beat-interval dataset",
+    "ST-GNN against published benchmark models on reliability"
    ]
   ],
   [
    "**Phase 4**",
    [
-    "Phase 4 · RO4 · Substitute and validate"
+    "Phase 4 · RO4 · Substitute and validate",
+    "4a, Icentia11k:",
+    "4b, cohort:",
+    "reclassification rate"
    ]
   ]
  ],

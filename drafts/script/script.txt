@@ -109,7 +109,7 @@ The contributions are of three types: methodological, treating the quality flag 
 **The graph is a means, tested against baselines. It is not the claim.**
 CLOCK | By here: 8:30
 
-## 11 | Conceptual Framework | 0:30
+## 11 | Conceptual Framework | 0:25
 @ (click) Point to: Clinical risk scores + Atrial ectopy burden (ESVEA)
 The framework follows from the gaps. Two routes select patients: clinical risk scores, or atrial ectopy burden.
 @ (click) Point to: Holter or in-hospital ECG + Smartwatch beat intervals
@@ -121,19 +121,19 @@ The input is observed beat intervals with quality flags. The output is the daily
 @ (click) Point to: Condition (moderating construct):
 **Coverage is the condition that decides whether a value is reported.**
 
-## 12 | Research Methodology: Overview | 0:55
-@ (click) Point to: Phase 1 · RO1 · Investigate information loss
+## 12 | Research Methodology: Overview | 1:05
+@ (click) Point to: Phase 1 · RO1 · Investigate information loss + the same recordings classified from the waveform and from intervals alone + share of ectopic beats the filters delete + loss rates that justify keeping flagged beats as model input
 The methodology has four phases, each handing on to the next.
 
-**Phase 1** investigates information loss, on Pulsewatch and Icentia11k. It hands on the loss rates that justify keeping flagged beats.
-@ (click) Point to: Phase 2 · RO2 · Develop two-scale ST-GNN
-**Phase 2** develops the two-scale ST-GNN and compares it with published classical, rule-based and sequence models, re-implemented. It hands on a frozen model.
-@ (click) Point to: Phase 3 · RO3 · Construct and evaluate the dataset
-**Phase 3** constructs and evaluates the dataset: adults after ischaemic stroke or TIA, [[a mini-stroke that resolves within a day,]] 7 days of continuous wear, recruiting about 40 to analyse at least 34.
-@ (click) Point to: Phase 4 · RO4 · Substitute and validate
-**Phase 4** substitutes and validates: part 4a on held-out Icentia11k patients, and part 4b in the cohort.
+**Phase 1** investigates information loss. The same recordings are classified from the waveform and from intervals alone, and we measure the share of ectopic beats the filters delete. It hands on the loss rates that justify keeping flagged beats as model input.
+@ (click) Point to: Phase 2 · RO2 · Develop two-scale ST-GNN + a beat-graph links beats within each window; an epoch-graph links windows across the day + published classical, rule-based and sequence models, re-implemented + a frozen model (fixed before testing)
+**Phase 2** develops the two-scale ST-GNN: a beat-graph links beats within each window, and an epoch-graph links windows across the day. It is compared with published classical, rule-based and sequence models, re-implemented. It hands on a frozen model, fixed before testing.
+@ (click) Point to: Phase 3 · RO3 · Construct and evaluate the dataset + do post-stroke survivors yield enough usable watch data over 7 days? + a post-stroke beat-interval dataset + ST-GNN against published benchmark models on reliability
+**Phase 3** asks whether post-stroke survivors yield enough usable watch data over 7 days. It produces a post-stroke beat-interval dataset, judged against pre-set progression criteria, and compares the ST-GNN against published benchmark models on reliability.
+@ (click) Point to: Phase 4 · RO4 · Substitute and validate + 4a, Icentia11k: + 4b, cohort: + reclassification rate
+**Phase 4** substitutes and validates. In 4a, held-out Icentia11k patients are degraded to smartwatch-like intervals and checked against ECG labels. In 4b, the wearable's selections are compared with clinical risk scores. The main output is the reclassification rate.
 
-## 13 | Validation Matrix: Where the Truth Comes From | 0:50
+## 13 | Validation Matrix: Where the Truth Comes From | 0:45
 @ (click) Point to: Expert window labels; ECG beat labels
 This slide answers the question of what the truth is for each objective, and what we cannot claim.
 
@@ -192,7 +192,7 @@ ESVEA is called when the pooled count is **480 or more per day**. The model is j
 @ (click) Point to: Intervals, per-beat flags, gaps and accelerometer, linked to routine records
 RO3 constructs the dataset.
 @ (click) Point to: Adults after ischaemic stroke or TIA, no known AF
-Participants are adults after ischaemic stroke or TIA with no known AF, sampled consecutively at PPUM.
+Participants are adults after ischaemic stroke or TIA, [[a mini-stroke that resolves within a day,]] with no known AF, sampled consecutively at PPUM.
 @ (click) Point to: 7 days continuous wear
 They wear a Garmin watch continuously for **7 days**.
 @ (click) Point to: Recruit about 40 to analyse ≥34
