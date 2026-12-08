@@ -5,21 +5,30 @@ My research asks whether a smartwatch can measure **atrial ectopy**, [[extra ear
 
 In one sentence: a watch already worn at home could replace the Holter, [[a portable heart-rhythm recorder,]] that ectopy measurement needs today, **if we can estimate ectopy honestly, and say when the watch recorded too little to give a value**.
 
-## 2 | Background: Atrial Ectopy and the Monitoring Decision | 1:15
+## 2 | Background: Atrial Ectopy and the Monitoring Decision | 2:15
 @ (click) Point to: Excessive supraventricular ectopic activity (ESVEA)
-After an ischaemic stroke, [[a stroke caused by a blocked artery,]] we look for atrial fibrillation, or AF, [[an irregular rhythm that lets clots form in the heart,]] because finding AF changes treatment to anticoagulation, [[blood thinners that prevent another stroke]]. But AF comes and goes without symptoms, so short recordings often miss it. An earlier and more common sign is excessive supraventricular ectopic activity, or **ESVEA**: the upper chambers producing too many early beats, a sign of an atrium under strain.
+ESVEA, excessive supraventricular ectopic activity, means the heart's upper chambers produce too many early beats. It is usually symptomless, but it marks an upper chamber that is strained and structurally changed, which is the ground AF grows from.
 
 @ (click) Point to: 25.3%
-In a large stroke cohort, ESVEA was found in **25.3%** of patients,
+In a large cohort after acute ischaemic stroke, [[a stroke caused by a blocked artery,]] **25.3%** of patients had ESVEA on a Holter of at least 48 hours,
 
 @ (click) Point to: 3.3%
-while AF was found in only **3.3%** on the same Holter.
+but only **3.3%** had atrial fibrillation, or AF, [[an irregular rhythm that lets clots form in the heart,]] on the same Holter. So ESVEA is about eight times more common than AF at that point.
 
 @ (click) Point to: 18.5% vs 5.9%
-And over the next 24 months, new AF appeared in **18.5%** of patients with ESVEA, against **5.9%** of those without: about three times as often.
+Over the next 24 months, new AF appeared in **18.5%** of patients with ESVEA, against **5.9%** of those without: about three times as often.
+
+@ (click) Point to: ≥30 supraventricular ectopic complexes per hour or any run of ≥20 + ≥480 supraventricular beats per day
+How is ESVEA defined? The usual definition is **30 or more early beats an hour, or any run of 20**; stroke studies also use **480 or more early beats a day**. We match the definition before any comparison.
+
+@ (click) Point to: pooled HR (hazard ratio) 2.91 across 20 studies + HR 1.96 when censored at AF
+Across 20 studies, ESVEA nearly **triples the risk of AF** after stroke, a pooled hazard ratio of **2.91**, [[how many times the risk is multiplied]]. It also predicts stroke even when AF is excluded, hazard ratio **1.96**, so it marks risk on its own.
+
+@ (click) Point to: anticoagulation lowers ischaemic stroke in device-detected AF (RR, relative risk, 0.68) + more major bleeding (RR 1.62) + the absolute benefit is larger after prior stroke or TIA
+Finding AF matters because it changes treatment. Anticoagulation, [[blood thinners,]] **cuts ischaemic stroke by about a third** in device-detected AF, relative risk 0.68, at the cost of **more major bleeding**, relative risk 1.62. The **benefit is larger after a previous stroke or TIA**, which is our population.
 
 @ (click) Point to: measurable in far more patients than AF
-So ectopy can be seen in far more patients than AF, and before AF appears. That makes it useful for deciding who to monitor.
+So ectopy is seen in far more patients than AF, and before AF is found. That makes it a guide to **who should be monitored for longer**.
 
 ## 3 | Background: Monitoring Capacity and the Smartwatch | 1:15
 @ (click) Point to: a limited resource, so it must be allocated + Duration drives yield:
@@ -50,9 +59,9 @@ Third, the hours a watch misses are not random. It records best at night, when p
 @ (click) Point to: cannot currently be compared with ECG-derived thresholds
 Consequently, a watch-based ectopy value **cannot yet be compared with the ECG cut-offs**, or used to choose who gets longer monitoring.
 
-CLOCK | By here: 4:35
+CLOCK | By here: 5:35
 
-## 5 | Aim, Research Questions and Objectives | 1:50
+## 5 | Aim, Research Questions and Objectives | 1:40
 @ (click) Point to: Aim:
 So the aim is to find out whether smartwatch beat intervals can give a daily ectopy estimate whose error we have measured, from enough recorded hours after stroke. There are four objectives.
 
@@ -89,7 +98,7 @@ The significance: patients can be chosen for monitoring without using up Holter 
 @ (click) Point to: A coverage gate (rule withholding thin days)
 and a coverage gate: if the watch recorded too few hours on a day, no count is reported, rather than a misleading one.
 
-CLOCK | By here: 7:30
+CLOCK | By here: 8:20
 
 ## 7 | Literature Review: Selecting Patients for Monitoring | 1:05
 @ (click) Point to: Gladstone et al. (2015) + Atrial premature beats the only significant AF predictor at 30 days + Ectopy from a single 24-h Holter
@@ -173,7 +182,7 @@ So the contributions are a new method, new measurements, and evidence about feas
 @ (click) Point to: The graph is a means, tested against baselines, not the claim.
 **The graph model is a tool, tested against simpler models. It is not the main claim.**
 
-CLOCK | By here: 12:10
+CLOCK | By here: 13:00
 
 ## 11 | Conceptual Framework | 0:40
 @ (click) Point to: Clinical risk scores + Atrial ectopy burden (ESVEA)
@@ -191,7 +200,7 @@ The input is beat intervals with their quality flags. The output is the daily ec
 @ (click) Point to: Condition (moderating construct):
 **And the hours the watch recorded decide whether a value is reported at all.**
 
-## 12 | Research Methodology: Overview | 1:10
+## 12 | Research Methodology: Overview | 1:15
 @ (click) Point to: Phase 1 · RO1 · Investigate information loss + the same recordings classified from the waveform and from intervals alone + share of ectopic beats the filters delete + loss rates that justify keeping flagged beats as model input
 The method has four phases, each feeding the next. **Phase 1** compares the pulse signal with beat intervals on the same recordings, and measures how many early beats the usual cleaning filters delete. That tells us to keep beats the watch marks as uncertain, rather than delete them.
 
@@ -218,9 +227,9 @@ For RO3 and RO4b there is **no reference**, because no ECG is worn with the watc
 The Icentia11k beats were checked by trained technicians; about 24% could not be classified and are left out.
 
 ? If asked about days: Icentia11k segments carry no clock time, so the reference is a patient-level rate, not a true day.
-CLOCK | By here: 14:50
+CLOCK | By here: 15:45
 
-## 14 | RO1: Information Loss in Three Parts | 0:55
+## 14 | RO1: Information Loss in Three Parts | 1:00
 @ (click) Point to: Beat intervals discard the P wave that separates PACs from other premature beats + RO1 measures the resulting loss in three parts
 RO1. A beat interval loses the P wave, [[the ECG mark of the upper chambers firing,]] which is what separates an early atrial beat from other early beats. RO1 measures what this costs, in three parts.
 
@@ -317,7 +326,7 @@ In **RO4b**, in our cohort, the patients chosen by the watch are compared with t
 This part only describes agreement, because we do not follow patients up to see who develops AF.
 
 ? If asked why no net reclassification improvement: it needs events and non-events, and the cohort is too small for that.
-CLOCK | By here: 20:35
+CLOCK | By here: 21:35
 
 ## 19 | Preliminary Findings (1): Cross-Device Pilot | 1:05
 @ (click) Point to: 33 held-out subjects + subject-level splits
@@ -338,7 +347,7 @@ Why it matters here: our estimate adds up probabilities, so the scores must be a
 @ (click) Point to: What this pilot does not show: + the task is AF rather than ectopy burden
 What this pilot does not show: it studied AF in windows, not daily ectopy counts.
 
-## 20 | Preliminary Findings (2): Filtering Removes Ectopy | 0:50
+## 20 | Preliminary Findings (2): Filtering Removes Ectopy | 0:55
 @ (click) Point to: First RQ1.2 analysis on Icentia11k beat labels: 298 patients
 Second, in 298 Icentia11k patients, we tested a standard cleaning filter.
 
@@ -376,7 +385,7 @@ Icentia11k recordings have no time of day, so training uses artificial days buil
 @ (click) Point to: only then is the held-out set (P3) opened for RO4a
 And the patients kept aside for testing are used only after the model is fixed, so the test is fair.
 
-CLOCK | By here: 23:20
+CLOCK | By here: 24:25
 
 ## 22 | Risks, Ethics and Data Access | 0:50
 @ (click) Point to: 7-day wear not tolerated (Tse et al., 2024) + Wear log; scheduled contacts; recruit about 40
@@ -415,4 +424,4 @@ To close: ectopy helps decide who gets monitored after stroke, but it has not be
 
 Thank you. I welcome your questions and comments.
 
-CLOCK | By here: 25:15
+CLOCK | By here: 26:20
