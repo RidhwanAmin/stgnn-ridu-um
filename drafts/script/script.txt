@@ -220,40 +220,46 @@ This part is descriptive, because no outcome is collected.
 CLOCK | By here: 16:00
 
 ## 19 | Preliminary Findings (1): Cross-Device Pilot | 0:50
-@ (click) Point to: 33 held-out subjects
-Two preliminary results. First, a beat-graph model was tested on **33 held-out subjects** from four cohorts, split by subject.
+@ (click) Point to: 33 held-out subjects + subject-level splits
+Two preliminary results. First, a beat-graph model was tested on **33 held-out subjects** from four cohorts, with subject-level splits.
 @ (click) Point to: Ranking transferred; the operating point did not.
 The two results in red are the ones to note.
-@ (click) Point to: AUROC ≥ 0.995
+@ (click) Point to: AF vs rest AUROC + 1.000 (1.000 to 1.000) + 0.995 (0.989 to 1.000) + 0.995 (0.993 to 0.997) + AUROC ≥ 0.995
 **Ranking transferred**: the AUROC, [[how well the model ranks true cases first, from 0.5 to 1,]] was 0.995 or higher on every device.
-@ (click) Point to: 45% / 15%
+@ (click) Point to: AF recall at validation thresholds 0.393 / 0.505 + 45% / 15% + recall at 0.393 fell to 45
 **The operating point did not**: with a threshold fixed on validation subjects, recall, [[the share of AF the model catches,]] fell to **45%** on MIMIC-III, [[an intensive-care database]].
-@ (click) Point to: Why it matters here:
-This matters because the estimator sums probabilities, so the scores are calibrated, and substitution is tested under device losses.
-@ (click) Point to: What this pilot does not show:
-This pilot is on AF windows, not ectopy counts.
+@ (click) Point to: Why it matters here: + Scores are therefore calibrated
+Why it matters here: the estimator sums probabilities, so the scores are calibrated.
+@ (click) Point to: What this pilot does not show: + the task is AF rather than ectopy burden
+What this pilot does not show: the task is AF rather than ectopy burden.
 
 ## 20 | Preliminary Findings (2): Filtering Removes Ectopy | 0:50
-@ (click) Point to: 298 patients
+@ (click) Point to: First RQ1.2 analysis on Icentia11k beat labels: 298 patients
 The second result is specific to this thesis: 298 Icentia11k patients.
-@ (click) Point to: 60.9 + 8.8
+@ (click) Point to: Coupling interval ending at a PAC + 60.9 + Normal to normal + 8.8
 At the usual 20% threshold, the filter removes **60.9%** of PAC intervals against **8.8%** of normal intervals.
-@ (click) Point to: About 7 times more PAC intervals removed than normal ones
-That is about seven times more.
-@ (click) Point to: Loss depends on burden:
-And the loss depends on burden: **78.5%** in patients without ESVEA against **60.0%** with ESVEA. So one correction factor cannot restore the count. This is why flagged beats are kept as model input.
-@ (click) Point to: 67 of 298 (22.5%)
-Also, 67 of the 298 patients reach the ESVEA cut-off, which is enough for RO4a.
+@ (click) Point to: About 7 times more PAC intervals removed than normal ones + no threshold keeps most PACs
+That is about seven times more, and no threshold keeps most PACs.
+@ (click) Point to: Loss depends on burden: + 78.5 + 60.0
+And the loss depends on burden: **78.5%** in patients without ESVEA against **60.0%** with ESVEA.
+@ (click) Point to: One correction factor therefore cannot restore the count
+So one correction factor cannot restore the count, and flagged beats are kept as model input.
+@ (click) Point to: Enough high-burden patients for RO4a: + 67 of 298 (22.5%)
+Also, 67 of the 298 patients reach the ESVEA cut-off, enough for RO4a.
+@ (click) Point to: Limits: + these are ECG intervals, not PPG
+One limit: these are ECG intervals, not PPG.
 
 ## 21 | Preliminary Findings (3): From Results to the Full Study | 0:40
-@ (click) Point to: Flagged beats stay as model input
-This slide links each result to a design decision. The filtering result is why flagged beats stay as input, and its hypothesis is tested on new patients.
-@ (click) Point to: scores are calibrated
+@ (click) Point to: Filtering loss, 298 Icentia11k patients (slide 20) + Flagged beats stay as model input + H1 tested on new patients (set P1)
+This slide links each result to a design decision. The filtering result is why flagged beats stay as model input, and H1 is tested on new patients.
+@ (click) Point to: Cross-device pilot, 33 held-out subjects (slide 19) + scores are calibrated
 The pilot is why scores are calibrated.
-@ (click) Point to: Not passed
-I should also state plainly that the Pulsewatch retention pre-check **did not pass**. The motion effect is measurable, but its level depends on the peak detector. So no retention value is claimed, and it is estimated in RO2 with a sensitivity analysis.
-@ (click) Point to: before the model is frozen
-The model is frozen before the held-out patients are opened.
+@ (click) Point to: Pulsewatch retention pre-check, 8 subjects + Not passed + estimated in RO2 with a detector sensitivity analysis
+I should also state plainly that the Pulsewatch retention pre-check **did not pass**: its level depends on the peak detector, so it is estimated in RO2 with a sensitivity analysis.
+@ (click) Point to: Icentia11k clock-time check + training uses pseudo-days
+Icentia11k segments are untimed, so training uses pseudo-days.
+@ (click) Point to: only then is the held-out set (P3) opened for RO4a
+And the held-out set is opened only after the model is frozen.
 CLOCK | By here: 18:20
 
 ## 22 | Risks, Ethics and Data Access | 0:40

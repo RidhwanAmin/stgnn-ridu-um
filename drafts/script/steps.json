@@ -586,7 +586,8 @@
   [
    "Two preliminary results",
    [
-    "33 held-out subjects"
+    "33 held-out subjects",
+    "subject-level splits"
    ]
   ],
   [
@@ -598,25 +599,33 @@
   [
    "**Ranking transferred**",
    [
+    "AF vs rest AUROC",
+    "1.000 (1.000 to 1.000)",
+    "0.995 (0.989 to 1.000)",
+    "0.995 (0.993 to 0.997)",
     "AUROC ≥ 0.995"
    ]
   ],
   [
    "**The operating point did not**",
    [
-    "45% / 15%"
+    "AF recall at validation thresholds 0.393 / 0.505",
+    "45% / 15%",
+    "recall at 0.393 fell to 45"
    ]
   ],
   [
-   "This matters because",
+   "Why it matters here",
    [
-    "Why it matters here:"
+    "Why it matters here:",
+    "Scores are therefore calibrated"
    ]
   ],
   [
-   "This pilot is on AF",
+   "What this pilot does not show",
    [
-    "What this pilot does not show:"
+    "What this pilot does not show:",
+    "the task is AF rather than ectopy burden"
    ]
   ]
  ],
@@ -624,32 +633,51 @@
   [
    "The second result",
    [
-    "298 patients"
+    "First RQ1.2 analysis on Icentia11k beat labels: 298 patients"
    ]
   ],
   [
    "At the usual 20%",
    [
+    "Coupling interval ending at a PAC",
     "60.9",
+    "Normal to normal",
     "8.8"
    ]
   ],
   [
    "That is about seven",
    [
-    "About 7 times more PAC intervals removed than normal ones"
+    "About 7 times more PAC intervals removed than normal ones",
+    "no threshold keeps most PACs"
    ]
   ],
   [
    "And the loss depends",
    [
-    "Loss depends on burden:"
+    "Loss depends on burden:",
+    "78.5",
+    "60.0"
+   ]
+  ],
+  [
+   "So one correction",
+   [
+    "One correction factor therefore cannot restore the count"
    ]
   ],
   [
    "Also, 67",
    [
+    "Enough high-burden patients for RO4a:",
     "67 of 298 (22.5%)"
+   ]
+  ],
+  [
+   "One limit",
+   [
+    "Limits:",
+    "these are ECG intervals, not PPG"
    ]
   ]
  ],
@@ -657,25 +685,37 @@
   [
    "This slide links",
    [
-    "Flagged beats stay as model input"
+    "Filtering loss, 298 Icentia11k patients (slide 20)",
+    "Flagged beats stay as model input",
+    "H1 tested on new patients (set P1)"
    ]
   ],
   [
    "The pilot is why",
    [
+    "Cross-device pilot, 33 held-out subjects (slide 19)",
     "scores are calibrated"
    ]
   ],
   [
    "I should also state",
    [
-    "Not passed"
+    "Pulsewatch retention pre-check, 8 subjects",
+    "Not passed",
+    "estimated in RO2 with a detector sensitivity analysis"
    ]
   ],
   [
-   "The model is frozen",
+   "Icentia11k segments are untimed",
    [
-    "before the model is frozen"
+    "Icentia11k clock-time check",
+    "training uses pseudo-days"
+   ]
+  ],
+  [
+   "And the held-out set",
+   [
+    "only then is the held-out set (P3) opened for RO4a"
    ]
   ]
  ],
