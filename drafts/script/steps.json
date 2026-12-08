@@ -39,7 +39,7 @@
    ]
   ],
   [
-   "The first is ectopy counted",
+   "The first way is ectopy",
    [
     "Ectopy as selector:"
    ]
@@ -129,7 +129,7 @@
  ],
  "6": [
   [
-   "The scope is deliberate",
+   "The clinical question",
    [
     "Selecting post-stroke survivors for prolonged rhythm monitoring"
    ]
@@ -274,7 +274,7 @@
  ],
  "9": [
   [
-   "This gives four gaps",
+   "Four gaps follow",
    [
     "1. Measurement"
    ]
@@ -306,7 +306,7 @@
  ],
  "10": [
   [
-   "To be direct",
+   "On novelty",
    [
     "Daily PAC count with its error against ECG"
    ]
@@ -326,7 +326,7 @@
  ],
  "11": [
   [
-   "The framework follows",
+   "Two routes select",
    [
     "Clinical risk scores",
     "Atrial ectopy burden (ESVEA)"
@@ -399,7 +399,7 @@
  ],
  "13": [
   [
-   "This slide answers",
+   "For RO1, RO2 and RO4a",
    [
     "Expert window labels; ECG beat labels"
    ]
@@ -465,7 +465,7 @@
    ]
   ],
   [
-   "Please follow one beat",
+   "Follow one beat",
    [
     "Input (a):",
     "beat intervals, the per-beat quality flag and motion",
@@ -744,7 +744,7 @@
  ],
  "21": [
   [
-   "This slide links",
+   "Each result shaped",
    [
     "Filtering loss, 298 Icentia11k patients (slide 20)",
     "Flagged beats stay as model input",
@@ -759,7 +759,7 @@
    ]
   ],
   [
-   "I should also state",
+   "The Pulsewatch retention pre-check",
    [
     "Pulsewatch retention pre-check, 8 subjects",
     "Not passed",
@@ -810,7 +810,7 @@
  ],
  "23": [
   [
-   "The expected contributions",
+   "The contributions, one",
    [
     "the first decomposition of ectopy lost from waveform to filtered intervals"
    ]
@@ -834,7 +834,7 @@
    ]
   ],
   [
-   "On schedule",
+   "We are now in semester",
    [
     "thesis submission 8 May 2029"
    ]
