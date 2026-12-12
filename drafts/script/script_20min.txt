@@ -1,0 +1,194 @@
+## 1 | Title | 0:45
+Assalamualaikum and good morning. I am Ridhwan Amin Azhari.
+
+My research asks whether a smartwatch can measure **atrial ectopy**, [[extra early heartbeats that start in the heart's upper chambers,]] after stroke. The watch reports beat intervals, [[the time between one heartbeat and the next,]] which I analyse with a graph neural network, [[a model of how beats relate]].
+
+In one sentence: a watch already worn at home could replace the Holter, [[a portable heart-rhythm recorder,]] that ectopy measurement needs today, **if we can estimate it honestly, and say when the watch recorded too little**.
+
+## 2 | Background: Atrial Ectopy and the Monitoring Decision | 1:40
+ESVEA, excessive supraventricular ectopic activity, means the heart's upper chambers produce too many early beats. It is usually symptomless, but it marks a strained, remodelled upper chamber.
+After an acute ischaemic stroke, [[a stroke caused by a blocked artery,]] **25.3%** of patients had ESVEA on a Holter,
+but only **3.3%** had atrial fibrillation, or AF, [[an irregular rhythm that forms clots,]] on the same Holter.
+Over 24 months, new AF appeared in **18.5%** of patients with ESVEA against **5.9%** without: about three times as often.
+ESVEA is defined as **30 or more early beats an hour, or a run of 20**; stroke studies use **480 or more a day**.
+Across 20 studies, ESVEA nearly **triples the risk of AF** after stroke, a hazard ratio of **2.91**, [[how many times the risk is multiplied,]] and it predicts stroke even when AF is excluded, hazard ratio **1.96**.
+Finding AF matters because it changes treatment: anticoagulation, [[blood thinners,]] **cuts ischaemic stroke by about a third**, relative risk 0.68, at the cost of **more major bleeding**, relative risk 1.62, and the **benefit is larger after a previous stroke**.
+So ectopy is seen in far more patients than AF, and before AF is found, which makes it a guide to **who should be monitored for longer**.
+
+## 3 | Background: Monitoring Capacity and the Smartwatch | 0:50
+Longer monitoring finds more AF, but equipment is limited, so hospitals must choose who gets it.
+The first way to choose is by ectopy: AF risk reaches 40% with many early beats, but ectopy is counted on a Holter, the same limited equipment.
+The second is clinical risk scores, [[points from age, blood pressure and history,]] whose accuracy varies from 0.54 to 0.94, where 1 is perfect.
+One day of ECG, [[the heart's electrical recording,]] finds only **44.6%** of patients with ESVEA.
+A smartwatch could measure ectopy daily at home, but records usable data for only part of the day. **Can it count ectopy, and does it record enough?**
+
+## 4 | Problem Statement | 0:40
+So there are three problems. First, every ectopy cut-off was set on Holter recordings, the equipment in short supply.
+Second, watch studies only label 30-second windows. **Nobody has measured how accurate a daily watch count is.**
+Third, the hours a watch misses are not random. It records best at night, but premature atrial beats, [[early upper-chamber beats,]] peak in the afternoon, so a simple average counts too few.
+Consequently, a watch-based ectopy value **cannot yet be compared with the ECG cut-offs**, or used to choose patients.
+CLOCK | By here: 3:55
+
+## 5 | Aim, Research Questions and Objectives | 1:25
+The aim: a daily ectopy estimate from smartwatch intervals, with measured error and enough recorded hours after stroke.
+**RO1** is to investigate the information lost when a PPG waveform, [[the light-based pulse signal the watch reads,]] is reduced to a filtered beat-interval series.
+**RO2** is to develop and evaluate a two-scale beat-interval ST-GNN that estimates the atrial ectopy rate from interval sequences and their quality flags, [[the watch's marks on beats it is unsure of]].
+**RO3** is to construct a 7-day smartwatch beat-interval dataset from post-stroke survivors, and to evaluate its data yield, threshold computability [[(whether a daily ESVEA call can be made)]] and day-to-day stability against pre-specified progression criteria.
+On that dataset, the ST-GNN is compared with **benchmark models**, published methods re-run on our data: the Poincaré rule, GRU-D and a transformer.
+**RO4** is to evaluate and validate the substitution of a smartwatch-derived ectopy estimate for the ECG-derived count in ESVEA classification and patient selection. RO1 to RO3 each test a prediction set in advance; RO4 only reports how often ESVEA results change.
+? If asked why RO3 is an objective: to our knowledge no dataset holds device-reported beat intervals with quality flags from post-stroke survivors, and RO4 needs it.
+
+## 6 | Scope and Significance | 0:45
+The question is who gets longer monitoring, not who gets blood thinners.
+We use only what a smartwatch reports: beat intervals and quality flags, not the raw pulse signal.
+Checking a watch count needs an ECG worn at the same time, showing every real beat. **Our patients wear only the watch.** So accuracy is tested on Icentia11k, [[an ECG dataset of 11,000 patients with every beat labelled,]] made to look like watch data.
+The significance: choosing patients without using Holter equipment,
+and a coverage gate: if the watch recorded too few hours on a day, no count is reported.
+CLOCK | By here: 6:05
+
+## 7 | Literature Review: Selecting Patients for Monitoring | 0:55
+On choosing patients: Gladstone found early atrial beats the only significant AF predictor, but from a single 24-hour Holter.
+Shimada showed more early beats meant more AF, from 15.5% to 71.4% a year, again from one Holter.
+Haeusler's MonDAFIS used Holter in hospital only, not after discharge.
+The newest score, PAVA, gives points for early beats, but still counts them on a Holter.
+Of clinical scores, Mele compared nine; the best reached 0.697, none good enough.
+The largest review, of 58 models, found none excellent when tested in new hospitals.
+So ectopy predicts AF consistently, but **every ectopy measure needs a Holter**, and scores that avoid recording are **unstable across cohorts**.
+
+## 8 | Literature Review: Wearable Ectopy and Coverage | 1:10
+On wearables: Mittal found early atrial beats the commonest cause of false AF alarms, though on implanted ECG, not a watch.
+The closest work, Han and colleagues, reached **83%** sensitivity, [[the share of cases detected,]] on Pulsewatch, [[a smartwatch and ECG dataset from stroke survivors]]. But it merges atrial and ventricular beats, [[from the lower chambers,]] and labels 30-second windows, not daily counts.
+Vargova separated the two beat by beat, but gives labels, not a daily count.
+Ding found stroke survivors wore the watch on 21.2 of 30 days, but counted days, not usable hours.
+The last two rows belong together. Usable watch signal is above 94% between midnight and 6 AM,
+while frequent early atrial beats are lowest at about 6 AM and peak at about 3 PM. **The watch sees best when ectopy is lowest.**
+So no study reports a daily watch count of early atrial beats.
+
+## 9 | Summary of Research Gaps | 0:35
+Four gaps, one per objective. **Measurement**: the error of a daily count is unknown.
+**Delivery**: watches are not worn all day, signal comes mostly at night, and no stroke-survivor watch dataset exists.
+**Method**: models discard missing data; none uses flags and unrecorded hours as information.
+**Utility**: scores are inconsistent, and how often a watch estimate changes ESVEA status is unknown.
+Our October 2026 searches found no watch daily count checked against ECG.
+
+## 10 | Closest Prior Work and What This Study Adds | 0:55
+On novelty: Han labels windows and merges beat types; this study gives a **daily count of early atrial beats with its error measured against ECG**.
+Chen's sensitivity, 0.664, dropped on new data; we measure count error at low and high ectopy.
+Bhurane labels windows on the device; we check counts against ECG.
+Schoels used ECG in hospital; we estimate ectopy from a watch after discharge.
+Siejko showed an imperfect detector still gives an accurate daily count, r = 0.95; we apply that to atrial beats.
+The contributions: a new method, new measurements, and feasibility evidence.
+**The graph model is a tool, tested against simpler models. It is not the main claim.**
+CLOCK | By here: 9:40
+
+## 11 | Conceptual Framework | 0:30
+There are two ways to choose patients for monitoring: clinical risk scores, or the amount of atrial ectopy.
+Ectopy currently needs a Holter. We test the smartwatch instead.
+The bold boxes are our contribution.
+Input: beat intervals with flags. Output: the daily ectopy rate and ESVEA status.
+**And the hours the watch recorded decide whether a value is reported at all.**
+
+## 12 | Research Methodology: Overview | 0:55
+Four phases, each feeding the next. **Phase 1** compares pulse signal with beat intervals and measures how many early beats cleaning filters delete, which is why uncertain beats are kept.
+**Phase 2** develops the two-scale ST-GNN: a beat graph links beats within each short window, and an epoch graph links the windows across the day. It is compared with published models, then fixed.
+**Phase 3** asks whether stroke survivors give enough usable watch data over 7 days. It produces the dataset and compares the ST-GNN with benchmark models on consistency.
+**Phase 4** tests whether the watch estimate can replace the ECG count: in 4a, on ECG data made to look like watch data; in 4b, against clinical risk scores.
+
+## 13 | Validation Matrix: Where the Truth Comes From | 0:35
+For RO1, RO2 and RO4a, **the truth is ECG labels on every beat**.
+For RO2, the main measure is the mean absolute error, [[the average size of the error,]] of the daily count.
+For RO3 and RO4b there is **no reference**, because no ECG is worn with the watch. So RO3 is judged against targets set in advance, and RO4b reports agreement.
+Icentia11k beats were checked by technicians; about 24% are unclassifiable and left out.
+? If asked about days: Icentia11k segments carry no clock time, so the reference is a patient-level rate, not a true day.
+CLOCK | By here: 11:40
+
+## 14 | RO1: Information Loss in Three Parts | 0:50
+A beat interval loses the P wave, [[the ECG mark of the upper chambers,]] which separates atrial from other early beats. RO1 measures this loss in three parts.
+**Morphology**, on Pulsewatch: the same recordings are classified once from the pulse signal and once from beat intervals alone. The difference is the loss from pulse shape.
+**Filtering**, on Icentia11k: two cleaning rules used in practice are applied at different strictness levels, and we record how many early and normal beats each removes.
+**Origin**: a count of all early beats is compared with the count of early atrial beats only, in patients with low and high ectopy.
+
+## 15 | RO2: The Two-Scale ST-GNN, from One Beat to a Daily Rate | 1:15
+The core of RO2: a daily ectopy rate, and saying when data are too few.
+Follow one beat. The **input** is its interval, quality flag and movement. Uncertain beats are kept, because cleaning filters delete 61% of early atrial intervals against 9% of normal ones.
+At the **beat scale**, each short window becomes a graph: beats link to neighbours and similar beats, because an early beat shows as a short gap then a long pause.
+At the **epoch scale**, [[the whole day,]] the windows are linked across the day, because ESVEA is per day, but the watch sees it in pieces.
+The **output** is a calibrated probability, [[adjusted to match how often it is right,]] that each beat is an early atrial beat.
+These are added up, adjusted for beats dropped during movement, and divided by hours recorded.
+Finally, **the coverage gate gives no value for a day with too few recorded hours**.
+? If asked: the retention correction and the gate are fixed, not trained, so each part can be tested by ablation.
+
+## 16 | RO2: How the Input Moves Through the Model | 0:50
+Follow the red beat. The watch reports its interval, flag and movement, with gaps marked.
+Each window becomes a graph, so each beat is judged against the beats around it.
+Windows join across the day; gaps stay visible.
+Every beat gets a probability, adjusted before use.
+Probabilities are summed per 6-hour block and divided by hours recorded; a block with too few hours means no value that day.
+A patient has ESVEA when the count over valid days is **480 or more per day**. The graph is tested against simpler models and by ablation, [[removing one part at a time]].
+
+## 17 | RO3: Dataset Construction and Deployability Protocol | 0:55
+RO3 builds the dataset: intervals, flags, gaps and movement, linked to hospital records.
+Participants are adults after ischaemic stroke or TIA, [[a mini-stroke,]] with no known AF, approached one after another at PPUM.
+They wear a Garmin watch for **7 days**, taking it off once a day to charge.
+We recruit about 40 so that at least 34 can be analysed.
+The main outcome is the share of participants with **at least 3 valid days**:
+50% or below is red, 51 to 74% amber, and 75% or above green.
+For **benchmark models**, the ST-GNN is compared with the Poincaré rule, GRU-D and a transformer on days with a value, stability and ESVEA agreement: consistency, not accuracy.
+? If asked about the device: it has not yet been received; it is verified on non-participant wear before the ethics submission.
+
+## 18 | RO4: Substitution and Validation | 0:45
+In **RO4a**, unseen Icentia11k patients get a watch's typical data losses and are estimated again,
+using four kinds of loss: flagged and dropped beats, gaps in wear, pulse deficit, [[an early beat too weak to reach the wrist,]] and timing noise.
+The main result is **how often a patient's ESVEA status changes** compared with the ECG.
+In **RO4b**, patients chosen by the watch are compared with those chosen by risk scores, each choosing the same number.
+This only describes agreement, as we do not follow patients up for AF.
+? If asked why no net reclassification improvement: it needs events and non-events, and the cohort is too small for that.
+CLOCK | By here: 16:15
+
+## 19 | Preliminary Findings (1): Cross-Device Pilot | 0:50
+First pilot: a beat-graph model was tested on **33 unseen subjects** from four groups, split by patient.
+The two results in red are the key ones.
+**Ranking transferred**: the model still ranked AF above other rhythms; AUROC, [[ranking accuracy, 0.5 to 1,]] was 0.995 or higher on every device.
+**The operating point did not**: a cut-off from one device missed AF on another. Recall, [[the share of AF caught,]] fell to **45%** on MIMIC-III, [[an intensive-care database]].
+Why it matters: our estimate sums probabilities, so scores must be adjusted per device.
+What it does not show: it studied AF windows, not ectopy counts.
+
+## 20 | Preliminary Findings (2): Filtering Removes Ectopy | 0:45
+Second, a standard cleaning filter in 298 Icentia11k patients.
+At the usual 20% setting it removes **60.9%** of intervals at early atrial beats, against **8.8%** of normal intervals.
+That is about seven times more, and no setting keeps most early beats.
+The loss depends on ectopy level: **78.5%** removed in patients without ESVEA, against **60.0%** in those with it.
+So no single correction restores the count; uncertain beats are kept.
+67 of 298 reach the ESVEA cut-off, enough for RO4a.
+One limit: these are ECG intervals, not watch intervals.
+
+## 21 | Preliminary Findings (3): From Results to the Full Study | 0:40
+The filtering result is why uncertain beats stay in; its prediction, H1, is tested on new patients.
+The pilot is why scores are adjusted to each device.
+Our check of beats kept during movement **did not pass**: it depended on the detection method, so RO2 tests several.
+Icentia11k recordings have no time of day, so training uses artificial days built from each patient's recordings.
+And the patients kept aside for testing are used only after the model is fixed.
+CLOCK | By here: 18:30
+
+## 22 | Risks, Ethics and Data Access | 0:35
+The main risk is 7-day wear not tolerated; we use a wear log, check-ins, and recruit about 40.
+Others: recruitment, the device, and the model not beating simpler ones; each has a plan.
+The **fallback**: if ethics approval or the device is not ready by semester 4, RO3 becomes a device-testing dataset; RO1, RO2 and RO4a go ahead unchanged.
+On ethics: PPUM ethics approval, written consent, and participants told no clinician watches their data.
+
+## 23 | Expected Contributions, Schedule and Publications | 0:35
+Contributions, one per objective.
+To our knowledge, the first breakdown of how much ectopy is lost from pulse signal to filtered intervals.
+
+To our knowledge, the first daily ectopy estimate from smartwatch intervals that accounts for unrecorded hours.
+A smartwatch dataset from stroke survivors.
+And how often a watch estimate changes a patient's ESVEA status.
+We are now in semester 2. **Thesis submission is 8 May 2029.**
+Three journal papers and one conference paper are planned.
+
+## 24 | Thank you | 0:20
+To close: ectopy guides who gets monitored, but it is unmeasured by smartwatch, untested at home after stroke, and no method accounts for missed hours. This study addresses all three.
+
+Thank you. I welcome your questions and comments.
+
+CLOCK | By here: 20:00

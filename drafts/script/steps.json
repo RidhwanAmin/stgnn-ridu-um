@@ -1,7 +1,7 @@
 {
  "2": [
   [
-   "ESVEA, excessive supraventri",
+   "ESVEA means the upper chambe",
    [
     "Excessive supraventricular ectopic activity (ESVEA)"
    ]
@@ -32,14 +32,14 @@
    ]
   ],
   [
-   "Across 20 studies, ESVEA nea",
+   "Across 20 studies it nearly ",
    [
     "pooled HR (hazard ratio) 2.91 across 20 studies",
     "HR 1.96 when censored at AF"
    ]
   ],
   [
-   "Finding AF matters because i",
+   "Finding AF matters: anticoag",
    [
     "anticoagulation lowers ischaemic stroke in device-detected AF (RR, relative risk, 0.68)",
     "more major bleeding (RR 1.62)",
@@ -47,7 +47,7 @@
    ]
   ],
   [
-   "So ectopy is seen in far mor",
+   "So ectopy is seen earlier an",
    [
     "measurable in far more patients than AF"
    ]
@@ -62,28 +62,28 @@
    ]
   ],
   [
-   "The first way to choose is b",
+   "Choosing by ectopy works, wi",
    [
     "Ectopy as selector:",
     "40% beyond 1,500"
    ]
   ],
   [
-   "The second is clinical risk ",
+   "Clinical risk scores vary fr",
    [
     "Clinical scores as the alternative:",
     "0.54 to 0.94 across cohorts"
    ]
   ],
   [
-   "One day of ECG, [[the heart'",
+   "One day of ECG finds only **",
    [
     "One ECG (electrical heart recording) day is not enough:",
     "first-day sensitivity for ESVEA was 44.6%"
    ]
   ],
   [
-   "A smartwatch could measure e",
+   "A smartwatch could measure d",
    [
     "The smartwatch:",
     "coverage (share of usable recording) is partial"
@@ -92,7 +92,7 @@
  ],
  "4": [
   [
-   "So there are three problems.",
+   "So, three problems. First, e",
    [
     "Atrial ectopy burden is among the strongest selectors",
     "every threshold was derived on Holter ECG"
@@ -113,7 +113,7 @@
    ]
   ],
   [
-   "Consequently, a watch-based ",
+   "So a watch value **cannot ye",
    [
     "cannot currently be compared with ECG-derived thresholds"
    ]
@@ -166,14 +166,14 @@
    ]
   ],
   [
-   "We use only what a smartwatc",
+   "We use only what a watch rep",
    [
     "Beat intervals and per-beat quality flags from a consumer smartwatch",
     "Raw PPG waveform; on-device ECG"
    ]
   ],
   [
-   "Checking a watch count needs",
+   "**Our patients wear no ECG w",
    [
     "Concurrent Holter alongside the watch",
     "ECG beat labels in Icentia11k (RO1, RO2, RO4a)"
@@ -186,7 +186,7 @@
    ]
   ],
   [
-   "and a coverage gate: if the ",
+   "and a coverage gate: too few",
    [
     "A coverage gate (rule withholding thin days)"
    ]
@@ -202,7 +202,7 @@
    ]
   ],
   [
-   "Shimada showed more early be",
+   "Shimada: more early beats, m",
    [
     "Shimada et al. (2024)",
     "AF 15.5%, 44.0%, 71.4% per year by PAC group",
@@ -210,7 +210,7 @@
    ]
   ],
   [
-   "Haeusler's MonDAFIS used Hol",
+   "Haeusler: Holter in hospital",
    [
     "Haeusler et al. (2025)",
     "ESVEA 25.3% vs AF 3.3%",
@@ -218,7 +218,7 @@
    ]
   ],
   [
-   "The newest score, PAVA, give",
+   "PAVA scores early beats, sti",
    [
     "Maille et al. (2026)",
     "PAC >200/24 h scores 2 points",
@@ -226,7 +226,7 @@
    ]
   ],
   [
-   "Of clinical scores, Mele com",
+   "Mele's best clinical score r",
    [
     "Mele et al. (2025)",
     "Best AUROC 0.697; no score adequate",
@@ -234,14 +234,14 @@
    ]
   ],
   [
-   "The largest review, of 58 mo",
+   "A review of 58 models found ",
    [
     "Helbitz et al. (2025)",
     "none excellent on external validation"
    ]
   ],
   [
-   "So ectopy predicts AF consis",
+   "So **every ectopy measure ne",
    [
     "every ectopy measure needs a Holter",
     "unstable across cohorts"
@@ -258,7 +258,7 @@
    ]
   ],
   [
-   "The closest work, Han and co",
+   "Han reached **83%** sensitiv",
    [
     "Han et al. (2026)",
     "sensitivity 83%",
@@ -266,7 +266,7 @@
    ]
   ],
   [
-   "Vargova separated the two be",
+   "Vargova labels single beats,",
    [
     "Vargova et al. (2026)",
     "Beat-level PAC vs PVC, F1 0.76 on real PPG",
@@ -274,7 +274,7 @@
    ]
   ],
   [
-   "Ding found stroke survivors ",
+   "Ding counted days worn, 21.2",
    [
     "Ding et al. (2023)",
     "Watch worn on 21.2 of 30 days",
@@ -282,7 +282,7 @@
    ]
   ],
   [
-   "The last two rows belong tog",
+   "Watch signal is above 94% us",
    [
     "Merschel & Reinhardt (2022)",
     "above 94% midnight to 6 AM",
@@ -290,7 +290,7 @@
    ]
   ],
   [
-   "while frequent early atrial ",
+   "while early atrial beats pea",
    [
     "Larsen et al. (2016)",
     "Frequent PACs lowest about 6 AM, peak about 3 PM"
@@ -307,7 +307,7 @@
  ],
  "9": [
   [
-   "Four gaps, one per objective",
+   "Four gaps. **Measurement**: ",
    [
     "1. Measurement",
     "Beat intervals carry ectopy",
@@ -316,7 +316,7 @@
    ]
   ],
   [
-   "**Delivery**: watches are no",
+   "**Delivery**: no stroke-surv",
    [
     "2. Delivery",
     "Wear and PPG quality are partial and night-weighted",
@@ -325,7 +325,7 @@
    ]
   ],
   [
-   "**Method**: models discard m",
+   "**Method**: no model uses fl",
    [
     "3. Method",
     "missing data are usually deleted",
@@ -333,7 +333,7 @@
    ]
   ],
   [
-   "**Utility**: scores are inco",
+   "**Utility**: how often a wat",
    [
     "4. Utility",
     "Scores discriminate inconsistently",
@@ -358,7 +358,7 @@
    ]
   ],
   [
-   "Chen's sensitivity, 0.664, d",
+   "Chen's sensitivity, 0.664, f",
    [
     "Chen et al. (2024)",
     "PAC/PVC sensitivity 0.664",
@@ -366,7 +366,7 @@
    ]
   ],
   [
-   "Bhurane labels windows on th",
+   "Bhurane labels windows; we c",
    [
     "Bhurane et al. (2026)",
     "Window classification",
@@ -374,7 +374,7 @@
    ]
   ],
   [
-   "Schoels used ECG in hospital",
+   "Schoels used hospital ECG; w",
    [
     "Schoels et al. (2025)",
     "In-hospital ECG; ectopic beats interpolated away",
@@ -390,7 +390,7 @@
    ]
   ],
   [
-   "The contributions: a new met",
+   "The contributions: method, m",
    [
     "Contributions:",
     "methodological",
@@ -433,7 +433,7 @@
    ]
   ],
   [
-   "**And the hours the watch re",
+   "**And the hours recorded dec",
    [
     "Condition (moderating construct):"
    ]
@@ -441,7 +441,7 @@
  ],
  "12": [
   [
-   "Four phases, each feeding th",
+   "Four phases. **Phase 1** mea",
    [
     "Phase 1 · RO1 · Investigate information loss",
     "the same recordings classified from the waveform and from intervals alone",
@@ -459,7 +459,7 @@
    ]
   ],
   [
-   "**Phase 3** asks whether str",
+   "**Phase 3** builds the 7-day",
    [
     "Phase 3 · RO3 · Construct and evaluate the dataset",
     "do post-stroke survivors yield enough usable watch data over 7 days?",
@@ -532,7 +532,7 @@
    ]
   ],
   [
-   "**Origin**: a count of all e",
+   "**Origin**: all early beats ",
    [
     "3. Origin",
     "compared with the PAC-only count",
@@ -549,7 +549,7 @@
    ]
   ],
   [
-   "Follow one beat. The **input",
+   "The **input** is each beat's",
    [
     "Input (a):",
     "beat intervals, the per-beat quality flag and motion",
@@ -580,7 +580,7 @@
    ]
   ],
   [
-   "These are added up, adjusted",
+   "These are summed, corrected ",
    [
     "Estimate (d):",
     "weighted for beats lost silently at motion",
@@ -596,7 +596,7 @@
  ],
  "16": [
   [
-   "Follow the red beat. The wat",
+   "Follow the red beat: interva",
    [
     "1 · Watch output",
     "The watch reports beats, not a waveform.",
@@ -604,7 +604,7 @@
    ]
   ],
   [
-   "Each window becomes a graph,",
+   "Each window becomes a graph.",
    [
     "2 · Beat graph",
     "beats joined to neighbours in time and to beats with similar intervals",
@@ -634,7 +634,7 @@
    ]
   ],
   [
-   "A patient has ESVEA when the",
+   "A patient has ESVEA at **480",
    [
     "≥480 per day",
     "against classical, rule-based and sequence baselines and by ablation"
@@ -655,13 +655,13 @@
    ]
   ],
   [
-   "They wear a Garmin watch for",
+   "They wear a Garmin for **7 d",
    [
     "7 days continuous wear; one short daily charging window"
    ]
   ],
   [
-   "We recruit about 40 so that ",
+   "We recruit about 40 to analy",
    [
     "Recruit about 40 to analyse ≥34"
    ]
@@ -713,7 +713,7 @@
    ]
   ],
   [
-   "In **RO4b**, patients chosen",
+   "In **RO4b**, watch-chosen pa",
    [
     "RO4b · Selection (cohort)",
     "Wearable-based selection vs clinical risk scores",
@@ -729,20 +729,20 @@
  ],
  "19": [
   [
-   "First pilot: a beat-graph mo",
+   "First, a beat-graph model wa",
    [
     "33 held-out subjects",
     "subject-level splits"
    ]
   ],
   [
-   "The two results in red are t",
+   "Note the two results in red.",
    [
     "Ranking transferred; the operating point did not."
    ]
   ],
   [
-   "**Ranking transferred**: the",
+   "**Ranking transferred**: AUR",
    [
     "AF vs rest AUROC",
     "1.000 (1.000 to 1.000)",
@@ -776,7 +776,7 @@
  ],
  "20": [
   [
-   "Second, a standard cleaning ",
+   "Second, a cleaning filter in",
    [
     "First RQ1.2 analysis on Icentia11k beat labels: 298 patients"
    ]
@@ -791,7 +791,7 @@
    ]
   ],
   [
-   "That is about seven times mo",
+   "About seven times more.",
    [
     "About 7 times more PAC intervals removed than normal ones",
     "no threshold keeps most PACs"
@@ -819,7 +819,7 @@
    ]
   ],
   [
-   "One limit: these are ECG int",
+   "One limit: these are ECG, no",
    [
     "Limits:",
     "these are ECG intervals, not PPG"
@@ -851,14 +851,14 @@
    ]
   ],
   [
-   "Icentia11k recordings have n",
+   "Icentia11k has no time of da",
    [
     "Icentia11k clock-time check",
     "training uses pseudo-days"
    ]
   ],
   [
-   "And the patients kept aside ",
+   "And test patients are used o",
    [
     "only then is the held-out set (P3) opened for RO4a"
    ]
@@ -866,70 +866,47 @@
  ],
  "22": [
   [
-   "The main risk is 7-day wear ",
+   "The main risks are 7-day wea",
    [
     "7-day wear not tolerated (Tse et al., 2024)",
-    "Wear log; scheduled contacts; recruit about 40"
-   ]
-  ],
-  [
-   "Others: recruitment, the dev",
-   [
     "Under-recruitment at PPUM",
     "Device not yet received",
-    "ST-GNN no better than baselines"
+    "ST-GNN no better than baselines",
+    "Simulation optimistic; ECG-to-PPG shift",
+    "Fallback:"
    ]
   ],
   [
-   "The **fallback**: if ethics ",
-   [
-    "Fallback:",
-    "RO3 becomes a device-verification dataset"
-   ]
-  ],
-  [
-   "On ethics: PPUM ethics appro",
+   "Ethics approval and consent ",
    [
     "Ethics:",
-    "participants are told the study is not clinical monitoring"
+    "Data access:"
    ]
   ]
  ],
  "23": [
   [
-   "Contributions, one per objec",
+   "The contributions, one per o",
    [
     "the first decomposition of ectopy lost from waveform to filtered intervals"
    ]
   ],
   [
-   "To our knowledge, the first ",
+   "RO2: the first daily ectopy ",
    [
     "the first coverage-aware estimator of daily atrial ectopy"
    ]
   ],
   [
-   "A smartwatch dataset from st",
+   "RO3: a smartwatch dataset fr",
    [
     "A post-stroke smartwatch beat-interval dataset"
    ]
   ],
   [
-   "And how often a watch estima",
+   "RO4: how often a watch estim",
    [
     "How often a wearable estimate reclassifies ESVEA"
-   ]
-  ],
-  [
-   "We are now in semester 2. **",
-   [
-    "thesis submission 8 May 2029"
-   ]
-  ],
-  [
-   "Three journal papers and one",
-   [
-    "Planned papers:"
    ]
   ]
  ]
