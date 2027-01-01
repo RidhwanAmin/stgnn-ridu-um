@@ -18,7 +18,55 @@ Adults aged 50 or over, living at home 14 to 90 days after an ischaemic stroke o
 
 ## 2. Why this population
 
-### 2.1 Why ischaemic stroke and TIA
+### 2.1 Background: what the types of stroke are
+
+A stroke is a sudden loss of brain function caused by damage to the brain's blood supply. It is not one disease (Murphy & Werring, 2020). There are two main groups:
+
+- **Ischaemic stroke: a blockage.** A clot or plaque stops blood reaching part of the brain. This is about 85% of strokes (Murphy & Werring, 2020).
+- **Haemorrhagic stroke: a bleed.** A blood vessel bursts. Bleeding into the brain tissue (intracerebral haemorrhage) is about 15% of strokes (Murphy & Werring, 2020). Bleeding around the brain (subarachnoid haemorrhage) is a less common form.
+
+A **TIA** is a brief episode of stroke-like symptoms caused by a temporary blockage. It is traditionally defined as lasting under 24 hours without permanent brain damage, although scans show damage in 30 to 50% of cases (Murphy & Werring, 2020). It is grouped here with ischaemic stroke because the mechanism is the same.
+
+**Cardioembolic stroke is a type of ischaemic stroke, not a separate disease.** "Ischaemic" says what happened: a vessel was blocked. "Cardioembolic" says where the blockage came from: a clot that formed in the heart and travelled to the brain. It causes about 25% of ischaemic strokes, mainly through AF (Murphy & Werring, 2020). The widely used TOAST system sorts ischaemic stroke into five causes:
+
+```text
+Stroke and related events
+|
+|-- Blockage (ischaemic)
+|   |-- TIA: temporary blockage
+|   `-- Ischaemic stroke, by cause (TOAST)
+|       |-- 1. Large artery: plaque or clot from a large artery, such as in the neck
+|       |-- 2. Cardioembolic: clot from the heart, mainly due to AF
+|       |-- 3. Small vessel: disease of the brain's small arteries
+|       |-- 4. Other known cause: for example, a tear in an artery wall
+|       `-- 5. Undetermined: no cause, or more than one cause, found (includes most ESUS)
+|
+|-- Bleed (haemorrhagic)
+|   |-- Intracerebral haemorrhage: into the brain tissue
+|   `-- Subarachnoid haemorrhage: around the brain
+|
+`-- Cerebral venous thrombosis: clot in a vein that drains the brain
+```
+
+### 2.2 Which types are included and excluded
+
+| Group | Type | What it is | Decision | Why | Rule |
+|---|---|---|---|---|---|
+| Blockage | TIA | Temporary blockage | **Include** | Part of the population in which the ESVEA threshold was applied (Haeusler et al., 2025) | I1 |
+| Blockage | Large artery stroke | Plaque or clot from a large artery | **Include** | Undetected AF is found in some of these patients (Florentin et al., 2024) | I2 |
+| Blockage | Small vessel stroke | Disease of the brain's small arteries | **Include** | Same reason (Florentin et al., 2024) | I2 |
+| Blockage | Stroke of undetermined cause, including ESUS | No cause identified | **Include** | The most relevant group, because undetected AF may be the cause | I2 |
+| Blockage | Stroke of other known cause | For example, arterial tear | **Include** | The MonDAFIS eligibility criteria did not restrict by cause (Haeusler et al., 2025) | I2 |
+| Blockage | Cardioembolic stroke, **no AF known** | Clot from another heart source | **Include**, unless long-term anticoagulation is already indicated | AF is still unknown, so the study question applies | I2, E4 |
+| Blockage | Cardioembolic stroke, **AF known** | Clot from the heart due to AF | **Exclude** | AF is already found, and the irregular rhythm invalidates the ectopic count | E3 |
+| Bleed | Intracerebral haemorrhage | Bleeding into the brain tissue | **Exclude** | Mostly small vessel disease (Goeldlin et al., 2022); no ESVEA threshold found | E1 |
+| Bleed | Subarachnoid haemorrhage | Bleeding around the brain | **Exclude** | A bleed, not a blockage; no ESVEA threshold found | E1 |
+| Vein | Cerebral venous thrombosis | Clot in a vein of the brain | **Exclude** | A clot carried from the heart reaches the brain through arteries, not veins | E2 |
+| Not a stroke | Stroke mimic | For example, migraine or seizure | **Exclude** | No stroke occurred | E2 |
+
+Every included patient must also meet the remaining criteria in Sections 3 and 4.
+
+### 2.3 Why ischaemic stroke and TIA
 
 1. **Atrial disease may cause ischaemic stroke, even without AF.** Diseased atrial tissue may form clots that reach the brain (Kato & Takahashi, 2022). Markers of atrial disease were associated with later ischaemic stroke in 3,723 older adults (Kamel et al., 2018).
 2. **Excessive supraventricular ectopic activity (ESVEA) is regarded as a marker of atrial disease** (Haeusler et al., 2025). In people without previous stroke or AF, ESVEA was associated with about twice the risk of ischaemic stroke (hazard ratio 1.96; Larsen et al., 2015).
@@ -28,17 +76,17 @@ Adults aged 50 or over, living at home 14 to 90 days after an ischaemic stroke o
 
 **Limit of the claim:** the thesis should not state that the participants' strokes were caused by the heart. The claim is that some patients have undetected atrial disease, and that ESVEA may help show who needs longer monitoring.
 
-### 2.2 Why not cardioembolic stroke only
+### 2.4 Why not cardioembolic stroke only
 
-Cardioembolic stroke is one type of ischaemic stroke, in which a cardiac source has already been identified.
+Cardioembolic stroke is one type of ischaemic stroke (Section 2.1), in which a cardiac source has already been identified.
 
-1. **It conflicts with the "no known AF" rule.** In one Indonesian hospital, 60% of patients with cardioembolic stroke had AF (Harris et al., 2018). This rests on very few patients, because only 2.1% of 235 were cardioembolic.
+1. **It conflicts with the "no known AF" rule.** Cardioembolic stroke is mainly caused by AF (Murphy & Werring, 2020). In one Indonesian hospital, 60% of patients with cardioembolic stroke had AF (Harris et al., 2018). This rests on very few patients, because only 2.1% of 235 were cardioembolic.
 2. **Hidden AF occurs in other types too.** AF was found in 6.27% of patients whose stroke was attributed to large or small vessel disease (Florentin et al., 2024).
 3. **Suspected cause did not predict AF** in Find-AF randomised, whereas atrial premature beats did (Weber-Krüger et al., 2026).
-4. **The threshold comes from the broader group.** Only 12.5% of MonDAFIS patients had a cardioembolic cause (Haeusler et al., 2025).
+4. **The threshold comes from the broader group.** Only 12.5% of MonDAFIS patients had a cardioembolic cause (Haeusler et al., 2025). This is below the general figure of about 25%, probably because known AF was excluded.
 5. **Recruitment would be impractical.** About 17% of ischaemic strokes in a Singapore hospital were cardioembolic (calculated from Venketasubramanian, 2024). Finding 40 would need about 230 ischaemic stroke patients, before removing those with AF or who decline.
 
-### 2.3 Why not haemorrhagic stroke
+### 2.5 Why not haemorrhagic stroke
 
 1. **The main cause differs.** About 80% of non-traumatic brain haemorrhages arise from cerebral small vessel disease (Goeldlin et al., 2022).
 2. **To our knowledge, no ESVEA threshold exists for these patients.** None was found in the searches listed in Section 9.
@@ -61,7 +109,7 @@ Cardioembolic stroke is one type of ischaemic stroke, in which a cardiac source 
 
 | ID | Criterion | Reason | Support |
 |---|---|---|---|
-| **E1** | Haemorrhagic stroke: intracerebral or subarachnoid haemorrhage | Different main cause and no ESVEA threshold found (Section 2.3) | Evidence |
+| **E1** | Haemorrhagic stroke: intracerebral or subarachnoid haemorrhage | Different main cause and no ESVEA threshold found (Section 2.5) | Evidence |
 | **E2** | Stroke mimic or cerebral venous thrombosis | Not an arterial ischaemic event | Proposal |
 | **E3** | Known AF or atrial flutter | The diagnosis is already made, and an irregular rhythm invalidates an ectopic count from intervals. In a small conference abstract, Garmin heart-rate agreement fell from 0.97 without AF to -0.17 during AF (Pagola & Meza, 2023) | Precedent |
 | **E4** | Existing indication for long-term anticoagulation | Finding AF is less likely to change treatment. Also excluded by MonDAFIS (Haeusler et al., 2025) and Pinnacchio et al. (2026) | Precedent |
@@ -199,6 +247,7 @@ Each entry links to its Consensus record. Entries marked **[Abstract]** are conf
 - Loh, H. C., Ganasegeran, K., Lim, Y. F., & Looi, I. (2022). Comparison among demographics, risk factors, clinical manifestations, and outcomes of stroke subtypes: Findings from a Malaysian stroke-ready hospital. *Neurology Asia, 27*(1), 25–34. https://doi.org/10.54029/2022kdt [Consensus](https://consensus.app/papers/details/w:30fe4e23-43e3-4367-90af-853846f44a68/?utm_source=claude_desktop)
 - Lubitz, S. A., Yin, X., Rienstra, M., Schnabel, R. B., Walkey, A. J., Magnani, J. W., Rahman, F., McManus, D. D., Tadros, T. M., Levy, D., Vasan, R. S., Larson, M. G., Ellinor, P. T., & Benjamin, E. J. (2015). Long-term outcomes of secondary atrial fibrillation in the community: The Framingham Heart Study. *Circulation, 131*(19), 1648–1655. https://doi.org/10.1161/circulationaha.114.014058 [Consensus](https://consensus.app/papers/details/w:7e6577a6-d6d3-487e-8f48-f4adfc8afca6/?utm_source=claude_desktop)
 - Mele, F., Scopelliti, G., La Volpe, L., Ferrari Aggradi, C., Molitierno, N., Cova, I., Arosio, R., Schiavone, M., Fainardi, E., Salvadori, E., Bertora, P., Forleo, G., & Pantoni, L. (2025). Prediction scores of subclinical atrial fibrillation in patients with cryptogenic stroke and transient ischemic attack. *International Journal of Stroke, 20*(9), 1150–1158. https://doi.org/10.1177/17474930251341101 [Consensus](https://consensus.app/papers/details/w:ac4f5abb-f1f7-455b-97f3-61472cecfc38/?utm_source=claude_desktop)
+- Murphy, S. J. X., & Werring, D. J. (2020). Stroke: Causes and clinical features. *Medicine, 48*(9), 561–566. https://doi.org/10.1016/j.mpmed.2020.06.002 [Consensus](https://consensus.app/papers/details/w:1bfa7737-c7a4-40dc-82fa-804903cce68f/?utm_source=claude_desktop)
 - Pagola, J., & Meza, C. M. B. (2023). Accuracy of real time heart rate monitoring using smartwatch in a stroke care unit **[Abstract]**. *Europace, 25*(Suppl. 1). https://doi.org/10.1093/europace/euad122.572 [Consensus](https://consensus.app/papers/details/w:fc546978-938d-4195-bb29-056786e45230/?utm_source=claude_desktop)
 - Palaiodimou, L., Theodorou, A., Triantafyllou, S., Dilaveris, P., Flevari, P., Giannopoulos, G., Kossyvakis, C., Adreanides, E., Tympas, K., Nikolopoulos, P., Zompola, C., Bakola, E., Chondrogianni, M., Magiorkinis, G., Deftereos, S., Giannopoulos, S., Tsioufis, K., Filippatos, G., & Tsivgoulis, G. (2024). Performance of different risk scores for the detection of atrial fibrillation among patients with cryptogenic stroke. *Stroke, 55*(2), 454–462. https://doi.org/10.1161/strokeaha.123.044961 [Consensus](https://consensus.app/papers/details/w:f68b5891-6ac9-426a-8f17-1eb2fa2081d5/?utm_source=claude_desktop)
 - Pinnacchio, G., Scacciavillani, R., Narducci, M. L., Perna, F., Bencardino, G., Frisullo, G., Broccolini, A., Della Marca, G., Caliandro, P., Di Giorgi, N., Lenkowicz, J., Carcagnì, A., Calabresi, P., Sanna, T., & Pelargonio, G. (2026). External validation of published scoring systems to predict incident atrial fibrillation after cryptogenic stroke/embolic stroke of undetermined source. *Journal of the American Heart Association, 15*(13), Article e047601. https://doi.org/10.1161/jaha.125.047601 [Consensus](https://consensus.app/papers/details/w:f559b7fd-d5c2-4ee9-86bc-4fd3be7e9143/?utm_source=claude_desktop)
