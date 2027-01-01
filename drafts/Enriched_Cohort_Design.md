@@ -8,7 +8,7 @@
 
 ## 1. The cohort in one sentence
 
-> Adults **aged 60 or over** (Gate 1), discharged home and within 90 days of an ischaemic stroke or TIA, with no doctor-confirmed AF, who meet **at least one of five routes** (Gate 2): recorded extra atrial beats, a recorded short atrial arrhythmia or **unconfirmed sign of AF (such as a watch AF alert)**, an enlarged left atrium, or **age 70 or over**.
+> Adults **aged 60 or over** (Gate 1), discharged home and within 90 days of an ischaemic stroke or TIA, with no AF confirmed or suspected by a doctor, who meet **at least one of five routes** (Gate 2): recorded extra atrial beats, a recorded short atrial arrhythmia or **AF alert from a watch**, an enlarged left atrium, or **age 70 or over**.
 
 A sixth, optional route (**Route F**, a 30-second Garmin ECG taken by the study) is described in Section 5.7. It is used only if the supervisor and the ethics committee approve it. All numbers in this document are without Route F.
 
@@ -39,7 +39,7 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 | **I2** | Stroke cause | Any ischaemic cause. The cause is recorded but not used for selection | AF is also found after large and small vessel stroke (Florentin et al., 2024) | Cause as written by the treating team | Evidence |
 | **I3** | Age (Gate 1) | 60 or over, with no upper limit | ESVEA rises with age (Section 4) | Hospital record | Evidence |
 | **I4** | Time and place | Discharged home, and within 90 days of the event | The study tests wear at home. The 90-day limit follows CRYSTAL AF (Sanna et al., 2014) | Discharge and event dates | Design; precedent for 90 days |
-| **I5** | Heart rhythm | No **doctor-confirmed** AF or atrial flutter in the history, discharge summary or any existing ECG or Holter report. A watch result alone is not confirmation | ESVEA is used to find patients whose AF is not yet known | Researcher reads the existing reports | Design |
+| **I5** | Heart rhythm | No AF or atrial flutter **confirmed or suspected by a doctor** in the history, discharge summary or any existing ECG or Holter report. A watch result alone does not count as this | ESVEA is used to find patients whose AF is not yet known | Researcher reads the existing reports | Design |
 | **I6** | Consent and wear | Able to give their own consent, with communication support if needed, and able to wear and charge the watch for 7 days, alone or with a helper | Consent is a requirement. Without wear there are no data | Short talk at the clinic: the patient explains the study back in their own words | Design |
 | **I7** | Higher chance of ESVEA (Gate 2) | Route score of 1 or more, from Routes A to E (Section 5) | This is the enrichment step | Words or numbers in existing reports, the discharge summary, or date of birth | Evidence for A, B and E; calculation for C; evidence for D is mainly on later AF. The weights are a proposal |
 
@@ -49,7 +49,7 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 |---|---|---|---|---|---|
 | **E1** | Diagnosis | Haemorrhagic stroke | The main cause is different, and no ESVEA threshold was found for it | Brain imaging report | Evidence |
 | **E2** | Diagnosis | Stroke mimic, or a clot in the brain's veins (cerebral venous thrombosis) | Not an arterial ischaemic event | Final diagnosis by the treating team | Design |
-| **E3** | Heart rhythm | **Doctor-confirmed** AF or atrial flutter: a doctor diagnosed it from an ECG or Holter. **A watch AF label or alert alone does not exclude** | ESVEA is used to decide who needs monitoring to find AF. Here the AF is already found. This does not mean that AF and ESVEA cannot occur together (Section 6.7) | Clinic notes, ECG, Holter | Design |
+| **E3** | Heart rhythm | AF or atrial flutter **confirmed or suspected by a doctor**. If the doctor later rules it out, the patient can be screened again. **A watch AF label or alert alone does not exclude** (Section 5.3) | ESVEA is used to decide who needs monitoring to find AF. Here the AF is already found, or a doctor is already looking into it. This does not mean that AF and ESVEA cannot occur together (Section 6.7) | Clinic notes, ECG, Holter | Design |
 | **E4** | Treatment | Already needs long-term anticoagulation for another reason, such as a mechanical heart valve | Finding AF is less likely to change treatment. MonDAFIS used the same rule (Haeusler et al., 2025) | Medication list and clinic notes | Precedent |
 | **E5** | Device | Pacemaker, or an implanted device that can record AF | Paced beats change the intervals, and an AF-recording device already answers the clinical question | History and clinic notes | Design |
 | **E6** | Temporary illness | Clinically unstable, acutely unwell (such as an active infection), or **known untreated overactive thyroid. Defer and rescreen** once stable or treated | These can cause temporary extra beats. Treating an overactive thyroid cut them from 59 to 21 per day in 28 patients (Wustmann et al., 2008) | Treating doctor's judgement. Use existing thyroid results only | Evidence for thyroid; proposal for the rest |
@@ -104,8 +104,9 @@ Each group below may look unsuitable, but the evidence does not support excludin
 | 72 years, doctor's Holter report confirms AF | Exclude | E3: diagnosis already made |
 | 64 years, own smartwatch gave an AF alert, no doctor has confirmed AF | Enrol, Route D (score 1) | The alert is a sign of an irregular rhythm, not a diagnosis. The treating team is told |
 | 73 years, same watch alert | Enrol, Routes D and E (score 2) | The alert and age are added |
-| 66 years, ward note says "possible AF, irregular on monitor" | Enrol, Route D (score 1) | AF is suspected but not confirmed |
-| 62 years, note says only "Holter to rule out AF" | Enrol, Route D (score 1) | AF is being looked for and is not confirmed |
+| 66 years, ward note says "possible AF, irregular on monitor" | Exclude | E3: suspected by a doctor. Screen again if AF is ruled out |
+| 62 years, note says only "Holter to rule out AF" | Not eligible on this alone | A planned test is not a finding. It opens no route and excludes nobody |
+| 75 years, same note | Enrol, Route E (score 1) | Age opens the route, and the planned test does not exclude |
 
 ### 2.6 Who does what
 
@@ -124,7 +125,7 @@ Each group below may look unsuitable, but the evidence does not support excludin
 
 | Step | Question | If yes | If no |
 |---|---|---|---|
-| **1** | Ischaemic stroke or TIA, home within 90 days, no doctor-confirmed AF, and no exclusion in the records? | Go to 2 | Not eligible |
+| **1** | Ischaemic stroke or TIA, home within 90 days, no AF confirmed or suspected by a doctor, and no exclusion in the records? | Go to 2 | Not eligible |
 | **2** | **Gate 1:** aged 60 or over? | Go to 3 | Not eligible |
 | **3** | Does an existing Holter report show a low count (E8)? | Not eligible | Go to 4 |
 | **4** | **Gate 2:** add up the route score (Section 5.2). Is it 1 or more? | **Enrol.** Record whether it is 1, or 2 or more | Not eligible. If Route F is approved, offer the watch ECG check (Section 5.7) |
@@ -163,7 +164,7 @@ Find-AF 2 recorded the heart rhythm of 5,227 ischaemic stroke patients aged 60 o
 | **A. Holter shows extra beats** | **120 or more** extra atrial beats per 24 hours, **or** a run of **20 or more**, **or** the words "frequent atrial ectopics" if no number is given | Existing Holter report | The most direct sign. Below 120 is the published low-risk range (Weber-Krüger et al., 2026) |
 | **B. Enlarged left atrium** | The report says the left atrium is **dilated or enlarged, to any degree**. If it gives only a number: volume index **above 34 mL/m²** | Existing echocardiogram report | A larger left atrium was linked to more extra atrial beats in 1,148 adults (Heckbert et al., 2021). 34 mL/m² is the upper normal limit in the international guideline (Lang et al., 2015) |
 | **C. Extra atrial beat on an ECG** | **One or more** recorded on any ECG, including the words on the machine printout | Existing ECG, discharge summary or notes | An ECG lasts about 10 seconds. At 480 beats per day it would catch one only about 5% of the time, so a visible beat suggests that they are frequent |
-| **D. Atrial arrhythmia or unconfirmed AF sign** | **Any one of:** (1) an atrial run, supraventricular run, atrial tachycardia or SVT, **of any length**; (2) **an AF alert or AFib label from a watch**; (3) **"possible AF", "suspected AF" or "AF to be ruled out"** in the notes. AF confirmed by a doctor is excluded instead (E3) | Discharge summary, ward notes, existing report, or the patient's own watch or phone | A run is a series of extra atrial beats (Heckbert et al., 2021). An AF alert means an irregular pulse: among 297 people with an alert but no AF on a later ECG patch, 24.6% had frequent extra atrial beats (calculated from Perino et al., 2021) |
+| **D. Atrial arrhythmia or watch AF alert** | **Either of:** (1) an atrial run, supraventricular run, atrial tachycardia or SVT, **of any length**; (2) **an AF alert or AFib label from a watch**. AF confirmed or suspected by a doctor is excluded instead (E3) | Discharge summary, ward notes, existing report, or the patient's own watch or phone | A run is a series of extra atrial beats (Heckbert et al., 2021). An AF alert means an irregular pulse: among 297 people with an alert but no AF on a later ECG patch, 24.6% had frequent extra atrial beats (calculated from Perino et al., 2021) |
 | **E. Age 70 or over** | Date of birth | Hospital record | ESVEA is about twice as common as at 60 to 69 (Section 4) |
 
 **One route is enough.** ARCADIA used the same "at least one sign" approach in stroke patients without AF (Kamel et al., 2024).
@@ -173,7 +174,7 @@ Find-AF 2 recorded the heart rhythm of 5,227 ischaemic stroke patients aged 60 o
 | Kept open | Kept selective |
 |---|---|
 | Any one route is enough | Every route points to extra atrial beats or to a higher chance of them |
-| Words in a report are accepted, and no measurement is needed | The words must name the **atria**, "supraventricular" or **AF** |
+| Words in a report are accepted, and no measurement is needed | The words must name the **atria** or "supraventricular", or be an AF alert from a **watch** |
 | A run of any length counts when nobody gave a count | If a Holter gives a count, the count decides |
 | A missing test is not held against the patient | A full day with a low count excludes the patient (E8) |
 | Age 70 or over is enough by itself | 10 of the 40 places are kept for a score of 2 or more |
@@ -188,7 +189,7 @@ Find-AF 2 recorded the heart rhythm of 5,227 ischaemic stroke patients aged 60 o
 |---|---:|---|
 | **A. Holter shows extra beats** | **3** | The only route that counts beats over a full day. Odds of ESVEA about 5 times higher with 120 or more beats (from my simulation). Odds of AF 9.09 times higher with runs of 20 or more (Weber-Krüger et al., 2026) |
 | **C. Extra atrial beat on an ECG** | **2** | Risk of later AF after stroke 3.71 times higher (Berry-Noronha et al., 2023) |
-| **D. Atrial arrhythmia or unconfirmed AF sign** | **1** | For runs, the length is often not recorded. For short runs of 5 to 19 beats, odds of AF were 2.20 times higher, and this was uncertain (Weber-Krüger et al., 2026). For a watch AF alert, no study gives the odds of ESVEA. It gets the lowest weight because the cause may also be AF, ventricular beats or movement |
+| **D. Atrial arrhythmia or watch AF alert** | **1** | For runs, the length is often not recorded. For short runs of 5 to 19 beats, odds of AF were 2.20 times higher, and this was uncertain (Weber-Krüger et al., 2026). For a watch AF alert, no study gives the odds of ESVEA. It gets the lowest weight because the cause may also be AF, ventricular beats or movement |
 | **B. Enlarged left atrium** | **1** | Linked to more extra beats (Heckbert et al., 2021). Assumed to double the odds of ESVEA, because no study measured this after stroke |
 | **E. Age 70 or over** | **1** | Odds of ESVEA 2.47 times higher than at 60 to 69 (calculated from Wasser et al., 2025) |
 
@@ -240,10 +241,11 @@ Once 30 participants with a score of 1 have entered, only patients with 2 or mor
 | AVNRT, AVRT or Wolff-Parkinson-White | Does not count. These are electrical circuits, not a series of extra atrial beats (Section 6.3) |
 | "Ectopics", "arrhythmia" or "irregular rhythm" with no other detail | Does not count |
 | Ventricular ectopic, PVC, VE, heart block, slow rhythm, sinus tachycardia | Does not count. Record it |
-| AF or atrial flutter, **confirmed by a doctor** | **Exclude** under E3. This is the only AF finding that excludes |
+| AF or atrial flutter, **confirmed by a doctor** | **Exclude** under E3 |
 | **AF alert or AFib label from a watch, not confirmed by a doctor** | **Include: opens Route D.** Enrolment does not wait. Tell the study doctor, who informs the treating team |
-| **"Possible AF" or "suspected AF"** | **Include: opens Route D.** Enrolment does not wait for the treating team |
-| **"AF to be ruled out" or "Holter to look for AF"** | **Include: opens Route D.** Record it separately as "AF check planned", because it may be a usual check after stroke with no irregular rhythm seen. If the test is already done, its result decides |
+| **"Possible AF" or "suspected AF", written by a doctor** | **Exclude** under E3. Screen again if the doctor rules out AF within the 90 days |
+| "Possible AF" written **only because of the watch alert** | Does not exclude. The source is still the watch, so Route D stays open until a doctor confirms AF |
+| "AF to be ruled out" or "Holter to look for AF" | Opens no route and excludes nobody. It is a planned test, not a finding. If the test is done, its result decides |
 | Dilated or enlarged left atrium, LA dilatation, LAE (any degree) | Route B if from an echocardiogram. An ECG sign alone does not count |
 
 **Rules:**
@@ -253,11 +255,13 @@ Once 30 participants with a score of 1 have entered, only patients with 2 or mor
 3. Nothing recorded means "not recorded", never "normal".
 4. For a watch alert, record the watch model, the date and whether it was a pulse alert or a 30-second ECG.
 
-**Why an unconfirmed AF sign includes the patient:**
+**Why a watch AF alert includes the patient:**
 
-1. **A watch alert shows an irregular pulse,** and extra atrial beats are one common cause of it. "AF to be ruled out" is a weaker sign, because it may only describe a planned test.
+1. **A watch alert shows an irregular pulse,** and extra atrial beats are one common cause of it.
 2. **It is not a diagnosis.** In the Fitbit Heart Study, 32.2% of people with an alert had AF on a later 1-week ECG, so about two thirds did not (Lubitz et al., 2022).
 3. **Real AF does not spoil the result.** If AF appears in the watch week, extra beats are counted in the AF-free time only, and the patient is reported as a separate group (Section 6.7).
+
+**Why a doctor's suspicion excludes but a watch alert does not:** a doctor who suspects AF has seen the patient and is already looking for it, so this patient does not need ESVEA to be selected for monitoring. A watch alert comes from software, and no doctor has judged it.
 
 **If a doctor confirms AF later:**
 
@@ -388,7 +392,7 @@ A beat counts only if **both** answers are yes:
 | Rhythm | Why it does not count | Why it can be confused | What this study does |
 |---|---|---|---|
 | **Extra ventricular beat (PVC), pair or short run** | Starts in the lower chambers | It is also early and followed by a pause | Record any known ventricular count. Repeat the analysis without participants known to have 480 or more per day (Section 5.6) |
-| **Atrial fibrillation (AF)** | During AF the whole rhythm is irregular, so single extra beats cannot be separated. They can be counted between AF episodes (Section 6.7). AF is also the later outcome that ESVEA points to | Many short and long gaps look like many extra beats | Doctor-confirmed AF is excluded (E3). During the watch week, use the suspected AF rule (Section 6.7) |
+| **Atrial fibrillation (AF)** | During AF the whole rhythm is irregular, so single extra beats cannot be separated. They can be counted between AF episodes (Section 6.7). AF is also the later outcome that ESVEA points to | Many short and long gaps look like many extra beats | AF confirmed or suspected by a doctor is excluded (E3). During the watch week, use the suspected AF rule (Section 6.7) |
 | **Atrial flutter** | One continuous electrical circuit | Spacing jumps when conduction changes. When conduction is steady, the pulse looks normal and it can be missed | Same as AF |
 | **AVNRT or AVRT** | An electrical circuit, not a series of extra atrial beats | A sudden fast group looks like an atrial run | Does not open Route D. Record it if known |
 | **Second-degree heart block or sinus pauses** | A beat is missing. None is added | The gap makes the next spacing look unusual | A gap with no early beat should not be counted |
@@ -423,7 +427,7 @@ These patients are **not excluded for this reason.** They can still have extra a
 | Group | At entry (Gate 2) | In the watch result |
 |---|---|---|
 | **Counts** | Opens Route A, C or D | Counted |
-| **May be confused** | AF and flutter confirmed by a doctor exclude the patient. **An unconfirmed AF sign opens Route D.** The others open no route | A source of error to control and report |
+| **May be confused** | AF and flutter confirmed or suspected by a doctor exclude the patient. **A watch AF alert opens Route D.** The others open no route | A source of error to control and report |
 | **Cannot contribute** | Opens no route and excludes nobody | Adds nothing |
 
 **Two points must be fixed before the analysis, and cardiology should agree them:** how beats inside a long atrial run are counted, and whether early beats from the junction between the atria and ventricles are grouped with atrial beats.
@@ -573,7 +577,8 @@ ESVEA here means an average of 480 or more premature atrial beats per day.
 | Aged 60 to 69, through Routes A to D | about 4% to 5% | 16.7% have a Holter and 38.3% an echocardiogram (National Stroke Registry Malaysia, 2026). Assumed to qualify: 30% of those with a Holter, 6% to 23% of those with an echocardiogram, and 5% through an ECG |
 
 - **About 8 to 10 of the 40** are expected to have a score of 2 or more without any special effort. Filling all 10 kept places may therefore mean screening up to about 310 patients.
-- **Route D is not counted,** because its rate at PPUM is unknown, including how many patients have a watch AF alert or the words "AF to be ruled out". If those words are routine at PPUM, many more patients will qualify, but the expected number with ESVEA (Section 7) will fall. Any patients it adds lower the 250.
+- **Route D is not counted,** because its rate at PPUM is unknown, including how many patients have a watch AF alert. Any patients it adds lower the 250.
+- **Patients with AF suspected by a doctor are not counted here.** Their number at PPUM is unknown, and excluding them raises the number to screen.
 - **E8 removes a few patients,** which raises the number slightly.
 
 ### Check PPUM records before ethics submission
@@ -609,7 +614,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 | **RO3, 3 or more valid days** | Cut-offs stay at 50% and 75%, but the result describes this higher-risk, older group | Report as feasibility in the enriched group, not in all stroke survivors |
 | **RO3, daily count and stability** | Likely to improve, because more participants have high counts | Report overall, and for a route score of 1 against 2 or more. Describe the two groups only, because they are small |
 | **Suspected AF** | Slightly more likely, because the group is older and has more atrial signs | Apply the rule in Section 6.7. Report how many were marked, and how many of them also have ESVEA in their AF-free time. Give the ESVEA proportion without them (main) and with them |
-| **Entry through an unconfirmed AF sign** | Adds patients with an irregular rhythm, some of whom may have AF | Report how many entered this way, separately for watch alert, suspected AF and "AF check planned", and how many were later confirmed as AF. Repeat the ESVEA analysis without them |
+| **Entry through a watch AF alert** | Adds patients with an irregular rhythm, some of whom may have AF | Report how many entered this way, and how many were later confirmed as AF. Repeat the ESVEA analysis without them |
 | **RO3, ESVEA proportion** | Raised by design | **Never report as how common ESVEA is after stroke** |
 | **RO4b, watch against risk scores** | Most participants are aged 70 or over, so scores that rely on age will separate them less well | Report agreement only. Do not claim that the watch is better than the scores |
 | **RO4b, link with left atrial size** | Slightly distorted, because an enlarged atrium is one way to enter | Keep it descriptive. Repeat it without participants who entered only through Route B |
@@ -621,7 +626,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 **Eligibility (replaces the current text in Section 3.5):**
 
-> RO3 uses an enriched cohort. Eligible participants are aged 60 years or over, have been discharged home, are within 90 days of an ischaemic stroke or TIA, have no physician-confirmed AF (an unconfirmed smartwatch AF alert or suspected AF is not an exclusion), and meet at least one of five criteria in their existing records: (a) 120 or more premature atrial beats per 24 hours, a run of 20 or more beats, or frequent atrial ectopy on a Holter report; (b) an enlarged left atrium on an echocardiogram report, or a left atrial volume index above 34 mL/m²; (c) at least one premature atrial beat recorded on an ECG; (d) a recorded short atrial arrhythmia, or an unconfirmed sign of AF, such as a smartwatch AF alert, or suspected AF or AF to be ruled out in the notes; or (e) age 70 years or over. Age 70 is included because ESVEA was found in 28.2% of ischaemic stroke patients aged 70 or over, against 13.7% of those aged 60 to 69 (calculated from Wasser et al., 2025). Requiring at least one criterion follows the approach of the ARCADIA trial (Kamel et al., 2024). Each criterion is weighted: 3 points for (a), 2 for (c), and 1 each for (b), (d) and (e). Only the highest of (a), (c) and (d) is counted, because all three describe the rhythm and may reflect the same ectopy. An unconfirmed AF alert is accepted because frequent atrial ectopy was found in 24.6% of people who had an irregular pulse alert but no AF on later ECG monitoring (calculated from Perino et al., 2021). If AF is confirmed before the recording starts, the patient is excluded. A total of 1 or more is required, and ten of the 40 places are kept for participants with a total of 2 or more. The weights were set before recruitment from published effect sizes and a simulation, and have not been validated. Patients whose existing Holter report of at least 20 hours shows fewer than 120 premature atrial beats per 24 hours and no run of 20 or more beats are not eligible. Other exclusions are haemorrhagic stroke, stroke mimic or cerebral venous thrombosis, an existing indication for long-term anticoagulation, a pacemaker or implanted device that can record AF, and no steady watch pulse signal on either wrist. Patients who are acutely unwell or have untreated hyperthyroidism are deferred and rescreened. Arm weakness, aphasia, cognitive impairment and lack of a smartphone are not exclusions, provided the participant can give consent with support. Eligibility is assessed by the researcher from existing records, and no additional hospital test or tracing review is requested. Eligible patients are approached consecutively, and clinical risk scores are not used for selection because they are comparators in RO4b.
+> RO3 uses an enriched cohort. Eligible participants are aged 60 years or over, have been discharged home, are within 90 days of an ischaemic stroke or TIA, have no AF confirmed or suspected by a physician (a smartwatch AF alert alone is not an exclusion), and meet at least one of five criteria in their existing records: (a) 120 or more premature atrial beats per 24 hours, a run of 20 or more beats, or frequent atrial ectopy on a Holter report; (b) an enlarged left atrium on an echocardiogram report, or a left atrial volume index above 34 mL/m²; (c) at least one premature atrial beat recorded on an ECG; (d) a recorded short atrial arrhythmia, or an AF alert from a smartwatch that no physician has confirmed; or (e) age 70 years or over. Age 70 is included because ESVEA was found in 28.2% of ischaemic stroke patients aged 70 or over, against 13.7% of those aged 60 to 69 (calculated from Wasser et al., 2025). Requiring at least one criterion follows the approach of the ARCADIA trial (Kamel et al., 2024). Each criterion is weighted: 3 points for (a), 2 for (c), and 1 each for (b), (d) and (e). Only the highest of (a), (c) and (d) is counted, because all three describe the rhythm and may reflect the same ectopy. An unconfirmed AF alert is accepted because frequent atrial ectopy was found in 24.6% of people who had an irregular pulse alert but no AF on later ECG monitoring (calculated from Perino et al., 2021). If AF is confirmed before the recording starts, the patient is excluded. A total of 1 or more is required, and ten of the 40 places are kept for participants with a total of 2 or more. The weights were set before recruitment from published effect sizes and a simulation, and have not been validated. Patients whose existing Holter report of at least 20 hours shows fewer than 120 premature atrial beats per 24 hours and no run of 20 or more beats are not eligible. Other exclusions are haemorrhagic stroke, stroke mimic or cerebral venous thrombosis, an existing indication for long-term anticoagulation, a pacemaker or implanted device that can record AF, and no steady watch pulse signal on either wrist. Patients who are acutely unwell or have untreated hyperthyroidism are deferred and rescreened. Arm weakness, aphasia, cognitive impairment and lack of a smartphone are not exclusions, provided the participant can give consent with support. Eligibility is assessed by the researcher from existing records, and no additional hospital test or tracing review is requested. Eligible patients are approached consecutively, and clinical risk scores are not used for selection because they are comparators in RO4b.
 
 **Suspected AF during the watch week (add to Section 3.5):**
 
@@ -646,7 +651,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 5. **Whether the watch can be used without the patient's own smartphone,** and how the 5-minute fitting check is read. Test both when the device arrives.
 6. **Whether Dr Bryan approves Route F.** The decision for RO3 is no concurrent ECG. Route F is taken before the recording week, but it is still an ECG collected by the study. It also needs a watch with the ECG app, and a study doctor to read the tracings.
 7. **Whether cardiology agrees with the suspected AF rule** (Section 6.7), and who contacts the treating team when it is met.
-8. **Whether cardiology and the ethics committee agree that an unconfirmed AF sign can include a patient** (Section 5.3), and how quickly the treating team must be told.
+8. **Whether cardiology and the ethics committee agree that a watch AF alert can include a patient, while AF suspected by a doctor excludes** (Section 5.3), and how quickly the treating team must be told.
 9. **Whether the title needs a qualifier.** It refers to post-stroke survivors in general, while the cohort is now a higher-risk group.
 
 ---
