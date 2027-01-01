@@ -418,7 +418,7 @@ These patients are **not excluded for this reason.** They can still have extra a
 | Step | Rule | Reason |
 |---|---|---|
 | **1. When** | After the watch is returned, before any ESVEA class is given | Nobody watches the rhythm live, and participants are told this |
-| **2. Which data** | Only periods with little movement and enough good-quality beats | Movement creates false irregular beats |
+| **2. Which data** | Only periods with little movement. **Beats that the watch flags as low quality while the person is still are kept and marked, not deleted** | Movement creates false irregular beats. But Garmin also flags intervals it judges too short or too long, so deleting flagged beats could delete the AF itself |
 | **3. Window** | Look at 5 minutes at a time, moving forward by 2.5 minutes | Same as the Fitbit Heart Study (Lubitz et al., 2022) |
 | **4. Irregular or not** | Use a measure of how unpredictable the intervals are, such as entropy. Set the cut-off on Icentia11k, then fix it | AF is irregular throughout. Extra beats interrupt a regular rhythm. Entropy was higher in AF than in frequent ectopy in 2,722 patients (Carrara et al., 2015) |
 | **5. Decision** | **11 irregular windows in a row, which is 30 minutes, means suspected AF** | In the Fitbit Heart Study, 97.0% of such detections in people aged 65 or over were AF on ECG (Lubitz et al., 2022) |
@@ -430,8 +430,8 @@ These patients are **not excluded for this reason.** They can still have extra a
 | Watch result | ESVEA class | Other data | Action |
 |---|---|---|---|
 | **30 minutes or more irregular** | **Given from the AF-free time only,** if that time still meets the coverage rule. If not, no class | Kept for RO3 wear time and coverage. Left out of the main RO4b analysis, and added in a repeat analysis | The study doctor informs the treating team. An ECG is needed to confirm AF, and the team decides on it |
-| **Irregular, but under 30 minutes** | Given as normal | Kept | Mark the participant, and repeat the ESVEA analysis without them |
-| **Not irregular** | Given as normal | Kept | None |
+| **Irregular for 5 to under 30 minutes (possible short AF)** | Count twice: with and without the irregular periods. **If both counts give the same class, report it. If not, report "ESVEA uncertain"** | Kept | Report how many, and repeat the ESVEA analysis without them |
+| **Not irregular** | Given as normal | Kept | Report as **"no suspected AF found"**, never as "no AF" |
 
 **AF and ESVEA in the same patient**
 
@@ -465,10 +465,50 @@ So each participant with suspected AF is handled like this:
 
 **Limits:**
 
-- **It misses some AF.** The Fitbit rule found 67.6% of people with AF in one week of ECG (Lubitz et al., 2022). AF that is shorter than 30 minutes, or that happens while moving, can be missed.
+- **It misses some AF.** The next part explains how often and why.
 - **It can miss atrial flutter** when the pulse is steady.
 - **The published figures come from other watches and other people,** and the high accuracy was measured in people who had already had one alert. They may not hold for Garmin intervals after stroke.
 - **It marks suspected AF.** It does not diagnose AF.
+
+### 6.8 How a watch can miss AF
+
+**A watch that shows no AF does not prove that there is no AF.**
+
+| Study | Who | AF found by the watch |
+|---|---|---|
+| Ding et al. (2023) | Stroke survivors, 14 days | **3 of 5** people with AF (60%, 95% CI 14.7 to 94.7) |
+| Meza et al. (2023) | 70 stroke patients in hospital, Fitbit alert after at least 4 hours | **34%** |
+| Lubitz et al. (2022) | People with an earlier Fitbit alert, 1 week, 30-minute rule | **67.6%** |
+| Pan et al. (2025) | 72 patients with known AF, Amazfit watch against a 7-day Holter | Depends on the length of the episode (next table) |
+
+| Length of the AF episode (Pan et al., 2025) | Found by pulse sensor | Found by watch ECG software |
+|---|---:|---:|
+| 30 seconds to 5 minutes | 23.3% | 0.5% |
+| 5 to 60 minutes | 64.8% | 10.2% |
+| 1 to 24 hours | 81.8% | 72.7% |
+| Over 24 hours | 100% | 100% |
+
+None of these studies tested a Garmin watch.
+
+**Why AF is missed, and what this study does:**
+
+| Cause | Evidence | What this study does |
+|---|---|---|
+| **The episode is too short** | See the table above. After stroke, many AF episodes lasted only minutes (Weber-Krüger et al., 2013) | Mark irregular periods of 5 to under 30 minutes as possible short AF |
+| **The person is moving** | 22.1% of people with AF had it only while awake, but the Fitbit data came mostly from sleep (Lubitz et al., 2022) | Report how many still, usable hours each person has, by day and by night |
+| **The watch is off or charging** | 3 of 18 people had AF only while the watch was off (Wasserlauf et al., 2019) | Ask for short charging times, and report wear time |
+| **The pulse is steady** | In atrial flutter the pulse can be regular, so there is nothing irregular to see | Stated as a limit. Only an ECG can show it |
+| **The watch removes unusual beats** | Garmin flags very short and very long intervals | Keep flagged beats when the person is still |
+| **A 30-second ECG is taken at the wrong moment** | After a watch alert, twice-daily 30-second ECGs for a week were estimated to confirm AF in 19.0%, against 32.2% with a 1-week ECG (Lubitz et al., 2025) | Never read a normal Garmin ECG as "no AF" |
+| **AF does not occur that week** | In the same study, the estimated yield rose to 60.8% with a 4-week ECG (Lubitz et al., 2025) | Stated as a limit of a 7-day recording |
+
+**Why this matters for ESVEA:** missed AF can look like many extra beats. For example, 20 minutes of AF at 90 beats per minute is 1,800 beats. If a third of them look early, that adds 600 false extra beats, which is above 480 for that day. Spread over 7 days it adds about 86 per day. *The one-third is an assumption, used only to show the size of the problem.*
+
+**Why the 30-minute rule is not made shorter:** a shorter rule would find more AF, but would also mark more patients who only have frequent extra beats. Those are the patients this study needs. The 5-minute level is used as a warning, not as suspected AF.
+
+**Test before recruitment:** on Icentia11k, apply the same data losses as a watch. Then report how much AF is found for episodes under 5 minutes, 5 to 30 minutes, and over 30 minutes. Each Icentia11k segment is only about 70 minutes long, so longer episodes cannot be tested there.
+
+**For participants:** tell them before consent that a normal watch result does not rule out AF, and that their usual hospital checks must continue.
 
 ---
 
@@ -565,7 +605,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 **Suspected AF during the watch week (add to Section 3.5):**
 
-> Atrial fibrillation is suspected when beat intervals recorded at rest are irregular in 11 consecutive 5-minute windows, each overlapping the last by half, which equals at least 30 minutes (Lubitz et al., 2022). The irregularity cut-off is set on labelled Icentia11k records, tested in patients not used to set it, and fixed before recruitment. For participants who meet this rule, the irregular periods are removed and the ectopy count uses only the remaining time, if it meets the coverage rule, because ectopy can be measured between AF episodes (Weber-Krüger et al., 2013). They are reported as a separate group and are left out of the main ESVEA proportion. A second analysis includes them. The study doctor informs the treating team. The rule marks suspected AF and is not a diagnosis. Recordings are not reviewed in real time, and participants are told this before consent.
+> Atrial fibrillation is suspected when beat intervals recorded at rest are irregular in 11 consecutive 5-minute windows, each overlapping the last by half, which equals at least 30 minutes (Lubitz et al., 2022). The irregularity cut-off is set on labelled Icentia11k records, tested in patients not used to set it, and fixed before recruitment. For participants who meet this rule, the irregular periods are removed and the ectopy count uses only the remaining time, if it meets the coverage rule, because ectopy can be measured between AF episodes (Weber-Krüger et al., 2013). They are reported as a separate group and are left out of the main ESVEA proportion. A second analysis includes them. The study doctor informs the treating team. Irregular periods of 5 to under 30 minutes are marked as possible short AF, and the ectopy count is calculated with and without them. The rule marks suspected AF and is not a diagnosis, and its absence does not exclude AF: in stroke survivors, a smartwatch system detected AF in 3 of 5 people who had it on an ECG patch (Ding et al., 2023). Recordings are not reviewed in real time, and participants are told this before consent.
 
 **Route F (add to the eligibility text only if approved):**
 
@@ -615,11 +655,14 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - Loh, H. C., Ganasegeran, K., Lim, Y. F., & Looi, I. (2022). Comparison among demographics, risk factors, clinical manifestations, and outcomes of stroke subtypes: Findings from a Malaysian stroke-ready hospital. *Neurology Asia, 27*(1), 25–34. https://doi.org/10.54029/2022kdt [Consensus](https://consensus.app/papers/details/w:30fe4e23-43e3-4367-90af-853846f44a68/?utm_source=claude_desktop)
 - Lu, B., Dong, Q., Desai, S., Zhou, H., Tanade, C., Lee, S., & Kang, C. (2026). Feasibility of ectopic beat detection and count estimation from smartwatch-based photoplethysmography. In *IEEE International Conference on Acoustics, Speech and Signal Processing*. https://doi.org/10.1109/icassp55912.2026.11463615 [Consensus](https://consensus.app/papers/details/w:b9a56746-bc5f-4463-8d90-08074da488ad/?utm_source=claude_desktop)
 - Lubitz, S. A., Faranesh, A. Z., Selvaggi, C., Atlas, S. J., McManus, D. D., Singer, D. E., Pagoto, S., McConnell, M. V., Pantelopoulos, A., & Foulkes, A. S. (2022). Detection of atrial fibrillation in a large population using wearable devices: The Fitbit Heart Study. *Circulation, 146*(19), 1415–1424. https://doi.org/10.1161/CIRCULATIONAHA.122.060291 [Consensus](https://consensus.app/papers/details/w:0ce93b1b-0fb4-4a21-ab63-bf6aabccb44c/?utm_source=claude_desktop)
+- Lubitz, S. A., McConnell, M. V., Selvaggi, C., Krishnamoorthy, A., Atlas, S. J., McManus, D. D., Pagoto, S., Singer, D. E., Pantelopoulos, A., Foulkes, A. S., & Faranesh, A. Z. (2025). Wearable irregular heart rhythm detection recurrences and electrocardiographic atrial fibrillation confirmation: The Fitbit Heart Study. *Circulation: Arrhythmia and Electrophysiology, 18*(7). https://doi.org/10.1161/CIRCEP.124.013565 [Consensus](https://consensus.app/papers/details/w:01b379fe-44fa-4e95-9f05-f5b7975b42e3/?utm_source=claude_desktop)
 - Måneheim, A., Persson, A. P., Slusarczyk, M., Healey, J., Engstrom, G., & Johnson, L. (2023). How reliable are single day electrocardiogram measurements to detect excessive supraventricular ectopic activity? [Abstract]. *European Heart Journal, 44*(Suppl. 2), Article ehad655.303. https://doi.org/10.1093/eurheartj/ehad655.303 [Consensus](https://consensus.app/papers/details/w:cff2d6f4-2b09-4a2f-9414-5115cec39d20/?utm_source=claude_desktop)
 - Manninger, M., Lercher, I., Hermans, A. N. L., Isaksen, J. L., Prassl, A. J., Zirlik, A., Vernooy, K., Chaldoupi, S.-M., Luermans, J., ter Bekke, R. M. A., Kanters, J. K., Plank, G., Scherr, D., Pock, T., & Linz, D. (2025). Machine-learning guided differentiation between photoplethysmography waveforms of supraventricular and ventricular origin. *Computer Methods and Programs in Biomedicine, 267*, Article 108798. https://doi.org/10.1016/j.cmpb.2025.108798 [Consensus](https://consensus.app/papers/details/w:51d3fbad-2b04-4919-a749-5dc4c79a423f/?utm_source=claude_desktop)
 - Md Fadzil, N. H., Shahar, S., Singh, D. K. A., Rajikan, R., Vanoh, D., Mohamad Ali, N., & Mohd Noah, S. A. (2023). Digital technology usage among older adults with cognitive frailty: A survey during COVID-19 pandemic. *Digital Health, 9*. https://doi.org/10.1177/20552076231207594 [Consensus](https://consensus.app/papers/details/w:de870036-117e-4dcb-9679-485ba42a4193/?utm_source=claude_desktop)
+- Meza, C., Juega, J., Francisco, J., Santos, A., Duran, L., Rodriguez, M., Alvarez-Sabin, J., Sero, L., Ustrell, X., Bashir, S., Serena, J., Silva, Y., Molina, C., & Pagola, J. (2023). Accuracy of a smartwatch to assess heart rate monitoring and atrial fibrillation in stroke patients. *Sensors, 23*(10), Article 4632. https://doi.org/10.3390/s23104632 [Consensus](https://consensus.app/papers/details/w:9c24227f-533d-4b95-a2ae-ff6480720683/?utm_source=claude_desktop)
 - Ministry of Health Malaysia. (2026). *Malaysian guideline for good clinical practice* (5th ed.). https://ummc-mrec.org/_files/ugd/b247e8_7f6aeb08a47140af8307657d1b36a631.pdf
 - National Stroke Registry Malaysia. (2026). *Malaysia National Stroke Registry report 2017–2024*. Ministry of Health Malaysia. https://neuro.org.my/assets/pdf/Malaysia%20National%20Stroke%20Registry%202017-2024%20(eBook%20Version).pdf
+- Pan, Y., Chen, E., Jie, S., Huo, D., Ding, Z., Zhou, J., Jiang, J., Li, J., & Huo, Y. (2025). Continuous atrial fibrillation monitoring using a wearable smartwatch: Using long-term Holter as reference. *Digital Health, 11*. https://doi.org/10.1177/20552076251314105 [Consensus](https://consensus.app/papers/details/w:6dfdeb68-63a8-426b-af8b-739ba1a82722/?utm_source=claude_desktop)
 - Perino, A. C., Gummidipundi, S. E., Lee, J., Hedlin, H., Garcia, A., Ferris, T., Balasubramanian, V., Gardner, R. M., Cheung, L., Hung, G., Granger, C. B., Kowey, P., Rumsfeld, J. S., Russo, A. M., True Hills, M., Talati, N., Nag, D., Tsay, D., Desai, S., . . . Perez, M. V. (2021). Arrhythmias other than atrial fibrillation in those with an irregular pulse detected with a smartwatch: Findings from the Apple Heart Study. *Circulation: Arrhythmia and Electrophysiology, 14*(10), Article e010063. https://doi.org/10.1161/CIRCEP.121.010063 [Consensus](https://consensus.app/papers/details/w:8be6c818-2d7b-4847-8c75-386163353dae/?utm_source=claude_desktop)
 - Pinsky, P. F., & Gallas, B. (2012). Enriched designs for assessing discriminatory performance: Analysis of bias and variance. *Statistics in Medicine, 31*(6), 501–515. https://doi.org/10.1002/sim.4432 [Consensus](https://consensus.app/papers/details/w:224c21f2-4dde-4333-80f6-0a3ab07cee9b/?utm_source=claude_desktop)
 - Rantanen, J. M., Riahi, S., Schmidt, E. B., Johansen, M. B., Søgaard, P., & Christensen, J. H. (2020). Arrhythmias in patients on maintenance dialysis: A cross-sectional study. *American Journal of Kidney Diseases, 75*(2), 214–224. https://doi.org/10.1053/j.ajkd.2019.06.012 [Consensus](https://consensus.app/papers/details/w:cee73cd4-2012-413b-bd63-271890dbc477/?utm_source=claude_desktop)
@@ -629,6 +672,7 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - van Steijn, N., Roos, J., Somsen, G. A., Blok, S., Knops, R. E., Tulevski, I. I., & Winter, M. M. (2025). Is a single-lead smartwatch ECG capable of detecting a wider spectrum of arrhythmias in clinical practice? [Abstract]. *European Heart Journal, 46*(Suppl. 1), Article ehaf784.4478. https://doi.org/10.1093/eurheartj/ehaf784.4478 [Consensus](https://consensus.app/papers/details/w:eb232b0b-2ab1-4cdf-9e6f-a9c77af031e2/?utm_source=claude_desktop)
 - Vargova, E., Nemcova, A., Saclova, L., Smisek, R., Saleny, V., Sepsi, M., & Nováková, Z. (2026). *Effortless beat-level classification of PACs and PVCs in PPG signals* [Accepted abstract]. Computing in Cardiology 2026. https://cinc.org/2026/Program/accepted/166.html
 - Wasser, K., Uhe, T., Schäbitz, W.-R., Köhrmann, M., Dichgans, M., Brachmann, J., Laufs, U., Gelbrich, G., Petroff, D., Prettin, C., Michalski, D., Pelz, J., Kraft, A., Etgen, T., Soda, H., Bethke, F., Schellinger, P. D., Althaus, K., Hamann, G. F., . . . Hlavac, O. (2025). Baseline characteristics of patients with acute ischaemic stroke included in the randomised controlled Find-AF 2 trial. *Neurological Research and Practice, 7*(1). https://doi.org/10.1186/s42466-025-00399-8 [Consensus](https://consensus.app/papers/details/w:8230d023-f35d-444f-b125-222f65252d6c/?utm_source=claude_desktop)
+- Wasserlauf, J., You, C., Patel, R., Valys, A., Albert, D., & Passman, R. (2019). Smartwatch performance for the detection and quantification of atrial fibrillation. *Circulation: Arrhythmia and Electrophysiology, 12*(6), Article e006834. https://doi.org/10.1161/CIRCEP.118.006834 [Consensus](https://consensus.app/papers/details/w:3d6675f4-a63d-470a-8f55-1fef06e3b41d/?utm_source=claude_desktop)
 - Weber-Krüger, M., Gröschel, K., Mende, M., Seegers, J., Lahno, R., Haase, B., Niehaus, C.-F., Edelmann, F., Hasenfuß, G., Wachter, R., & Stahrenberg, R. (2013). Excessive supraventricular ectopic activity is indicative of paroxysmal atrial fibrillation in patients with cerebral ischemia. *PLoS ONE, 8*(6), Article e67602. https://doi.org/10.1371/journal.pone.0067602 [Consensus](https://consensus.app/papers/details/w:c31218ce-b29b-49f9-8c72-0fe5f62340f4/?utm_source=claude_desktop)
 - Weber-Krüger, M., Zapf, A., Protsenko, E., Liman, J., Hamann, G. F., Kermer, P., Wasser, K., Uphaus, T., Gröschel, S., Gröschel, K., & Wachter, R. (2026). Evaluation of predictors indicating paroxysmal atrial fibrillation in patients with acute ischemic strokes: The Find-AF randomised trial. *Neurological Research and Practice, 8*(1). https://doi.org/10.1186/s42466-026-00471-x [Consensus](https://consensus.app/papers/details/w:e59c76c2-0053-42ef-95c7-1afd7e9ea8d3/?utm_source=claude_desktop)
 - Wustmann, K., Kucera, J. P., Zanchi, A., Burow, A., Stuber, T., Chappuis, B., Diem, P., & Delacrétaz, E. (2008). Activation of electrical triggers of atrial fibrillation in hyperthyroidism. *The Journal of Clinical Endocrinology & Metabolism, 93*(6), 2104–2108. https://doi.org/10.1210/jc.2008-0092 [Consensus](https://consensus.app/papers/details/w:46aba1f2-68ee-4304-b2f4-2d73b0c3c097/?utm_source=claude_desktop)
@@ -657,3 +701,5 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - The 30-minute AF rule: [View these results in Consensus](https://consensus.app/quick/?q=irregular+rhythm+detection+rule+consecutive+5-minute+windows+30+minutes+photoplethysmography+atrial+fibrillation+positive+predictive+value&utm_source=claude_desktop)
 - AF against frequent extra beats: [View these results in Consensus](https://consensus.app/quick/?q=distinguish+atrial+fibrillation+from+frequent+premature+atrial+contractions+using+RR+or+inter-beat+interval+irregularity&utm_source=claude_desktop)
 - AF and extra atrial beats in the same patient: [View these results in Consensus](https://consensus.app/quick/?q=premature+atrial+contraction+burden+or+excessive+supraventricular+ectopic+activity+in+patients+with+paroxysmal+atrial+fibrillation+during+sinus+rhythm+compared+with+patients+without+AF&utm_source=claude_desktop)
+- AF missed by watches: [View these results in Consensus](https://consensus.app/quick/?q=smartwatch+photoplethysmography+missed+atrial+fibrillation+episodes+sensitivity+by+episode+duration+compared+with+implantable+cardiac+monitor&utm_source=claude_desktop)
+- Watches for AF after stroke: [View these results in Consensus](https://consensus.app/quick/?q=smartwatch+atrial+fibrillation+detection+after+ischaemic+stroke+compared+with+insertable+cardiac+monitor+or+ECG+patch+sensitivity&utm_source=claude_desktop)
