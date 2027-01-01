@@ -51,6 +51,27 @@ Stroke and related events
 `-- Cerebral venous thrombosis: clot in a vein that drains the brain
 ```
 
+#### Is a stroke caused by the heart or by the brain?
+
+**The damage is always in the brain. The cause can start in the heart, in an artery, or in the brain's own small vessels.** "Heart or brain" is therefore close, but it leaves out the large arteries and the strokes with no cause found.
+
+| Where the cause starts | What happens | Type of stroke | Approximate share | In this study |
+|---|---|---|---|---|
+| **Heart** | A clot forms in the heart and travels to the brain | Cardioembolic (ischaemic) | 25% of ischaemic strokes | Include if no AF is known and no long-term anticoagulant is needed |
+| **Large artery**, often in the neck | Plaque narrows the artery, or a clot breaks off it | Large artery (ischaemic) | 20% of ischaemic strokes | Include |
+| **Small vessels in the brain: blocked** | A small artery closes | Small vessel (ischaemic) | 25% of ischaemic strokes | Include |
+| **Small vessels in the brain: burst** | A small artery bleeds | Most intracerebral haemorrhage | 80% of non-traumatic intracerebral haemorrhages | Exclude |
+| **Not known** | No cause is found after tests | Cryptogenic (ischaemic) | 20 to 30% of ischaemic strokes | Include: hidden AF is one possible cause |
+
+*Shares are from Murphy and Werring (2020). Ischaemic strokes with other known causes, such as an artery tear, are not shown.*
+
+**What this means for the cohort:**
+
+1. **The study does not select by where the cause started.** It selects patients with a blockage and no known AF, then measures ESVEA.
+2. **A cause found in an artery or small vessel does not rule out a heart problem.** AF was later found in 6.27% of these patients (Florentin et al., 2024). One patient can have both.
+3. **Small vessel disease appears on both sides of the decision.** It can block or burst a vessel. The blocked form is included because the ESVEA threshold was applied in ischaemic stroke; the burst form is excluded because no threshold was found for it.
+4. **The effect can also run from brain to heart.** AF seen within days of a stroke may be a result of the stroke, not its cause (Lasek-Bal et al., 2024). The same may be true of ectopy. The watch is worn after the stroke, so this study cannot show which came first.
+
 ### 2.2 Which types are included and excluded
 
 | Group | Type | What it is | Decision | Why | Rule |
@@ -77,7 +98,7 @@ Every included patient must also meet the remaining criteria in Sections 3 and 4
 4. **The ESVEA threshold used here was applied in this population.** MonDAFIS used 480 or more supraventricular beats per day, or a run of 10 to 29 seconds, in patients with ischaemic stroke or TIA (Haeusler et al., 2025).
 5. **TIA belongs in the cohort.** It made up 27.4% of the MonDAFIS analysis group (Haeusler et al., 2025). In a meta-analysis, AF was found in 6.5% of patients after TIA, similar to the rate after ischaemic stroke (Veltkamp et al., 2026).
 
-**Limit of the claim:** the thesis should not state that the participants' strokes were caused by the heart. The claim is that some patients have undetected atrial disease, and that ESVEA may help show who needs longer monitoring.
+**Limit of the claim:** the thesis should not state that the participants' strokes were caused by the heart. The claim is that some patients have undetected atrial disease, and that ESVEA may help show who needs longer monitoring. In MonDAFIS, ESVEA was associated with later AF but not with more recurrent strokes over 24 months (Haeusler et al., 2025).
 
 ### 2.4 Why not cardioembolic stroke only
 
