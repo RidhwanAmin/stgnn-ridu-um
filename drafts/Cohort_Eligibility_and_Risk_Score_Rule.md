@@ -74,19 +74,25 @@ Stroke and related events
 
 ### 2.2 Which types are included and excluded
 
+**The rule is definite: every blockage type is included, meaning all ischaemic stroke and TIA, and every other type is excluded.** This is the same mix of patients in which MonDAFIS applied the ESVEA threshold: 72.6% had ischaemic stroke and 27.4% had TIA (Haeusler et al., 2025). The only blockage patients left out are those who meet an exclusion criterion, such as known AF.
+
+TIA alone is not used, because most of the threshold group had ischaemic stroke. ESVEA was about as common after TIA (23.2%) as after ischaemic stroke (26.1%; calculated from Haeusler et al., 2025), so there is no reason to separate them.
+
 | Group | Type | What it is | Decision | Why | Rule |
 |---|---|---|---|---|---|
-| Blockage | TIA | Temporary blockage | **Include** | Part of the population in which the ESVEA threshold was applied (Haeusler et al., 2025) | I1 |
-| Blockage | Large artery stroke | Plaque or clot from a large artery | **Include** | Undetected AF is found in some of these patients (Florentin et al., 2024) | I2 |
-| Blockage | Small vessel stroke | Disease of the brain's small arteries | **Include** | Same reason (Florentin et al., 2024) | I2 |
-| Blockage | Stroke of undetermined cause, including ESUS | No cause identified | **Include** | The most relevant group, because undetected AF may be the cause | I2 |
-| Blockage | Stroke of other known cause | For example, arterial tear | **Include** | The MonDAFIS eligibility criteria did not restrict by cause (Haeusler et al., 2025) | I2 |
-| Blockage | Cardioembolic stroke, **no AF known** | Clot from another heart source | **Include**, unless long-term anticoagulation is already indicated | AF is still unknown, so the study question applies | I2, E4 |
+| Blockage | TIA | Temporary blockage | **Include** | In the threshold group: 27.4% of MonDAFIS patients | I1 |
+| Blockage | Large artery stroke | Plaque or clot from a large artery | **Include** | In the threshold group (27.1%); undetected AF is found in some of these patients (Florentin et al., 2024) | I2 |
+| Blockage | Small vessel stroke | Disease of the brain's small arteries | **Include** | In the threshold group (25.9%); undetected AF is found in some of these patients (Florentin et al., 2024) | I2 |
+| Blockage | Stroke of undetermined cause, including ESUS | No cause identified | **Include** | In the threshold group (30.7%); the most relevant type, because undetected AF may be the cause | I2 |
+| Blockage | Stroke of other known cause | For example, arterial tear | **Include** | In the threshold group (2.9%) | I2 |
+| Blockage | Cardioembolic stroke, **no AF known** | Clot from another heart source | **Include**, unless long-term anticoagulation is already indicated | In the threshold group (12.5%); AF is still unknown, so the study question applies | I2, E4 |
 | Blockage | Cardioembolic stroke, **AF known** | Clot from the heart due to AF | **Exclude** | AF is already found, and the irregular rhythm invalidates the ectopic count | E3 |
 | Bleed | Intracerebral haemorrhage | Bleeding into the brain tissue | **Exclude** | Mostly small vessel disease (Goeldlin et al., 2022); no ESVEA threshold found | E1 |
 | Bleed | Subarachnoid haemorrhage | Bleeding around the brain | **Exclude** | A bleed, not a blockage; no ESVEA threshold found | E1 |
 | Vein | Cerebral venous thrombosis | Clot in a vein of the brain | **Exclude** | A clot carried from the heart reaches the brain through arteries, not veins | E2 |
 | Not a stroke | Stroke mimic | For example, migraine or seizure | **Exclude** | No stroke occurred | E2 |
+
+*Percentages are of the 1,435 MonDAFIS patients analysed (Haeusler et al., 2025). The TIA figure describes the event and the others describe its cause, so they overlap and do not add up to 100%.*
 
 Every included patient must also meet the remaining criteria in Sections 3 and 4.
 
