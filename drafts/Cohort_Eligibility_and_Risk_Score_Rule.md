@@ -1,20 +1,23 @@
 # Cohort eligibility criteria and risk-score rule (RO3 and RO4b)
 
-**Status:** draft for supervisor and clinician review, 2 January 2027. Not yet applied to `proposal/source/content.txt`.
+**Status:** draft for supervisor and clinician review, revised 2 January 2027 (weak cut-offs removed, see Section 5). Not yet applied to `proposal/source/content.txt`.
 **Applies to:** the smartwatch cohort at Pusat Perubatan Universiti Malaya (PPUM), Section 3.5 (RO3) and Section 3.6 (RO4b).
 **Evidence:** found through Consensus. Papers were read as abstracts and selected passages, not all in full. Check the full text before citing a paper in the thesis.
 
 Each rule is labelled by its support:
 
 - **Evidence:** a cited study supports the rule directly.
+- **By design:** the rule follows from the study question, the definition of ESVEA or what the watch can measure, so it does not depend on a chosen number.
 - **Precedent:** a comparable study used the same or a similar rule.
 - **Proposal:** a reasoned choice without direct evidence. Clinicians must confirm it.
+
+Precedent alone is not treated as a sufficient reason for a cut-off. Where a cut-off had no reason of its own, it was removed (Section 5).
 
 ---
 
 ## 1. Cohort in one sentence
 
-Adults aged 50 or over, living at home 14 to 90 days after an ischaemic stroke or transient ischaemic attack (TIA) of any cause, with no known atrial fibrillation (AF), who can wear a Garmin watch for 7 days.
+Adults aged 18 or over, discharged home and within 90 days of an ischaemic stroke or transient ischaemic attack (TIA) of any cause, with no known atrial fibrillation (AF), who can wear a Garmin watch for 7 days.
 
 ## 2. Why this population
 
@@ -100,23 +103,22 @@ Cardioembolic stroke is one type of ischaemic stroke (Section 2.1), in which a c
 |---|---|---|---|
 | **I1** | Ischaemic stroke confirmed on brain imaging, or TIA diagnosed by a stroke physician | Same population as the ESVEA threshold (Haeusler et al., 2025) | Evidence |
 | **I2** | Any ischaemic cause; TOAST class and embolic stroke of undetermined source (ESUS) status recorded, not used for selection | Suspected cause did not predict AF (Weber-Krüger et al., 2026); AF also occurs in large and small vessel stroke (Florentin et al., 2024) | Evidence |
-| **I3** | Age 50 years or over | Patients with ESVEA were older, mean 72.3 against 63.9 years (Haeusler et al., 2025). Pulsewatch used the same limit (Dickson et al., 2021) | Precedent |
-| **I4** | 14 to 90 days after the index event, and discharged home | Avoids the early unstable phase and captures wear in daily life. See Section 5 | Proposal |
-| **I5** | No AF or atrial flutter in the history, on 12-lead ECG, or on any routine rhythm monitoring; type and duration of monitoring recorded | ESVEA is used to find patients whose AF is still unknown. MonDAFIS used a similar rule (Haeusler et al., 2025) | Precedent |
-| **I6** | Able to give informed consent, and to wear and charge the watch for 7 days, with a carer's help if needed | Needed for usable data. Pulsewatch also required consent and ability to use the system (Dickson et al., 2021) | Precedent |
+| **I3** | Adult, aged 18 years or over, with no upper limit; age recorded and results also described for under 60 and 60 or over | The ESVEA threshold was applied in patients aged 18 or over (Haeusler et al., 2025). No study found supports a minimum age for ESVEA. See Section 5.1 | Evidence |
+| **I4** | Discharged home, and within 90 days of the index event; days since the event recorded | Home wear is what the study tests. The 90-day limit matches CRYSTAL AF (Sanna et al., 2014). See Section 5.2 | By design (discharge); precedent (90 days) |
+| **I5** | No AF or atrial flutter in the history, on 12-lead ECG, or on any routine rhythm monitoring; type and duration of monitoring recorded | ESVEA is used to find patients whose AF is still unknown. MonDAFIS used a similar rule (Haeusler et al., 2025) | By design |
+| **I6** | Able to give informed consent, and to wear and charge the watch for 7 days, with a carer's help if needed | Needed for usable data. Pulsewatch also required consent and ability to use the system (Dickson et al., 2021) | By design |
 
 ## 4. Exclusion criteria (any one)
 
 | ID | Criterion | Reason | Support |
 |---|---|---|---|
 | **E1** | Haemorrhagic stroke: intracerebral or subarachnoid haemorrhage | Different main cause and no ESVEA threshold found (Section 2.5) | Evidence |
-| **E2** | Stroke mimic or cerebral venous thrombosis | Not an arterial ischaemic event | Proposal |
-| **E3** | Known AF or atrial flutter | The diagnosis is already made, and an irregular rhythm invalidates an ectopic count from intervals. In a small conference abstract, Garmin heart-rate agreement fell from 0.97 without AF to -0.17 during AF (Pagola & Meza, 2023) | Precedent |
+| **E2** | Stroke mimic or cerebral venous thrombosis | Not an arterial ischaemic event, so I1 is not met | By design |
+| **E3** | Known AF or atrial flutter | The diagnosis is already made, and an irregular rhythm invalidates an ectopic count from intervals. In a small conference abstract, Garmin heart-rate agreement fell from 0.97 without AF to -0.17 during AF (Pagola & Meza, 2023) | By design |
 | **E4** | Existing indication for long-term anticoagulation | Finding AF is less likely to change treatment. Also excluded by MonDAFIS (Haeusler et al., 2025) and Pinnacchio et al. (2026) | Precedent |
-| **E5** | Pacemaker, or an implanted device that can record AF | Paced beats distort intervals (Dickson et al., 2021), and AF is already being monitored (Haeusler et al., 2025) | Precedent |
-| **E6** | Known ventricular ectopy above 10% of all beats on existing ECG or Holter | Intervals may not separate ventricular from atrial ectopy. A Garmin study that included stroke patients excluded recordings above the same limit (Theurl et al., 2023) | Precedent |
-| **E7** | Myocardial infarction or major surgery within 30 days, active infection, or untreated hyperthyroidism. **Defer and rescreen once resolved** | These are recognised temporary triggers of AF (Lubitz et al., 2015). The same effect on ectopy is assumed. Pinnacchio et al. (2026) also excluded recent infarction and cardiac surgery | Precedent; 30 days is a proposal |
-| **E8** | Skin, vascular or other wrist condition preventing wear on both arms | No usable signal | Proposal |
+| **E5** | Pacemaker, or an implanted device that can record AF | Paced beats distort intervals (Dickson et al., 2021), and a device that records AF already answers the question the watch is meant to help with | By design |
+| **E6** | Clinically unstable or acutely unwell, such as an active infection, in the judgement of the treating doctor. **Defer and rescreen once stable** | Wear would not reflect ordinary life at home, and acute illness can trigger AF (Lubitz et al., 2015). No fixed number of days is set. See Section 5.4 | Proposal |
+| **E7** | Skin, vascular or other wrist condition preventing wear on both arms | No usable signal | By design |
 
 ### 4.1 Cases decided in advance
 
@@ -127,6 +129,8 @@ Cardioembolic stroke is one type of ischaemic stroke (Section 2.1), in which a c
 | Cardioembolic stroke without AF and without an anticoagulation indication | Include | Meets I5 and does not meet E4 |
 | AF suspected during the watch week | Keep in the feasibility results, assign no ESVEA class, refer for clinical review | The count is unreliable during AF, but the wear data remain valid |
 | Participant fitted with a watch who returns little or no data | Keep in the primary analysis as not reaching 3 valid days | Removing them would overstate feasibility |
+| Frequent ventricular ectopy already known | Include and record the count; repeat the ESVEA analysis without these participants | See Section 5.3 |
+| Heart attack or major surgery in the past 30 days | Include if clinically stable, and record the date | See Section 5.4 |
 | Beta-blocker or antiarrhythmic drug use | Include and record drug and dose | May lower the ectopic count |
 | Arm weakness | Include; wear on the non-paretic wrist by default and record the side | No direct study of paretic-arm signal quality was found |
 
@@ -146,12 +150,75 @@ The research team does not create its own definition of stroke. The treating doc
 
 ---
 
-## 5. Points for clinicians and supervisors to confirm
+## 5. Review of the cut-offs
 
-1. **The 14 to 90 day window (I4).** In one cohort with known stroke onset, 49 of 102 patients with AF had it only in the first 48 hours (Klammer et al., 2026). This evidence concerns AF, not ESVEA, and the 14-day start is a cautious choice. An outpatient telemetry study in cryptogenic stroke also required the stroke to be no more than 3 months old (Lasek-Bal et al., 2024).
-2. **The threshold was measured earlier after stroke.** MonDAFIS recorded ECG within days of admission (Haeusler et al., 2025), whereas this cohort starts at 14 days or later. ESVEA prevalence may differ, and this must be stated as a limitation.
-3. **The age limit (I3).** The proposal currently says "adults", describes eligibility as broad, and uses consecutive sampling to avoid enriching for high-risk patients. An age limit departs from this slightly. About 85% of patients would still qualify, estimated from a Malaysian hospital with mean age 62.75 (SD 12.08) years (Loh et al., 2022) and assuming a normal distribution.
-4. **The 30-day deferral (E7).** This follows how the Framingham Heart Study defined recent surgery and infarction as AF triggers (Lubitz et al., 2015).
+Each numerical limit in the first draft was tested with one question: is there a reason for this exact number, beyond another study having used it? Four limits failed.
+
+| Limit in the first draft | Result | Now |
+|---|---|---|
+| Age 50 or over | No evidence for 50 | **Removed:** 18 or over |
+| At least 14 days after the event | No direct evidence | **Removed:** from discharge |
+| Ventricular ectopy above 10% | The number does not achieve its purpose | **Removed:** record and analyse |
+| Infarction or surgery within 30 days | Evidence concerns AF, not ESVEA | **Removed:** judged on clinical stability |
+| At most 90 days after the event | Precedent only, but some limit is needed | **Kept**, for clinicians to confirm |
+
+### 5.1 Why not age 50, and why not 63.9
+
+**63.9 years is not a cut-off.** It is the average age of MonDAFIS patients without ESVEA. The average with ESVEA was 72.3 years (Haeusler et al., 2025). The standard deviations were 12.7 and 10.5 years, so the two groups overlap widely. The averages show that ESVEA is commoner with age. They do not show an age below which it is absent.
+
+**50 is not supported either.** Pulsewatch used it, but the passages read from its protocol give no reason (Dickson et al., 2021). Conen et al. (2012) studied ectopy only in people aged 50 or over, so that study cannot show what happens below 50.
+
+**What the age evidence does show:**
+
+- Among healthy volunteers, the upper normal limit for single supraventricular beats was 232 per day at ages 40 to 59 and 1,063 per day at ages 60 to 89 (Hashimoto et al., 2023).
+- After cryptogenic stroke, implanted monitors found AF in 6% of patients under 60, 27% at 60 to 69, 56% at 70 to 79 and 65% at 80 or over (Uhe et al., 2024).
+
+If a limit were wanted to find more ESVEA, this evidence would point nearer to 60 than 50. Every limit has a cost, however. The table estimates it from the MonDAFIS averages and standard deviations, and from a Malaysian hospital with mean age 62.75 (SD 12.08) years (Loh et al., 2022).
+
+| Minimum age | ESVEA patients kept | Expected with ESVEA among 34 | Malaysian ischaemic stroke patients still eligible |
+|---|---:|---:|---:|
+| **None (18 or over)** | **100%** | **8.9** | **100%** |
+| 50 | 98% | 9.8 | 85% |
+| 60 | 88% | 11.4 | 59% |
+| 64 | 79% | 12.2 | 46% |
+
+*Estimates only. They assume normally distributed ages, use the full MonDAFIS definition of ESVEA (beats or runs) and leave out patients with AF found on monitoring. The 64 row was calculated at 63.9 years.*
+
+**Decision: 18 or over.**
+
+1. It matches the population in which the threshold was applied.
+2. A limit of 50 would add only about one ESVEA participant in 34, while removing about 15% of otherwise eligible patients.
+3. RO3 tests whether the watch works in stroke survivors. Leaving out younger patients would narrow that answer.
+4. It agrees with the proposal, which already says "adults" and argues against enriching for high-risk patients.
+
+**Cost to state:** younger participants will seldom have ESVEA, so they add feasibility data but little to RO4b. If supervisors prefer to enrich the sample, 60 is easier to defend than 50, and the proposal's statement on enrichment would then need to change.
+
+### 5.2 Time since the event (I4)
+
+- **The 14-day start was removed.** It rested on AF being found only in the first 48 hours in 49 of 102 patients with AF (Klammer et al., 2026). That concerns AF, not ESVEA, and most patients would still be in hospital at that stage. A meta-analysis of 28 studies found no link between AF detection and the time from stroke to monitor implantation (Tsivgoulis et al., 2019).
+- **Starting earlier is also closer to the source of the threshold.** MonDAFIS recorded ECG within days of admission (Haeusler et al., 2025).
+- **The 90-day limit is precedent, not proof.** CRYSTAL AF enrolled within 90 days of the event (Sanna et al., 2014), and an outpatient telemetry study used 3 months (Lasek-Bal et al., 2024). Some limit is needed so that the cohort describes recent stroke. Days since the event are recorded so that any effect can be examined.
+
+### 5.3 Ventricular ectopy
+
+- **The concern is real.** Without an ECG, the watch may count ventricular beats as supraventricular ones.
+- **The 10% limit does not solve it.** At an average of 70 beats per minute there are about 100,800 beats per day, so 10% is about 10,000 beats. The ESVEA threshold is 480 per day, which is only 0.5%. A patient with 2% ventricular beats would pass the 10% rule and could still be wrongly classed as having ESVEA.
+- **A stricter limit is impractical.** Ventricular ectopy was present in 85.8% of MonDAFIS patients over 24 hours (Thießen et al., 2026), and many patients may have no recorded count.
+- **The 10% figure came from a different purpose.** Theurl et al. (2023) used it for heart rate variability over 30 minutes, not for counting ectopic beats.
+- **Decision:** include these patients, record any known count, and repeat the ESVEA analysis without those known to have 480 or more ventricular beats per day. State as a limitation that the watch count may include ventricular beats.
+
+### 5.4 Recent heart attack, surgery or illness
+
+- **The 30 days came from a definition of AF triggers** in the Framingham Heart Study (Lubitz et al., 2015). No evidence was found that ectopy settles by day 30.
+- **A trigger does not make the rhythm finding meaningless.** AF returned within 5 years in 42% of people whose first episode had such a trigger (Lubitz et al., 2015).
+- **Decision:** defer only patients who are clinically unstable, and record recent infarction, surgery, infection and thyroid disease.
+
+### 5.5 Still to be confirmed by clinicians and supervisors
+
+1. **The 90-day limit** (I4).
+2. **No minimum age above 18**, or 60 if enrichment is preferred (I3).
+3. **Who judges clinical stability**, and how it is recorded (E6).
+4. **The difference in timing:** the threshold was measured within days of stroke, and this cohort is recorded after discharge. ESVEA frequency may differ, which must be stated as a limitation.
 5. **The referral route** for suspected AF during wear.
 6. **The study clinician** who confirms each diagnosis (Section 4.2).
 
@@ -201,7 +268,7 @@ The Palaiodimou and Pinnacchio cohorts had cryptogenic stroke or ESUS, so their 
 4. **Ties:** whole-number scores will often tie at the selection boundary. Fix a tie-break rule before analysis. Proposed rule: average the agreement results over all possible, or many random, ways of breaking the tie.
 5. **Interpretation:** RO4b stays descriptive. The cohort is too small to show which method is better.
 
-**Limitation to state:** the age limit in I3 also removes some low-score patients, although far fewer than a score cut-off would.
+**Limitation to state:** with no minimum age, many participants may have low scores and no ESVEA, so RO4b will compare selection among few positive cases.
 
 ---
 
@@ -210,7 +277,7 @@ The Palaiodimou and Pinnacchio cohorts had cryptogenic stroke or ESUS, so their 
 | Domain | Items |
 |---|---|
 | Index event | Date, stroke or TIA, imaging result, TOAST class, ESUS status, admission NIHSS, side of any arm weakness |
-| Rhythm work-up | 12-lead ECG result, type and hours of monitoring, any AF or flutter, ventricular ectopy percentage if known |
+| Rhythm work-up | 12-lead ECG result, type and hours of monitoring, any AF or flutter, ventricular ectopic beats per day if known |
 | History for scores | Age, sex, hypertension, diabetes, heart failure, coronary disease, peripheral vascular disease, valve disease, chronic obstructive pulmonary disease, thyroid disease, height and weight, previous stroke or TIA |
 | Echocardiography | Left atrial size, ejection fraction, valve findings, where available |
 | Medication | Beta-blocker, antiarrhythmic drug, anticoagulant, antiplatelet |
@@ -220,7 +287,7 @@ The Palaiodimou and Pinnacchio cohorts had cryptogenic stroke or ESUS, so their 
 
 ## 8. Text ready for the proposal
 
-> Eligible participants are adults aged 50 years or over, 14 to 90 days after an imaging-confirmed ischaemic stroke or a physician-diagnosed TIA, discharged home and without known AF. Diagnoses are made by the treating team and confirmed by a study clinician from the clinical record. All ischaemic subtypes are eligible, rather than cardioembolic stroke alone, because cardioembolic stroke denotes a cardiac source that has already been identified, whereas this study concerns patients in whom AF has not been detected. Occult AF also occurs after strokes attributed to large or small vessel disease (Florentin et al., 2024), so subtype is recorded but not used for selection. Haemorrhagic stroke is excluded because it arises predominantly from cerebral small vessel disease (Goeldlin et al., 2022) and, to our knowledge, has no established ESVEA threshold. Patients with an existing anticoagulation indication, a pacemaker or AF-recording implant, or known ventricular ectopy above 10% of beats are also excluded, and those with a temporary trigger of atrial arrhythmia are deferred. Clinical risk scores are not eligibility criteria, because they were developed to predict AF rather than ESVEA and serve as comparators in RO4b; their components are recorded at baseline for all participants.
+> Eligible participants are adults aged 18 years or over, discharged home and within 90 days of an imaging-confirmed ischaemic stroke or a physician-diagnosed TIA, without known AF. No higher minimum age is set, because the ESVEA threshold was applied in adults aged 18 years or over (Haeusler et al., 2025) and a higher limit would narrow the feasibility findings; age is recorded and results are also described for participants under 60 and aged 60 or over. Diagnoses are made by the treating team and confirmed by a study clinician from the clinical record. All ischaemic subtypes are eligible, rather than cardioembolic stroke alone, because cardioembolic stroke denotes a cardiac source that has already been identified, whereas this study concerns patients in whom AF has not been detected. Occult AF also occurs after strokes attributed to large or small vessel disease (Florentin et al., 2024), so subtype is recorded but not used for selection. Haemorrhagic stroke is excluded because it arises predominantly from cerebral small vessel disease (Goeldlin et al., 2022) and, to our knowledge, has no established ESVEA threshold. Patients with an existing long-term anticoagulation indication, or with a pacemaker or AF-recording implant, are also excluded, and those who are clinically unstable are deferred. Known ventricular ectopy is recorded rather than excluded, and the ESVEA analysis is repeated without participants known to have 480 or more ventricular beats per day. Clinical risk scores are not eligibility criteria, because they were developed to predict AF rather than ESVEA and serve as comparators in RO4b; their components are recorded at baseline for all participants.
 
 ---
 
@@ -228,6 +295,7 @@ The Palaiodimou and Pinnacchio cohorts had cryptogenic stroke or ESUS, so their 
 
 Each entry links to its Consensus record. Entries marked **[Abstract]** are conference abstracts and carry less weight.
 
+- Conen, D., Adam, M., Roche, F., Barthelemy, J.-C., Felber Dietrich, D., Imboden, M., Künzli, N., von Eckardstein, A., Regenass, S., Hornemann, T., Rochat, T., Gaspoz, J.-M., Probst-Hensch, N., & Carballo, D. (2012). Premature atrial contractions in the general population: Frequency and risk factors. *Circulation, 126*(19), 2302–2308. https://doi.org/10.1161/circulationaha.112.112300 [Consensus](https://consensus.app/papers/details/w:40a5b181-1bd6-4114-81e7-920b5b783633/?utm_source=claude_desktop)
 - Costa, A. F., García, R., Álvarez, M. J., Valverde, R., Pérez, I., Cruces, J., Doblas, P., Serrano, F. J., Bustos, M. L., Moreno, D., Ruz, C., González, L. E., Lara, V., Muñoz, C., & Agüera-Morales, E. (2026). External validation of the AS5F score and the role of left atrial dilatation in post-stroke/TIA atrial fibrillation detection. *Biomedicines, 14*(6), Article 1378. https://doi.org/10.3390/biomedicines14061378 [Consensus](https://consensus.app/papers/details/w:9c428a34-1d05-4f87-8cdf-bedd22af91b4/?utm_source=claude_desktop)
 - Dickson, E. L., Ding, E. Y., Saczynski, J. S., Han, D., Moonis, M., Fitzgibbons, T. P., Barton, B., Chon, K., & McManus, D. D. (2021). Smartwatch monitoring for atrial fibrillation after stroke: The Pulsewatch Study: Protocol for a multiphase randomized controlled trial. *Cardiovascular Digital Health Journal, 2*(4), 231–241. https://doi.org/10.1016/j.cvdhj.2021.07.002 [Consensus](https://consensus.app/papers/details/w:aeb08244-8501-4f71-ba1c-cdb665197345/?utm_source=claude_desktop)
 - Florentin, M., Sagris, D., Tasoudis, P., Korompoki, E., Veltkamp, R., D'Anna, L., Wachter, R., Milionis, H., & Ntaios, G. (2024). Detection of atrial fibrillation after stroke due to large or small vessel disease: Systematic review and meta-analysis. *International Journal of Stroke, 20*(4), 401–410. https://doi.org/10.1177/17474930241292988 [Consensus](https://consensus.app/papers/details/w:0432b574-ce90-448f-a941-de7419ba1d0c/?utm_source=claude_desktop)
@@ -236,6 +304,7 @@ Each entry links to its Consensus record. Entries marked **[Abstract]** are conf
 - Guo, J., Li, Z., Gu, H., Yang, K., Liu, Y., Lu, J., Wang, D., Jia, J., Zhang, J., Wang, Y., & Zhao, X. (2024). Prevalence, risk factors and prognostic value of atrial fibrillation detected after stroke after haemorrhagic versus ischaemic stroke. *Stroke and Vascular Neurology, 9*(6), 652–659. https://doi.org/10.1136/svn-2023-002974 [Consensus](https://consensus.app/papers/details/w:b674807d-e70c-4893-88b6-94c902f39883/?utm_source=claude_desktop)
 - Haeusler, K. G., Tütüncü, S., Fiessler, C., Jawad-Ul-Qamar, M., Kunze, C., Schurig, J., Dietzel, J., Krämer, M., Petzold, G. C., Royl, G., Helberg, T., Thomalla, G., Nabavi, D. G., Röther, J., Laufs, U., Veltkamp, R., Heuschmann, P. U., Kirchhof, P., Olma, M. C., & Endres, M. (2025). Excessive supraventricular ectopic activity in patients with acute ischemic stroke is associated with atrial fibrillation detection within 24 months after stroke: A predefined analysis of the MonDAFIS study. *Journal of the American Heart Association, 14*(2). https://doi.org/10.1161/jaha.123.034512 [Consensus](https://consensus.app/papers/details/w:05c003b9-a1b2-4862-9a0b-ac1719a5fb67/?utm_source=claude_desktop)
 - Harris, S., Sungkar, S., Rasyid, A., Kurniawan, M., Mesiano, T., & Hidayat, R. (2018). TOAST subtypes of ischemic stroke and its risk factors: A hospital-based study at Cipto Mangunkusumo Hospital, Indonesia. *Stroke Research and Treatment, 2018*, 1–6. https://doi.org/10.1155/2018/9589831 [Consensus](https://consensus.app/papers/details/w:34bebd96-7f3e-4290-8378-627539e87e5f/?utm_source=claude_desktop)
+- Hashimoto, K., Harada, N., Kimata, M., Kawamura, Y., Fujita, N., Sekizawa, A., Ono, Y., Obuchi, Y., Takayama, T., Kasamaki, Y., & Tanaka, Y. (2023). Age-related reference intervals for ambulatory electrocardiographic parameters in healthy individuals. *Frontiers in Cardiovascular Medicine, 10*, Article 1099157. https://doi.org/10.3389/fcvm.2023.1099157 [Consensus](https://consensus.app/papers/details/w:4e96b91c-198c-4c7c-9b57-085b423df271/?utm_source=claude_desktop)
 - Hsieh, C.-Y., Kao, H.-M., Sung, K.-L., Sposato, L. A., Sung, S.-F., & Lin, S.-J. (2022). Validation of risk scores for predicting atrial fibrillation detected after stroke based on an electronic medical record algorithm: A registry-claims-electronic medical record linked data study. *Frontiers in Cardiovascular Medicine, 9*. https://doi.org/10.3389/fcvm.2022.888240 [Consensus](https://consensus.app/papers/details/w:2515d1c5-cdf0-4aad-9d77-b7ffc8090003/?utm_source=claude_desktop)
 - Kamel, H., Bartz, T. M., Elkind, M. S. V., Okin, P. M., Thacker, E. L., Patton, K. K., Stein, P. K., deFilippi, C. R., Gottesman, R. F., Heckbert, S. R., Kronmal, R. A., Soliman, E. Z., & Longstreth, W. T. (2018). Atrial cardiopathy and the risk of ischemic stroke in the CHS (Cardiovascular Health Study). *Stroke, 49*(4), 980–986. https://doi.org/10.1161/strokeaha.117.020059 [Consensus](https://consensus.app/papers/details/w:8f977912-f93e-4e61-a2e4-ac7913a6e386/?utm_source=claude_desktop)
 - Kato, Y., & Takahashi, S. (2022). Atrial cardiopathy and cryptogenic stroke. *Frontiers in Neurology, 13*. https://doi.org/10.3389/fneur.2022.839398 [Consensus](https://consensus.app/papers/details/w:4dc12c98-1e65-499e-b1a5-2894d4e1601d/?utm_source=claude_desktop)
@@ -252,7 +321,11 @@ Each entry links to its Consensus record. Entries marked **[Abstract]** are conf
 - Palaiodimou, L., Theodorou, A., Triantafyllou, S., Dilaveris, P., Flevari, P., Giannopoulos, G., Kossyvakis, C., Adreanides, E., Tympas, K., Nikolopoulos, P., Zompola, C., Bakola, E., Chondrogianni, M., Magiorkinis, G., Deftereos, S., Giannopoulos, S., Tsioufis, K., Filippatos, G., & Tsivgoulis, G. (2024). Performance of different risk scores for the detection of atrial fibrillation among patients with cryptogenic stroke. *Stroke, 55*(2), 454–462. https://doi.org/10.1161/strokeaha.123.044961 [Consensus](https://consensus.app/papers/details/w:f68b5891-6ac9-426a-8f17-1eb2fa2081d5/?utm_source=claude_desktop)
 - Pinnacchio, G., Scacciavillani, R., Narducci, M. L., Perna, F., Bencardino, G., Frisullo, G., Broccolini, A., Della Marca, G., Caliandro, P., Di Giorgi, N., Lenkowicz, J., Carcagnì, A., Calabresi, P., Sanna, T., & Pelargonio, G. (2026). External validation of published scoring systems to predict incident atrial fibrillation after cryptogenic stroke/embolic stroke of undetermined source. *Journal of the American Heart Association, 15*(13), Article e047601. https://doi.org/10.1161/jaha.125.047601 [Consensus](https://consensus.app/papers/details/w:f559b7fd-d5c2-4ee9-86bc-4fd3be7e9143/?utm_source=claude_desktop)
 - Rathburn, C. M., Mun, K. T., Sharma, L. K., & Saver, J. L. (2024). TOAST stroke subtype classification in clinical practice: Implications for the Get With The Guidelines-Stroke nationwide registry. *Frontiers in Neurology, 15*. https://doi.org/10.3389/fneur.2024.1375547 [Consensus](https://consensus.app/papers/details/w:ad09e9ff-8ec1-4bb8-8ca2-ea026ec72bca/?utm_source=claude_desktop)
+- Sanna, T., Diener, H.-C., Passman, R. S., Di Lazzaro, V., Bernstein, R. A., Morillo, C. A., Rymer, M. M., Thijs, V., Rogers, T., Beckers, F., Lindborg, K., & Brachmann, J. (2014). Cryptogenic stroke and underlying atrial fibrillation. *New England Journal of Medicine, 370*(26), 2478–2486. https://doi.org/10.1056/nejmoa1313600 [Consensus](https://consensus.app/papers/details/w:dea8a0c2-046a-49fb-b690-49dc20033a31/?utm_source=claude_desktop)
 - Theurl, F., Schreinlechner, M., Sappler, N., Toifl, M., Dolejsi, T., Hofer, F., Massmann, C., Steinbring, C., Komarek, S., Mölgg, K., Dejakum, B., Böhme, C., Kirchmair, R., Reinstadler, S., & Bauer, A. (2023). Smartwatch-derived heart rate variability: A head-to-head comparison with the gold standard in cardiovascular disease. *European Heart Journal: Digital Health, 4*(3), 155–164. https://doi.org/10.1093/ehjdh/ztad022 [Consensus](https://consensus.app/papers/details/w:5dccba6b-f3d5-4951-a3a1-2799dbcd0436/?utm_source=claude_desktop)
+- Thießen, N., Olma, M. C., Tütüncü, S., Jawad-Ul-Qamar, M., Kunze, C., Thomalla, G., Nabavi, D. G., Röther, J., Laufs, U., Veltkamp, R., Heuschmann, P. U., Kirchhof, P., Endres, M., Haeusler, K. G., & Schnabel, R. B. (2026). Holter-ECG findings after acute ischemic stroke and TIA: A systematic analysis of the MonDAFIS randomized trial. *Scientific Reports, 16*(1), Article 16812. https://doi.org/10.1038/s41598-026-54603-z [Consensus](https://consensus.app/papers/details/w:0e9662ef-0be5-4c83-b88a-ecc4a21e333c/?utm_source=claude_desktop)
+- Tsivgoulis, G., Katsanos, A. H., Köhrmann, M., Caso, V., Perren, F., Palaiodimou, L., Deftereos, S., Giannopoulos, S., Ellul, J., Krogias, C., Mavridis, D., Triantafyllou, S., Alexandrov, A. W., Schellinger, P. D., & Alexandrov, A. V. (2019). Duration of implantable cardiac monitoring and detection of atrial fibrillation in ischemic stroke patients: A systematic review and meta-analysis. *Journal of Stroke, 21*(3), 302–311. https://doi.org/10.5853/jos.2019.01067 [Consensus](https://consensus.app/papers/details/w:3f945cfc-d6b8-45e3-bf14-afccd062941f/?utm_source=claude_desktop)
+- Uhe, T., Keilitz, J., Berrouschot, J., & Wachter, R. (2024). Age-dependent detection of atrial fibrillation with implantable cardiac monitors in patients with cryptogenic stroke. *TH Open, 8*(2), e202–e208. https://doi.org/10.1055/s-0044-1786015 [Consensus](https://consensus.app/papers/details/w:9c4c146f-3fa1-41db-b840-54c7269a7445/?utm_source=claude_desktop)
 - Uphaus, T., Weber-Krüger, M., Grond, M., Toenges, G., Jahn-Eimermacher, A., Jauss, M., Kirchhof, P., Wachter, R., & Gröschel, K. (2019). Development and validation of a score to detect paroxysmal atrial fibrillation after stroke. *Neurology, 92*(2). https://doi.org/10.1212/wnl.0000000000006727 [Consensus](https://consensus.app/papers/details/w:6c85f841-4259-4237-bb2a-ff1de7afeaf3/?utm_source=claude_desktop)
 - Veltkamp, A. W., Korompoki, E., D'Anna, L., Olma, M. C., Haeusler, K. G., Endres, M., & Veltkamp, R. (2026). Cardiac monitoring for detection of atrial fibrillation after TIA: An updated systematic review and meta-analysis. *International Journal of Stroke, 21*(7), 933–945. https://doi.org/10.1177/17474930261449734 [Consensus](https://consensus.app/papers/details/w:95f06cfa-1451-492c-ae9e-d5bff8058226/?utm_source=claude_desktop)
 - Venketasubramanian, N. (2024). Stroke demographics, risk factors, subtypes, syndromes, mechanisms and inter-ethnic differences between Chinese, Malays and Indians in Singapore: A hospital-based study. *Journal of Cardiovascular Development and Disease, 11*(6), Article 180. https://doi.org/10.3390/jcdd11060180 [Consensus](https://consensus.app/papers/details/w:0711cd3a-013b-4091-8f6d-415e1dbd563c/?utm_source=claude_desktop)
@@ -261,6 +334,9 @@ Each entry links to its Consensus record. Entries marked **[Abstract]** are conf
 
 ### Consensus searches
 
+- Ectopy by age: [View these results in Consensus](https://consensus.app/quick/?q=prevalence+of+frequent+premature+atrial+contractions+by+age+group+decade%2C+age+threshold+50+years%2C+Holter+general+population&utm_source=claude_desktop)
+- AF after stroke by age: [View these results in Consensus](https://consensus.app/quick/?q=atrial+fibrillation+detection+after+ischaemic+stroke+or+cryptogenic+stroke+in+young+adults+versus+older%2C+age+cut-off+for+prolonged+monitoring+yield&utm_source=claude_desktop)
+- Ectopy over time after stroke: [View these results in Consensus](https://consensus.app/quick/?q=time+course+of+supraventricular+ectopic+beats+and+autonomic+dysfunction+after+acute+ischaemic+stroke%2C+serial+Holter+acute+versus+months+later+recovery&utm_source=claude_desktop)
 - ESVEA after ischaemic stroke: [View these results in Consensus](https://consensus.app/quick/?q=excessive+supraventricular+ectopic+activity+premature+atrial+contractions+after+ischemic+stroke+predict+atrial+fibrillation+detection&utm_source=claude_desktop)
 - Haemorrhagic against ischaemic stroke: [View these results in Consensus](https://consensus.app/quick/?q=atrial+fibrillation+detection+or+supraventricular+ectopy+after+intracerebral+hemorrhage+compared+with+ischemic+stroke&utm_source=claude_desktop)
 - Ectopy by stroke subtype: [View these results in Consensus](https://consensus.app/quick/?q=premature+atrial+contractions+excessive+supraventricular+ectopy+by+stroke+subtype+cryptogenic+ESUS+lacunar+large+artery&utm_source=claude_desktop)
