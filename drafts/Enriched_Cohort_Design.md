@@ -15,11 +15,11 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 | Feature | Design |
 |---|---|
 | Type | Single enriched cohort, prospective and observational |
-| Entry | **Gate 1:** age 60 or over. **Gate 2:** any one of Routes A to E, read from existing records |
+| Entry | **Gate 1:** age 60 or over. **Gate 2:** a route score of **1 or more**, from Routes A to E in existing records |
 | Extra work for hospital staff | No new test, no tracing to read again and no measurement. The researcher reads existing records |
 | Size | Recruit about 40 to analyse at least 34 |
-| Patients to screen | About 250 (Section 7) |
-| Mix | 10 of the 40 places are kept for patients with a recorded heart sign (Routes A to D) |
+| Patients to screen | About 250 to 310 (Section 7) |
+| Mix | 10 of the 40 places are kept for patients with a route score of **2 or more** (Section 5.2) |
 | Measurement | Garmin watch for 7 days at home, with no concurrent ECG |
 | Expected ESVEA | About **10 to 12 of 34**, against about 7 of 34 without enrichment (Section 6) |
 
@@ -39,7 +39,7 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 | **I4** | Time and place | Discharged home, and within 90 days of the event | The study tests wear at home. The 90-day limit follows CRYSTAL AF (Sanna et al., 2014) | Discharge and event dates | Design; precedent for 90 days |
 | **I5** | Heart rhythm | No AF or atrial flutter written in the history, discharge summary or any existing ECG or Holter report | ESVEA is used to find patients whose AF is not yet known | Researcher reads the existing reports | Design |
 | **I6** | Consent and wear | Able to give their own consent, with communication support if needed, and able to wear and charge the watch for 7 days, alone or with a helper | Consent is a requirement. Without wear there are no data | Short talk at the clinic: the patient explains the study back in their own words | Design |
-| **I7** | Higher chance of ESVEA (Gate 2) | At least one of Routes A to E (Section 5) | This is the enrichment step | Words or numbers in existing reports, the discharge summary, or date of birth | Evidence for A, B and E; calculation for C; evidence for D is mainly on later AF |
+| **I7** | Higher chance of ESVEA (Gate 2) | Route score of 1 or more, from Routes A to E (Section 5) | This is the enrichment step | Words or numbers in existing reports, the discharge summary, or date of birth | Evidence for A, B and E; calculation for C; evidence for D is mainly on later AF. The weights are a proposal |
 
 ### 2.2 Exclusion criteria (any one)
 
@@ -52,7 +52,7 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 | **E5** | Device | Pacemaker, or an implanted device that can record AF | Paced beats change the intervals, and an AF-recording device already answers the clinical question | History and clinic notes | Design |
 | **E6** | Temporary illness | Clinically unstable, acutely unwell (such as an active infection), or **known untreated overactive thyroid. Defer and rescreen** once stable or treated | These can cause temporary extra beats. Treating an overactive thyroid cut them from 59 to 21 per day in 28 patients (Wustmann et al., 2008) | Treating doctor's judgement. Use existing thyroid results only | Evidence for thyroid; proposal for the rest |
 | **E7** | Watch signal | The watch cannot be worn on either wrist, or **shows no steady pulse on either wrist during a 5-minute fitting check** | No usable data. In one stroke study, a smartwatch gave no blood pressure reading in 3 of 38 patients, even after the strap was adjusted (Liu et al., 2025) | Wrist check and fitting at the enrolment visit | Design; the 5 minutes is a proposal |
-| **E8** | Low count already shown | An existing Holter report with at least 20 hours analysed gives **fewer than 120** extra atrial beats per 24 hours and no run of 20 or more | A full day of recording already shows a low count (Section 5.4). Patients without a Holter count are not affected | Number printed in the report | Evidence for the cut-offs; calculation for the rule |
+| **E8** | Low count already shown | An existing Holter report with at least 20 hours analysed gives **fewer than 120** extra atrial beats per 24 hours and no run of 20 or more | A full day of recording already shows a low count (Section 5.5). Patients without a Holter count are not affected | Number printed in the report | Evidence for the cut-offs; calculation for the rule |
 
 **Nothing here needs an extra hospital test.** Every item comes from existing records, a short talk or a watch fitting, all done by the researcher. Section 2.6 lists who does what.
 
@@ -89,12 +89,12 @@ Each group below may look unsuitable, but the evidence does not support excludin
 
 | Patient | Decision | Reason |
 |---|---|---|
-| 63 years, Holter report gives 310 extra atrial beats per day | Enrol, Route A | 120 or more |
-| 68 years, ward note says "short run of atrial tachycardia" | Enrol, Route D | Short atrial arrhythmia recorded |
-| 66 years, ECG printout says "premature atrial complex" | Enrol, Route C | Extra atrial beat recorded |
-| 64 years, echocardiogram report says "mildly dilated left atrium" | Enrol, Route B | Any degree of enlargement counts |
-| 74 years, normal ECG, no Holter, no echocardiogram | Enrol, Route E | Aged 70 or over |
-| 82 years, aphasia, weak right arm, explains the study back using pictures | Enrol, Route E | Aphasia and arm weakness are not exclusions |
+| 63 years, Holter report gives 310 extra atrial beats per day | Enrol, Route A (score 3) | 120 or more |
+| 68 years, ward note says "short run of atrial tachycardia" | Enrol, Route D (score 1) | Short atrial arrhythmia recorded |
+| 66 years, ECG printout says "premature atrial complex" | Enrol, Route C (score 2) | Extra atrial beat recorded |
+| 64 years, echocardiogram report says "mildly dilated left atrium" | Enrol, Route B (score 1) | Any degree of enlargement counts |
+| 74 years, normal ECG, no Holter, no echocardiogram | Enrol, Route E (score 1) | Aged 70 or over |
+| 82 years, aphasia, weak right arm, explains the study back using pictures | Enrol, Route E (score 1) | Aphasia and arm weakness are not exclusions |
 | 65 years, note says only "ectopics" | Not eligible | They may come from the lower chambers |
 | 64 years, normal ECG, nothing else recorded | Not eligible | Passes Gate 1 but meets no route |
 | 77 years, Holter report gives 40 extra atrial beats per day | Exclude | E8: a full day already shows a low count |
@@ -120,9 +120,9 @@ Each group below may look unsuitable, but the evidence does not support excludin
 | **1** | Ischaemic stroke or TIA, home within 90 days, no known AF, and no exclusion in the records? | Go to 2 | Not eligible |
 | **2** | **Gate 1:** aged 60 or over? | Go to 3 | Not eligible |
 | **3** | Does an existing Holter report show a low count (E8)? | Not eligible | Go to 4 |
-| **4** | **Gate 2:** is at least one of Routes A to E met? | **Enrol** | Not eligible |
+| **4** | **Gate 2:** add up the route score (Section 5.2). Is it 1 or more? | **Enrol.** Record whether it is 1, or 2 or more | Not eligible |
 
-**Record every route that the patient meets.** For reporting, the main route is the first one met in this order: **A, D, C, B, E**. Routes A, D and C come first because they show the extra beats themselves.
+**One patient can meet several routes.** Record all of them, then work out the score.
 
 Everyone who passes step 1 is entered in the screening log, including those not enrolled.
 
@@ -169,13 +169,59 @@ Find-AF 2 recorded the heart rhythm of 5,227 ischaemic stroke patients aged 60 o
 | Words in a report are accepted, and no measurement is needed | The words must name the **atria** or "supraventricular" |
 | A run of any length counts when nobody gave a count | If a Holter gives a count, the count decides |
 | A missing test is not held against the patient | A full day with a low count excludes the patient (E8) |
-| Age 70 or over is enough by itself | 10 of the 40 places are kept for Routes A to D |
+| Age 70 or over is enough by itself | 10 of the 40 places are kept for a score of 2 or more |
 
 **Why age 70 is its own route:** age is on every record, so the study can recruit even if few patients have a Holter or an echocardiogram. Moving the limit to 75 would raise the ESVEA rate only from 28.2% to 31.5%, while the share of Malaysian patients who qualify would fall from about 27% to 16% (estimated from Loh et al., 2022). Extra atrial beats also rose with age in 517 Japanese men (Ahmed et al., 2022), which supports the same pattern in an Asian population.
 
-**The 10 kept places:** once 30 participants have entered through Route E alone, the remaining places go to patients who meet any of Routes A to D, at any age. If these places are not filled after two thirds of the recruitment period, they open to Route E.
+### 5.2 Route score: how the routes are weighted
 
-### 5.2 Which words count
+**Score = (points for the highest one of A, C or D) + (points for B) + (points for E).** A route that is not met gives 0. The lowest entry score is 1 and the highest possible is 5.
+
+| Route | Points | Evidence behind the weight |
+|---|---:|---|
+| **A. Holter shows extra beats** | **3** | The only route that counts beats over a full day. Odds of ESVEA about 5 times higher with 120 or more beats (from my simulation). Odds of AF 9.09 times higher with runs of 20 or more (Weber-Krüger et al., 2026) |
+| **C. Extra atrial beat on an ECG** | **2** | Risk of later AF after stroke 3.71 times higher (Berry-Noronha et al., 2023) |
+| **D. Short atrial arrhythmia** | **1** | The length is often not recorded. For short runs of 5 to 19 beats, odds of AF were 2.20 times higher, and this was uncertain (Weber-Krüger et al., 2026) |
+| **B. Enlarged left atrium** | **1** | Linked to more extra beats (Heckbert et al., 2021). Assumed to double the odds of ESVEA, because no study measured this after stroke |
+| **E. Age 70 or over** | **1** | Odds of ESVEA 2.47 times higher than at 60 to 69 (calculated from Wasser et al., 2025) |
+
+**How a weight was set:** 1 point means that the sign about **doubles the odds**. So 2 points is about 4 times and 3 points about 8 times. Each figure above was turned into points this way and rounded. For Route A, the two figures give about 2.4 and 3.2 points, so 3 was used. Turning the size of an effect into whole points is a standard way to build clinical scores (Sullivan et al., 2004).
+
+**Why A, C and D are not added together:** they are three views of the same thing, extra atrial beats. Adding them would count one sign two or three times. The left atrium and age are different kinds of information, so they are added.
+
+**Worked examples:**
+
+| Patient | Routes met | Calculation | Score |
+|---|---|---|---:|
+| 74 years, nothing else recorded | E | 0 + 0 + 1 | **1** |
+| 64 years, enlarged left atrium | B | 0 + 1 + 0 | **1** |
+| 66 years, extra atrial beat on an ECG | C | 2 + 0 + 0 | **2** |
+| 72 years, enlarged left atrium | B, E | 0 + 1 + 1 | **2** |
+| 63 years, Holter 310 per day, and an extra beat on an ECG | A, C | 3 + 0 + 0 (C not added) | **3** |
+| 78 years, extra beat on an ECG, a short run, enlarged left atrium | B, C, D, E | 2 + 1 + 1 (D not added) | **4** |
+| 76 years, Holter 400 per day, enlarged left atrium | A, B, E | 3 + 1 + 1 | **5** |
+| 77 years, Holter 40 per day, enlarged left atrium | None counted | Excluded under E8 before scoring | **None** |
+
+**What the score decides:**
+
+| Score | Group | Decision |
+|---:|---|---|
+| **0** | No route met | Not eligible |
+| **1** | Possible | Eligible. Up to **30** of the 40 places |
+| **2 to 5** | Stronger | Eligible. At least **10** of the 40 places are kept for this group, and it may fill more |
+
+Once 30 participants with a score of 1 have entered, only patients with 2 or more are enrolled. If the 10 places are not filled after two thirds of the recruitment period, they open to a score of 1.
+
+**Rules for using the score:**
+
+1. It decides **entry and the 10 kept places only.** It is not a diagnosis and is not given to the patient as a risk.
+2. **A missing test scores 0,** so a low score may only mean that fewer tests were done.
+3. The weights are **fixed before recruitment** and are not changed after seeing watch results.
+4. It is **not a comparator in RO4b** and is not reported as a validated score. It is separate from clinical scores such as CHA₂DS₂-VASc.
+
+**Limitation:** no study has tested these routes together in stroke patients. The figures come from different studies, and those for C, D and runs in A are for later AF, not ESVEA. The weights are a proposal for cardiology to agree.
+
+### 5.3 Which words count
 
 | Words in the record | Decision |
 |---|---|
@@ -196,7 +242,7 @@ Find-AF 2 recorded the heart rhythm of 5,227 ischaemic stroke patients aged 60 o
 2. Nobody is asked to order a test, measure the heart or read a tracing again.
 3. Nothing recorded means "not recorded", never "normal".
 
-### 5.3 How sure each route is
+### 5.4 How sure each route is
 
 | Route | What is known | What is not known |
 |---|---|---|
@@ -208,11 +254,11 @@ Find-AF 2 recorded the heart rhythm of 5,227 ischaemic stroke patients aged 60 o
 
 **An entry sign is not a diagnosis.** If a word or printout is wrong, the patient is simply less likely to have ESVEA. The watch result does not use the entry route, so its count is not affected.
 
-### 5.4 Why a low Holter count excludes the patient
+### 5.5 Why a low Holter count excludes the patient
 
 If a full day shows fewer than 120 beats, the chance of averaging 480 or more per day later is small, at about 1% to 8% in my simulation. This direct evidence outweighs every other route. It affects few patients, because only 16.7% of Malaysian stroke patients had a Holter in 2024 (National Stroke Registry Malaysia, 2026).
 
-### 5.5 Keeping the ESVEA signal clean
+### 5.6 Keeping the ESVEA signal clean
 
 | Risk in the watch count | Control |
 |---|---|
@@ -240,7 +286,7 @@ ESVEA here means an average of 480 or more premature atrial beats per day.
 - **No enrichment:** 21.7% of MonDAFIS patients had 480 or more beats per day (Haeusler et al., 2025).
 - **Lower estimate:** the 28.2% seen at age 70 or over in Find-AF 2 (Wasser et al., 2025), because most participants are expected to be in this age group. Its definition was 30 or more beats per hour, or a run of 20 or more, so it is not the same as 480 per day.
 - **Higher estimate:** calculated from the MonDAFIS rate and the average ages of its patients with and without ESVEA, assuming that ages follow a normal curve.
-- **Patients aged 60 to 69 through Routes A to D:** about 5 or 6 of the 40. Their rate is not known, so both estimates assume that it is at least as high as at age 70 or over. This is likely for Route A and least certain for Route B.
+- **Patients aged 60 to 69 through Routes A to D:** about 5 or 6 of the 40. Their rate is not known, so both estimates assume that it is at least as high as at age 70 or over. This is likely for Route A and least certain for Routes B and D.
 - **Likely range:** central 95% of a binomial distribution. It does not include uncertainty in the assumed rates.
 
 **These are planning figures, not results.** They come from German studies, and the watch itself may miss beats.
@@ -266,7 +312,7 @@ ESVEA here means an average of 480 or more premature atrial beats per day.
 | Aged 70 or over (Route E) | about 27% | Average age at a Malaysian hospital, 62.75 years (SD 12.08) (Loh et al., 2022) |
 | Aged 60 to 69, through Routes A to D | about 4% to 5% | 16.7% have a Holter and 38.3% an echocardiogram (National Stroke Registry Malaysia, 2026). Assumed to qualify: 30% of those with a Holter, 6% to 23% of those with an echocardiogram, and 5% through an ECG |
 
-- **Across all ages, about 9 to 12 of the 40** are expected to have a sign from Routes A to D, so the 10 kept places are realistic.
+- **About 8 to 10 of the 40** are expected to have a score of 2 or more without any special effort. Filling all 10 kept places may therefore mean screening up to about 310 patients.
 - **Route D is not counted,** because its rate at PPUM is unknown. Any patients it adds lower the 250.
 - **E8 removes a few patients,** which raises the number slightly.
 
@@ -285,14 +331,14 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 ## 8. Recruitment and data rules
 
-1. **Screen consecutively.** Approach every patient who meets the criteria. Do not choose among them, and do not use risk scores to select, because RO4b compares them with the watch.
+1. **Screen consecutively.** Approach every patient who meets the criteria. Do not choose among them, and do not use clinical risk scores to select, because RO4b compares them with the watch.
 2. **Use only what is already in the record.** The study orders no ECG, Holter or echocardiogram, and asks nobody to read a tracing again.
 3. **Use records from the stroke admission up to enrolment.** If they disagree, a Holter count outranks words.
 4. **If several Holter reports exist,** use the longest.
-5. **Keep 10 places for Routes A to D,** as set out in Section 5.1. No other quota is used.
-6. **Hide age, entry routes and any Holter count** from the person who processes the watch data.
+5. **Keep 10 places for a score of 2 or more,** as set out in Section 5.2. No other quota is used.
+6. **Hide age, entry routes, route score and any Holter count** from the person who processes the watch data.
 7. **Do not use the earlier Holter to judge watch accuracy.** It was recorded on a different day.
-8. **Keep a screening log** with age, sex, stroke type, every route met, risk-score components and reason for not enrolling.
+8. **Keep a screening log** with age, sex, stroke type, every route met, the route score, risk-score components and reason for not enrolling.
 
 ---
 
@@ -301,7 +347,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 | Part | Effect of enrichment | Rule |
 |---|---|---|
 | **RO3, 3 or more valid days** | Cut-offs stay at 50% and 75%, but the result describes this higher-risk, older group | Report as feasibility in the enriched group, not in all stroke survivors |
-| **RO3, daily count and stability** | Likely to improve, because more participants have high counts | Report overall, and by entry route if there are enough |
+| **RO3, daily count and stability** | Likely to improve, because more participants have high counts | Report overall, and for a route score of 1 against 2 or more. Describe the two groups only, because they are small |
 | **RO3, ESVEA proportion** | Raised by design | **Never report as how common ESVEA is after stroke** |
 | **RO4b, watch against risk scores** | Most participants are aged 70 or over, so scores that rely on age will separate them less well | Report agreement only. Do not claim that the watch is better than the scores |
 | **RO4b, link with left atrial size** | Slightly distorted, because an enlarged atrium is one way to enter | Keep it descriptive. Repeat it without participants who entered only through Route B |
@@ -313,7 +359,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 **Eligibility (replaces the current text in Section 3.5):**
 
-> RO3 uses an enriched cohort. Eligible participants are aged 60 years or over, have been discharged home, are within 90 days of an ischaemic stroke or TIA, have no known AF, and meet at least one of five criteria in their existing records: (a) 120 or more premature atrial beats per 24 hours, a run of 20 or more beats, or frequent atrial ectopy on a Holter report; (b) an enlarged left atrium on an echocardiogram report, or a left atrial volume index above 34 mL/m²; (c) at least one premature atrial beat recorded on an ECG; (d) a recorded short atrial arrhythmia other than AF or atrial flutter; or (e) age 70 years or over. Age 70 is included because ESVEA was found in 28.2% of ischaemic stroke patients aged 70 or over, against 13.7% of those aged 60 to 69 (calculated from Wasser et al., 2025). Requiring at least one criterion follows the approach of the ARCADIA trial (Kamel et al., 2024). Ten of the 40 places are kept for participants who meet criteria (a) to (d). Patients whose existing Holter report of at least 20 hours shows fewer than 120 premature atrial beats per 24 hours and no run of 20 or more beats are not eligible. Other exclusions are haemorrhagic stroke, stroke mimic or cerebral venous thrombosis, an existing indication for long-term anticoagulation, a pacemaker or implanted device that can record AF, and no steady watch pulse signal on either wrist. Patients who are acutely unwell or have untreated hyperthyroidism are deferred and rescreened. Arm weakness, aphasia, cognitive impairment and lack of a smartphone are not exclusions, provided the participant can give consent with support. Eligibility is assessed by the researcher from existing records, and no additional hospital test or tracing review is requested. Eligible patients are approached consecutively, and clinical risk scores are not used for selection because they are comparators in RO4b.
+> RO3 uses an enriched cohort. Eligible participants are aged 60 years or over, have been discharged home, are within 90 days of an ischaemic stroke or TIA, have no known AF, and meet at least one of five criteria in their existing records: (a) 120 or more premature atrial beats per 24 hours, a run of 20 or more beats, or frequent atrial ectopy on a Holter report; (b) an enlarged left atrium on an echocardiogram report, or a left atrial volume index above 34 mL/m²; (c) at least one premature atrial beat recorded on an ECG; (d) a recorded short atrial arrhythmia other than AF or atrial flutter; or (e) age 70 years or over. Age 70 is included because ESVEA was found in 28.2% of ischaemic stroke patients aged 70 or over, against 13.7% of those aged 60 to 69 (calculated from Wasser et al., 2025). Requiring at least one criterion follows the approach of the ARCADIA trial (Kamel et al., 2024). Each criterion is weighted: 3 points for (a), 2 for (c), and 1 each for (b), (d) and (e). Only the highest of (a), (c) and (d) is counted, because all three reflect atrial ectopy. A total of 1 or more is required, and ten of the 40 places are kept for participants with a total of 2 or more. The weights were set before recruitment from published effect sizes and a simulation, and have not been validated. Patients whose existing Holter report of at least 20 hours shows fewer than 120 premature atrial beats per 24 hours and no run of 20 or more beats are not eligible. Other exclusions are haemorrhagic stroke, stroke mimic or cerebral venous thrombosis, an existing indication for long-term anticoagulation, a pacemaker or implanted device that can record AF, and no steady watch pulse signal on either wrist. Patients who are acutely unwell or have untreated hyperthyroidism are deferred and rescreened. Arm weakness, aphasia, cognitive impairment and lack of a smartphone are not exclusions, provided the participant can give consent with support. Eligibility is assessed by the researcher from existing records, and no additional hospital test or tracing review is requested. Eligible patients are approached consecutively, and clinical risk scores are not used for selection because they are comparators in RO4b.
 
 **Limitation:**
 
@@ -325,7 +371,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 1. **How many PPUM stroke patients are aged 70 or over,** and how often Routes A to D are written in the records.
 2. **Whether the ethics committee allows** the researcher to screen records before consent, and who gives access to the patient list.
-3. **Whether cardiology and neurology agree** with Routes A to E, the words in Section 5.2 and who will act as study doctor.
+3. **Whether cardiology and neurology agree** with Routes A to E, their weights (Section 5.2), the words in Section 5.3 and who will act as study doctor.
 4. **Whether the ethics committee accepts** supported consent, a witness for patients who cannot read, and no consent by a legal representative.
 5. **Whether the watch can be used without the patient's own smartphone,** and how the 5-minute fitting check is read. Test both when the device arrives.
 6. **Whether the title needs a qualifier.** It refers to post-stroke survivors in general, while the cohort is now a higher-risk group.
@@ -334,7 +380,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 ## 12. References
 
-Each entry links to its Consensus record, except the Malaysian good clinical practice guideline and the registry report, which link to their own websites, and Lang et al. (2015), which was found in PubMed. Måneheim et al. (2023) is a conference abstract.
+Each entry links to its Consensus record, except the Malaysian good clinical practice guideline and the registry report, which link to their own websites, and Lang et al. (2015) and Sullivan et al. (2004), which were found in PubMed. Måneheim et al. (2023) is a conference abstract.
 
 - Ahmed, S., Hisamatsu, T., Kadota, A., Fujiyoshi, A., Segawa, H., Torii, S., Takashima, N., Kondo, K., Nakagawa, Y., Ueshima, H., & Miura, K. (2022). Premature atrial contractions and their determinants in a general population of Japanese men. *Circulation Journal, 86*(8), 1298–1306. https://doi.org/10.1253/circj.CJ-21-0872 [Consensus](https://consensus.app/papers/details/w:598a69fa-a9a8-40da-90d2-47acf3ae485a/?utm_source=claude_desktop)
 - Berry-Noronha, A., Bonavia, L., Wilson, D., Eranti, A., Rasmussen, M. U., Sajadieh, A., Kreimer, F., Gotzmann, M., & Sahathevan, R. (2023). Predicting risk of AF in ischaemic stroke using sinus rhythm ECG abnormalities: A meta-analysis. *European Stroke Journal, 8*(3), 712–721. https://doi.org/10.1177/23969873231172559 [Consensus](https://consensus.app/papers/details/w:278459c8-9762-4e51-8958-03eb5f25ef03/?utm_source=claude_desktop)
@@ -358,6 +404,7 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - Rantanen, J. M., Riahi, S., Schmidt, E. B., Johansen, M. B., Søgaard, P., & Christensen, J. H. (2020). Arrhythmias in patients on maintenance dialysis: A cross-sectional study. *American Journal of Kidney Diseases, 75*(2), 214–224. https://doi.org/10.1053/j.ajkd.2019.06.012 [Consensus](https://consensus.app/papers/details/w:cee73cd4-2012-413b-bd63-271890dbc477/?utm_source=claude_desktop)
 - Sanna, T., Diener, H.-C., Passman, R. S., Di Lazzaro, V., Bernstein, R. A., Morillo, C. A., Rymer, M. M., Thijs, V., Rogers, T., Beckers, F., Lindborg, K., & Brachmann, J. (2014). Cryptogenic stroke and underlying atrial fibrillation. *New England Journal of Medicine, 370*(26), 2478–2486. https://doi.org/10.1056/nejmoa1313600 [Consensus](https://consensus.app/papers/details/w:dea8a0c2-046a-49fb-b690-49dc20033a31/?utm_source=claude_desktop)
 - Shiggins, C., Ryan, B., Dewan, F., Bernhardt, J., O'Halloran, R., Power, E., Lindley, R. I., McGurk, G., & Rose, M. L. (2024). Inclusion of people with aphasia in stroke trials: A systematic search and review. *Archives of Physical Medicine and Rehabilitation, 105*(3), 580–592. https://doi.org/10.1016/j.apmr.2023.06.010 [Consensus](https://consensus.app/papers/details/w:b291fba0-a169-44f4-9bd3-4841843ecb2b/?utm_source=claude_desktop)
+- Sullivan, L. M., Massaro, J. M., & D'Agostino, R. B., Sr. (2004). Presentation of multivariate data for clinical use: The Framingham Study risk score functions. *Statistics in Medicine, 23*(10), 1631–1660. https://doi.org/10.1002/sim.1742
 - Wasser, K., Uhe, T., Schäbitz, W.-R., Köhrmann, M., Dichgans, M., Brachmann, J., Laufs, U., Gelbrich, G., Petroff, D., Prettin, C., Michalski, D., Pelz, J., Kraft, A., Etgen, T., Soda, H., Bethke, F., Schellinger, P. D., Althaus, K., Hamann, G. F., . . . Hlavac, O. (2025). Baseline characteristics of patients with acute ischaemic stroke included in the randomised controlled Find-AF 2 trial. *Neurological Research and Practice, 7*(1). https://doi.org/10.1186/s42466-025-00399-8 [Consensus](https://consensus.app/papers/details/w:8230d023-f35d-444f-b125-222f65252d6c/?utm_source=claude_desktop)
 - Weber-Krüger, M., Zapf, A., Protsenko, E., Liman, J., Hamann, G. F., Kermer, P., Wasser, K., Uphaus, T., Gröschel, S., Gröschel, K., & Wachter, R. (2026). Evaluation of predictors indicating paroxysmal atrial fibrillation in patients with acute ischemic strokes: The Find-AF randomised trial. *Neurological Research and Practice, 8*(1). https://doi.org/10.1186/s42466-026-00471-x [Consensus](https://consensus.app/papers/details/w:e59c76c2-0053-42ef-95c7-1afd7e9ea8d3/?utm_source=claude_desktop)
 - Wustmann, K., Kucera, J. P., Zanchi, A., Burow, A., Stuber, T., Chappuis, B., Diem, P., & Delacrétaz, E. (2008). Activation of electrical triggers of atrial fibrillation in hyperthyroidism. *The Journal of Clinical Endocrinology & Metabolism, 93*(6), 2104–2108. https://doi.org/10.1210/jc.2008-0092 [Consensus](https://consensus.app/papers/details/w:46aba1f2-68ee-4304-b2f4-2d73b0c3c097/?utm_source=claude_desktop)
@@ -379,3 +426,4 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - Extra atrial beats in Asian populations: [View these results in Consensus](https://consensus.app/quick/?q=premature+atrial+contractions+Asian+population+Holter+prevalence+by+age%2C+stroke+patients%2C+Japan+Taiwan+Korea+China+frequent+PACs+associated+factors&utm_source=claude_desktop)
 - ARCADIA entry rules: [View these results in Consensus](https://consensus.app/quick/?q=ARCADIA+trial+atrial+cardiopathy+cryptogenic+stroke+eligibility+P-wave+terminal+force+NT-proBNP+left+atrial+diameter+index+at+least+one+biomarker&utm_source=claude_desktop)
 - Normal left atrial size: [View these results in Consensus](https://consensus.app/quick/?q=normal+left+atrial+volume+index+upper+limit+34+mL%2Fm2+echocardiography+guideline+chamber+quantification+Asian+adults+reference+values&utm_source=claude_desktop)
+- Building point scores: [View these results in Consensus](https://consensus.app/quick/?q=points-based+risk+score+integer+weights+derived+from+log+odds+ratios+method%2C+correlated+predictors+double+counting%2C+need+for+validation&utm_source=claude_desktop)
