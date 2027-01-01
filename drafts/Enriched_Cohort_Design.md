@@ -18,10 +18,10 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 | Entry | **Gate 1:** age 60 or over. **Gate 2:** a route score of **1 or more**, from Routes A to E in existing records |
 | Extra work for hospital staff | No new test, no tracing to read again and no measurement. The researcher reads existing records |
 | Size | Recruit about 40 to analyse at least 34 |
-| Patients to screen | About 250 to 310 (Section 7) |
+| Patients to screen | About 250 to 310 (Section 8) |
 | Mix | 10 of the 40 places are kept for patients with a route score of **2 or more** (Section 5.2) |
 | Measurement | Garmin watch for 7 days at home, with no concurrent ECG |
-| Expected ESVEA | About **10 to 12 of 34**, against about 7 of 34 without enrichment (Section 6) |
+| Expected ESVEA | About **10 to 12 of 34**, against about 7 of 34 without enrichment (Section 7) |
 
 ---
 
@@ -229,7 +229,7 @@ Once 30 participants with a score of 1 have entered, only patients with 2 or mor
 | Holter with a **number** of atrial or supraventricular beats | The number decides: Route A, or exclude under E8 |
 | Holter with **no number** | "Frequent" opens Route A. "Occasional" or "rare" opens no route and excludes nobody |
 | Atrial run, supraventricular run, atrial tachycardia, SVT | Route D, unless a Holter count shows E8 |
-| AVNRT, AVRT or Wolff-Parkinson-White | Does not count. These are electrical circuits, not a series of extra atrial beats |
+| AVNRT, AVRT or Wolff-Parkinson-White | Does not count. These are electrical circuits, not a series of extra atrial beats (Section 6.3) |
 | "Ectopics", "arrhythmia" or "irregular rhythm" with no other detail | Does not count |
 | Ventricular ectopic, PVC, VE, heart block, slow rhythm, sinus tachycardia | Does not count. Record it |
 | AF, atrial flutter | Exclude under E3 |
@@ -271,7 +271,85 @@ If a full day shows fewer than 120 beats, the chance of averaging 480 or more pe
 
 ---
 
-## 6. How many ESVEA cases to expect
+## 6. Which arrhythmias can and cannot add to ESVEA
+
+An arrhythmia is any heart rhythm that is not normal. **Only some arrhythmias are made of extra atrial beats, so only some can add to ESVEA.** This section covers two different questions:
+
+1. **Does it count?** This depends on where the beat starts in the heart.
+2. **Could the watch confuse it?** The watch records only the time between beats, so it cannot see where a beat starts.
+
+![Beat patterns of 16 rhythms in three groups: those that count towards ESVEA, those that do not count but may be confused by the watch, and those that cannot contribute](figures/arrhythmia_esvea.png)
+
+*Figure 1. How each rhythm looks to the watch. The drawing is schematic and uses illustrative timings, not patient data.*
+
+### 6.1 The rule
+
+A beat counts only if **both** answers are yes:
+
+| Question | Why |
+|---|---|
+| Does it start in the **atria**, and is it not AF, atrial flutter or an electrical circuit? | ESVEA was defined from extra supraventricular beats, as 30 or more per hour or a run of 20 or more (Binici et al., 2010) |
+| Does it come **earlier than expected**? | An extra beat is a premature beat. A steady fast or slow rhythm has none |
+
+### 6.2 Counts towards ESVEA
+
+| Rhythm | What it is | Limit of the watch |
+|---|---|---|
+| **Single extra atrial beat (PAC)** | One early beat from the atria | Main target of the study |
+| **Atrial pair (couplet)** | Two in a row | Both beats count, but the second is easier to miss |
+| **Atrial bigeminy or trigeminy** | Every second or third beat is extra | Gives a very high count. Filters may remove the beats because the pattern looks abnormal |
+| **Atrial run or atrial tachycardia** | Three or more in a row | The start is clear, but beats inside a long run are evenly spaced and may be undercounted |
+| **Blocked extra atrial beat** | The atria fire, but no pulse follows | A true extra beat that the watch **cannot count**. It sees only a pause |
+
+### 6.3 Does not count, but the watch may confuse it
+
+| Rhythm | Why it does not count | Why it can be confused | What this study does |
+|---|---|---|---|
+| **Extra ventricular beat (PVC), pair or short run** | Starts in the lower chambers | It is also early and followed by a pause | Record any known ventricular count. Repeat the analysis without participants known to have 480 or more per day (Section 5.6) |
+| **Atrial fibrillation (AF)** | The whole rhythm is irregular, so single extra beats cannot be separated. AF is also the later outcome that ESVEA points to | Many short and long gaps look like many extra beats | Known AF is excluded (E3). If suspected during the watch week, give no ESVEA class and refer |
+| **Atrial flutter** | One continuous electrical circuit | Spacing jumps when conduction changes. When conduction is steady, the pulse looks normal and it can be missed | Same as AF |
+| **AVNRT or AVRT** | An electrical circuit, not a series of extra atrial beats | A sudden fast group looks like an atrial run | Does not open Route D. Record it if known |
+| **Second-degree heart block or sinus pauses** | A beat is missing. None is added | The gap makes the next spacing look unusual | A gap with no early beat should not be counted |
+| **Sinus arrhythmia** | Normal change with breathing | Spacing changes from beat to beat | A smooth change should not be counted. Only a sudden early beat should |
+
+**Poor contact or arm movement is not an arrhythmia,** but it can also create false early beats. This is why the quality flag for each beat is used.
+
+### 6.4 Cannot contribute
+
+| Rhythm | Why |
+|---|---|
+| **Sinus tachycardia** | Fast but steady, with no early beat |
+| **Sinus bradycardia** | Slow but steady |
+| **First-degree heart block, bundle branch block** | They change the ECG shape or the timing inside the heart, not the spacing of the pulse |
+| **Complete heart block with a steady pulse** | The pulse is slow and driven from below the atria |
+
+These patients are **not excluded for this reason.** They can still have extra atrial beats as well, and those beats count.
+
+### 6.5 What the evidence says
+
+| Finding | What it means here |
+|---|---|
+| In the Apple Heart Study, 297 people had an irregular pulse alert but no AF on a patch ECG. Frequent atrial beats were found in 24.6% and frequent ventricular beats in 8.8% (calculated from Perino et al., 2021) | Atrial beats were the more common cause, but ventricular beats are too common to ignore. These were not stroke patients |
+| A wristband model separated atrial from ventricular pacing correctly in about 73% and 59% of cases in new patients (Manninger et al., 2025) | Even the full pulse wave does not separate them well. Beat intervals hold less information |
+| Two interval features separated atrial from ventricular beats with an F1 of 0.76 (Vargova et al., 2026) | Separation from intervals is possible but imperfect |
+| AF was a major source of error when counting extra beats from a smartwatch (Lu et al., 2026) | AF must be removed before counting |
+| Most false AF detections by an interval method came from atrial flutter (Eerikäinen et al., 2020) | Flutter is hard to recognise from intervals |
+
+### 6.6 How this links to entry
+
+| Group | At entry (Gate 2) | In the watch result |
+|---|---|---|
+| **Counts** | Opens Route A, C or D | Counted |
+| **May be confused** | Opens no route. AF and flutter exclude the patient | A source of error to control and report |
+| **Cannot contribute** | Opens no route and excludes nobody | Adds nothing |
+
+**Two points must be fixed before the analysis, and cardiology should agree them:** how beats inside a long atrial run are counted, and whether early beats from the junction between the atria and ventricles are grouped with atrial beats.
+
+**Main limitation:** the watch count can be too high because of ventricular beats and too low because of blocked beats and long runs. This is why results are called "watch-estimated ESVEA".
+
+---
+
+## 7. How many ESVEA cases to expect
 
 ESVEA here means an average of 480 or more premature atrial beats per day.
 
@@ -295,7 +373,7 @@ ESVEA here means an average of 480 or more premature atrial beats per day.
 
 ---
 
-## 7. How many patients to screen
+## 8. How many patients to screen
 
 | Stage | Number |
 |---|---:|
@@ -329,7 +407,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 ---
 
-## 8. Recruitment and data rules
+## 9. Recruitment and data rules
 
 1. **Screen consecutively.** Approach every patient who meets the criteria. Do not choose among them, and do not use clinical risk scores to select, because RO4b compares them with the watch.
 2. **Use only what is already in the record.** The study orders no ECG, Holter or echocardiogram, and asks nobody to read a tracing again.
@@ -342,7 +420,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 ---
 
-## 9. What changes in the analysis
+## 10. What changes in the analysis
 
 | Part | Effect of enrichment | Rule |
 |---|---|---|
@@ -355,7 +433,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 ---
 
-## 10. Text ready for the proposal
+## 11. Text ready for the proposal
 
 **Eligibility (replaces the current text in Section 3.5):**
 
@@ -367,25 +445,27 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 **Sentences to remove from the proposal:** that eligibility is broad, and that consecutive sampling avoids enriching for high-risk patients. Both contradict this design.
 
-## 11. Points to confirm
+## 12. Points to confirm
 
 1. **How many PPUM stroke patients are aged 70 or over,** and how often Routes A to D are written in the records.
 2. **Whether the ethics committee allows** the researcher to screen records before consent, and who gives access to the patient list.
-3. **Whether cardiology and neurology agree** with Routes A to E, their weights (Section 5.2), the words in Section 5.3 and who will act as study doctor.
+3. **Whether cardiology and neurology agree** with Routes A to E, their weights (Section 5.2), the words in Section 5.3, the rhythm groups and two open points in Section 6, and who will act as study doctor.
 4. **Whether the ethics committee accepts** supported consent, a witness for patients who cannot read, and no consent by a legal representative.
 5. **Whether the watch can be used without the patient's own smartphone,** and how the 5-minute fitting check is read. Test both when the device arrives.
 6. **Whether the title needs a qualifier.** It refers to post-stroke survivors in general, while the cohort is now a higher-risk group.
 
 ---
 
-## 12. References
+## 13. References
 
-Each entry links to its Consensus record, except the Malaysian good clinical practice guideline and the registry report, which link to their own websites, and Lang et al. (2015) and Sullivan et al. (2004), which were found in PubMed. Måneheim et al. (2023) is a conference abstract.
+Each entry links to its Consensus record, except the Malaysian good clinical practice guideline and the registry report, which link to their own websites, Binici et al. (2010), Lang et al. (2015) and Sullivan et al. (2004), which are in PubMed, and Vargova et al. (2026), which links to the conference website. Måneheim et al. (2023) and Vargova et al. (2026) are conference abstracts. For Lu et al. (2026), only the abstract was read and the full author list still needs to be added.
 
 - Ahmed, S., Hisamatsu, T., Kadota, A., Fujiyoshi, A., Segawa, H., Torii, S., Takashima, N., Kondo, K., Nakagawa, Y., Ueshima, H., & Miura, K. (2022). Premature atrial contractions and their determinants in a general population of Japanese men. *Circulation Journal, 86*(8), 1298–1306. https://doi.org/10.1253/circj.CJ-21-0872 [Consensus](https://consensus.app/papers/details/w:598a69fa-a9a8-40da-90d2-47acf3ae485a/?utm_source=claude_desktop)
 - Berry-Noronha, A., Bonavia, L., Wilson, D., Eranti, A., Rasmussen, M. U., Sajadieh, A., Kreimer, F., Gotzmann, M., & Sahathevan, R. (2023). Predicting risk of AF in ischaemic stroke using sinus rhythm ECG abnormalities: A meta-analysis. *European Stroke Journal, 8*(3), 712–721. https://doi.org/10.1177/23969873231172559 [Consensus](https://consensus.app/papers/details/w:278459c8-9762-4e51-8958-03eb5f25ef03/?utm_source=claude_desktop)
+- Binici, Z., Intzilakis, T., Nielsen, O. W., Køber, L., & Sajadieh, A. (2010). Excessive supraventricular ectopic activity and increased risk of atrial fibrillation and stroke. *Circulation, 121*(17), 1904–1911. https://doi.org/10.1161/CIRCULATIONAHA.109.874982
 - Charlton, P. H., Marozas, V., Mejía-Mejía, E., Kyriacou, P. A., & Mant, J. (2025). Determinants of photoplethysmography signal quality at the wrist. *PLOS Digital Health, 4*(6), Article e0000585. https://doi.org/10.1371/journal.pdig.0000585 [Consensus](https://consensus.app/papers/details/w:f3463168-7ccc-490e-b4b6-86d6b269bd5d/?utm_source=claude_desktop)
 - Ding, E. Y., Tran, K.-V., Lessard, D., Wang, Z., Han, D., Mohagheghian, F., Mensah Otabil, E., Noorishirazi, K., Mehawej, J., Filippaios, A., Naeem, S., Gottbrecht, M. F., Fitzgibbons, T. P., Saczynski, J. S., Barton, B., Chon, K., & McManus, D. D. (2023). Accuracy, usability, and adherence of smartwatches for atrial fibrillation detection in older adults after stroke: Randomized controlled trial. *JMIR Cardio, 7*, Article e45137. https://doi.org/10.2196/45137 [Consensus](https://consensus.app/papers/details/w:532740bf-ed9b-4f80-9b5c-598177c01b02/?utm_source=claude_desktop)
+- Eerikäinen, L. M., Bonomi, A. G., Schipper, F., Dekker, L. R. C., de Morree, H. M., Vullings, R., & Aarts, R. M. (2020). Detecting atrial fibrillation and atrial flutter in daily life using photoplethysmography data. *IEEE Journal of Biomedical and Health Informatics, 24*(6), 1610–1618. https://doi.org/10.1109/JBHI.2019.2950574 [Consensus](https://consensus.app/papers/details/w:a908f080-0c7f-4670-8221-53bbd82506d2/?utm_source=claude_desktop)
 - Florentin, M., Sagris, D., Tasoudis, P., Korompoki, E., Veltkamp, R., D'Anna, L., Wachter, R., Milionis, H., & Ntaios, G. (2024). Detection of atrial fibrillation after stroke due to large or small vessel disease: Systematic review and meta-analysis. *International Journal of Stroke, 20*(4), 401–410. https://doi.org/10.1177/17474930241292988 [Consensus](https://consensus.app/papers/details/w:0432b574-ce90-448f-a941-de7419ba1d0c/?utm_source=claude_desktop)
 - Haeusler, K. G., Tütüncü, S., Fiessler, C., Jawad-Ul-Qamar, M., Kunze, C., Schurig, J., Dietzel, J., Krämer, M., Petzold, G. C., Royl, G., Helberg, T., Thomalla, G., Nabavi, D. G., Röther, J., Laufs, U., Veltkamp, R., Heuschmann, P. U., Kirchhof, P., Olma, M. C., & Endres, M. (2025). Excessive supraventricular ectopic activity in patients with acute ischemic stroke is associated with atrial fibrillation detection within 24 months after stroke: A predefined analysis of the MonDAFIS study. *Journal of the American Heart Association, 14*(2). https://doi.org/10.1161/jaha.123.034512 [Consensus](https://consensus.app/papers/details/w:05c003b9-a1b2-4862-9a0b-ac1719a5fb67/?utm_source=claude_desktop)
 - Heckbert, S. R., Jensen, P. N., Austin, T. R., Chen, L. Y., Post, W. S., Ambale Venkatesh, B., Soliman, E. Z., Floyd, J. S., Sotoodehnia, N., Kronmal, R. A., & Lima, J. A. C. (2021). Associations of left atrial function and structure with supraventricular ectopy: The Multi-Ethnic Study of Atherosclerosis. *Journal of the American Heart Association, 10*(4). https://doi.org/10.1161/JAHA.120.018093 [Consensus](https://consensus.app/papers/details/w:f5d3f29f-b675-4047-9860-be24551753c0/?utm_source=claude_desktop)
@@ -396,15 +476,19 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - Lang, R. M., Badano, L. P., Mor-Avi, V., Afilalo, J., Armstrong, A., Ernande, L., Flachskampf, F. A., Foster, E., Goldstein, S. A., Kuznetsova, T., Lancellotti, P., Muraru, D., Picard, M. H., Rietzschel, E. R., Rudski, L., Spencer, K. T., Tsang, W., & Voigt, J.-U. (2015). Recommendations for cardiac chamber quantification by echocardiography in adults: An update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. *Journal of the American Society of Echocardiography, 28*(1), 1–39.e14. https://doi.org/10.1016/j.echo.2014.10.003
 - Liu, Y.-H., Chen, L.-C., Guo, Y.-S., & Lin, H.-J. (2025). Validation of blood pressure measurement using a smartwatch in patients with acute ischemic stroke. *Medicine, 104*(33), Article e42899. https://doi.org/10.1097/MD.0000000000042899 [Consensus](https://consensus.app/papers/details/w:ea8df787-1bb6-4a58-8928-1edebfe2c013/?utm_source=claude_desktop)
 - Loh, H. C., Ganasegeran, K., Lim, Y. F., & Looi, I. (2022). Comparison among demographics, risk factors, clinical manifestations, and outcomes of stroke subtypes: Findings from a Malaysian stroke-ready hospital. *Neurology Asia, 27*(1), 25–34. https://doi.org/10.54029/2022kdt [Consensus](https://consensus.app/papers/details/w:30fe4e23-43e3-4367-90af-853846f44a68/?utm_source=claude_desktop)
+- Lu, B., Dong, Q., et al. (2026). Feasibility of ectopic beat detection and count estimation from smartwatch-based photoplethysmography. In *IEEE International Conference on Acoustics, Speech and Signal Processing*. https://doi.org/10.1109/icassp55912.2026.11463615 [Consensus](https://consensus.app/papers/details/w:b9a56746-bc5f-4463-8d90-08074da488ad/?utm_source=claude_desktop)
 - Måneheim, A., Persson, A. P., Slusarczyk, M., Healey, J., Engstrom, G., & Johnson, L. (2023). How reliable are single day electrocardiogram measurements to detect excessive supraventricular ectopic activity? [Abstract]. *European Heart Journal, 44*(Suppl. 2), Article ehad655.303. https://doi.org/10.1093/eurheartj/ehad655.303 [Consensus](https://consensus.app/papers/details/w:cff2d6f4-2b09-4a2f-9414-5115cec39d20/?utm_source=claude_desktop)
+- Manninger, M., Lercher, I., Hermans, A. N. L., Isaksen, J. L., Prassl, A. J., Zirlik, A., Vernooy, K., Chaldoupi, S.-M., Luermans, J., ter Bekke, R. M. A., Kanters, J. K., Plank, G., Scherr, D., Pock, T., & Linz, D. (2025). Machine-learning guided differentiation between photoplethysmography waveforms of supraventricular and ventricular origin. *Computer Methods and Programs in Biomedicine, 267*, Article 108798. https://doi.org/10.1016/j.cmpb.2025.108798 [Consensus](https://consensus.app/papers/details/w:51d3fbad-2b04-4919-a749-5dc4c79a423f/?utm_source=claude_desktop)
 - Md Fadzil, N. H., Shahar, S., Singh, D. K. A., Rajikan, R., Vanoh, D., Mohamad Ali, N., & Mohd Noah, S. A. (2023). Digital technology usage among older adults with cognitive frailty: A survey during COVID-19 pandemic. *Digital Health, 9*. https://doi.org/10.1177/20552076231207594 [Consensus](https://consensus.app/papers/details/w:de870036-117e-4dcb-9679-485ba42a4193/?utm_source=claude_desktop)
 - Ministry of Health Malaysia. (2026). *Malaysian guideline for good clinical practice* (5th ed.). https://ummc-mrec.org/_files/ugd/b247e8_7f6aeb08a47140af8307657d1b36a631.pdf
 - National Stroke Registry Malaysia. (2026). *Malaysia National Stroke Registry report 2017–2024*. Ministry of Health Malaysia. https://neuro.org.my/assets/pdf/Malaysia%20National%20Stroke%20Registry%202017-2024%20(eBook%20Version).pdf
+- Perino, A. C., Gummidipundi, S. E., Lee, J., Hedlin, H., Garcia, A., Ferris, T., Balasubramanian, V., Gardner, R. M., Cheung, L., Hung, G., Granger, C. B., Kowey, P., Rumsfeld, J. S., Russo, A. M., True Hills, M., Talati, N., Nag, D., Tsay, D., Desai, S., . . . Perez, M. V. (2021). Arrhythmias other than atrial fibrillation in those with an irregular pulse detected with a smartwatch: Findings from the Apple Heart Study. *Circulation: Arrhythmia and Electrophysiology, 14*(10), Article e010063. https://doi.org/10.1161/CIRCEP.121.010063 [Consensus](https://consensus.app/papers/details/w:8be6c818-2d7b-4847-8c75-386163353dae/?utm_source=claude_desktop)
 - Pinsky, P. F., & Gallas, B. (2012). Enriched designs for assessing discriminatory performance: Analysis of bias and variance. *Statistics in Medicine, 31*(6), 501–515. https://doi.org/10.1002/sim.4432 [Consensus](https://consensus.app/papers/details/w:224c21f2-4dde-4333-80f6-0a3ab07cee9b/?utm_source=claude_desktop)
 - Rantanen, J. M., Riahi, S., Schmidt, E. B., Johansen, M. B., Søgaard, P., & Christensen, J. H. (2020). Arrhythmias in patients on maintenance dialysis: A cross-sectional study. *American Journal of Kidney Diseases, 75*(2), 214–224. https://doi.org/10.1053/j.ajkd.2019.06.012 [Consensus](https://consensus.app/papers/details/w:cee73cd4-2012-413b-bd63-271890dbc477/?utm_source=claude_desktop)
 - Sanna, T., Diener, H.-C., Passman, R. S., Di Lazzaro, V., Bernstein, R. A., Morillo, C. A., Rymer, M. M., Thijs, V., Rogers, T., Beckers, F., Lindborg, K., & Brachmann, J. (2014). Cryptogenic stroke and underlying atrial fibrillation. *New England Journal of Medicine, 370*(26), 2478–2486. https://doi.org/10.1056/nejmoa1313600 [Consensus](https://consensus.app/papers/details/w:dea8a0c2-046a-49fb-b690-49dc20033a31/?utm_source=claude_desktop)
 - Shiggins, C., Ryan, B., Dewan, F., Bernhardt, J., O'Halloran, R., Power, E., Lindley, R. I., McGurk, G., & Rose, M. L. (2024). Inclusion of people with aphasia in stroke trials: A systematic search and review. *Archives of Physical Medicine and Rehabilitation, 105*(3), 580–592. https://doi.org/10.1016/j.apmr.2023.06.010 [Consensus](https://consensus.app/papers/details/w:b291fba0-a169-44f4-9bd3-4841843ecb2b/?utm_source=claude_desktop)
 - Sullivan, L. M., Massaro, J. M., & D'Agostino, R. B., Sr. (2004). Presentation of multivariate data for clinical use: The Framingham Study risk score functions. *Statistics in Medicine, 23*(10), 1631–1660. https://doi.org/10.1002/sim.1742
+- Vargova, E., Nemcova, A., Saclova, L., Smisek, R., Saleny, V., Sepsi, M., & Nováková, Z. (2026). *Effortless beat-level classification of PACs and PVCs in PPG signals* [Accepted abstract]. Computing in Cardiology 2026. https://cinc.org/2026/Program/accepted/166.html
 - Wasser, K., Uhe, T., Schäbitz, W.-R., Köhrmann, M., Dichgans, M., Brachmann, J., Laufs, U., Gelbrich, G., Petroff, D., Prettin, C., Michalski, D., Pelz, J., Kraft, A., Etgen, T., Soda, H., Bethke, F., Schellinger, P. D., Althaus, K., Hamann, G. F., . . . Hlavac, O. (2025). Baseline characteristics of patients with acute ischaemic stroke included in the randomised controlled Find-AF 2 trial. *Neurological Research and Practice, 7*(1). https://doi.org/10.1186/s42466-025-00399-8 [Consensus](https://consensus.app/papers/details/w:8230d023-f35d-444f-b125-222f65252d6c/?utm_source=claude_desktop)
 - Weber-Krüger, M., Zapf, A., Protsenko, E., Liman, J., Hamann, G. F., Kermer, P., Wasser, K., Uphaus, T., Gröschel, S., Gröschel, K., & Wachter, R. (2026). Evaluation of predictors indicating paroxysmal atrial fibrillation in patients with acute ischemic strokes: The Find-AF randomised trial. *Neurological Research and Practice, 8*(1). https://doi.org/10.1186/s42466-026-00471-x [Consensus](https://consensus.app/papers/details/w:e59c76c2-0053-42ef-95c7-1afd7e9ea8d3/?utm_source=claude_desktop)
 - Wustmann, K., Kucera, J. P., Zanchi, A., Burow, A., Stuber, T., Chappuis, B., Diem, P., & Delacrétaz, E. (2008). Activation of electrical triggers of atrial fibrillation in hyperthyroidism. *The Journal of Clinical Endocrinology & Metabolism, 93*(6), 2104–2108. https://doi.org/10.1210/jc.2008-0092 [Consensus](https://consensus.app/papers/details/w:46aba1f2-68ee-4304-b2f4-2d73b0c3c097/?utm_source=claude_desktop)
@@ -427,3 +511,5 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - ARCADIA entry rules: [View these results in Consensus](https://consensus.app/quick/?q=ARCADIA+trial+atrial+cardiopathy+cryptogenic+stroke+eligibility+P-wave+terminal+force+NT-proBNP+left+atrial+diameter+index+at+least+one+biomarker&utm_source=claude_desktop)
 - Normal left atrial size: [View these results in Consensus](https://consensus.app/quick/?q=normal+left+atrial+volume+index+upper+limit+34+mL%2Fm2+echocardiography+guideline+chamber+quantification+Asian+adults+reference+values&utm_source=claude_desktop)
 - Building point scores: [View these results in Consensus](https://consensus.app/quick/?q=points-based+risk+score+integer+weights+derived+from+log+odds+ratios+method%2C+correlated+predictors+double+counting%2C+need+for+validation&utm_source=claude_desktop)
+- Atrial and ventricular beats on a watch: [View these results in Consensus](https://consensus.app/quick/?q=photoplethysmography+discriminate+premature+atrial+contractions+from+premature+ventricular+contractions+beat+intervals+smartwatch+compensatory+pause+false+detection&utm_source=claude_desktop)
+- Rhythms that confuse a watch: [View these results in Consensus](https://consensus.app/quick/?q=causes+of+false+positive+irregular+pulse+detection+PPG+smartwatch+sinus+arrhythmia+premature+beats+atrial+flutter+AV+block+irregular+rhythm&utm_source=claude_desktop)
