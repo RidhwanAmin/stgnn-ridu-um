@@ -128,15 +128,19 @@ ESVEA here means an average of 480 or more premature atrial beats per day.
 
 ## 6. How many patients to screen
 
-| Stage | Share kept | Patients needed |
-|---|---:|---:|
-| Eligible stroke or TIA patients, no known AF | | **about 420** |
-| Aged 60 or over | 59% | about 250 |
-| Meets Route A or B | 32% (estimated) | about 80 |
-| Agree to take part | 50% (assumed) | **40 recruited** |
-| Complete enough data to analyse | 85% (current plan) | **34 analysed** |
+**Malaysian practice:** the national guideline says a 72-hour Holter is required to detect intermittent AF (Ministry of Health Malaysia, 2020). In the National Stroke Registry, however, only **16.7%** of stroke patients had a Holter and **38.3%** had an echocardiogram (National Stroke Registry Malaysia, 2026). The rates at PPUM are not known and may be higher, because it is a teaching hospital.
 
-**Where 32% comes from:** in Find-AF randomised, 41% of patients with a recorded count reached 120 beats per day (79 of 194), and 23% of those measured had a left atrial diameter of 45 mm or more (32 of 141; both calculated from Weber-Krüger et al., 2026). If half of PPUM patients have a full-day recording and all the others have an echocardiogram, about 32% would enter. **If fewer have these tests, more than 420 will be needed.**
+| Stage | If PPUM matches the national rates | If half have a Holter and the rest an echocardiogram |
+|---|---:|---:|
+| Eligible stroke or TIA patients, no known AF | **about 950** | **about 420** |
+| Aged 60 or over (59%) | about 560 | about 250 |
+| Meets Route A or B | about 80 (14%) | about 80 (32%) |
+| Agree to take part (50%, assumed) | **40 recruited** | **40 recruited** |
+| Complete enough data to analyse (85%) | **34 analysed** | **34 analysed** |
+
+**How the 14% and 32% were estimated:** in Find-AF randomised, 41% of patients with a recorded count reached 120 beats per day (79 of 194), and 23% of those measured had a left atrial diameter of 45 mm or more (32 of 141; both calculated from Weber-Krüger et al., 2026). These shares were applied to the Holter and echocardiogram rates in each column. The registry includes all types of stroke and does not report how long each Holter lasted, so the first column is approximate.
+
+**If the national rates apply, use Route D** (below). Adding patients aged 75 or over who have neither test lowers the number to **about 480**, with about 13 or 14 expected ESVEA cases among 34.
 
 ### Check PPUM records before ethics submission
 
@@ -254,6 +258,8 @@ Each entry links to its Consensus record. Schroeder et al. (2025) and Måneheim 
 - Kamel, H., Longstreth, W. T., Tirschwell, D. L., Kronmal, R. A., Marshall, R. S., Broderick, J. P., Aragón García, R., Plummer, P., Sabagha, N., Pauls, Q., Cassarly, C., Dillon, C. R., Di Tullio, M. R., Hod, E. A., Soliman, E. Z., Gladstone, D. J., Healey, J. S., Sharma, M., Chaturvedi, S., et al. (2024). Apixaban to prevent recurrence after cryptogenic stroke in patients with atrial cardiopathy: The ARCADIA randomized clinical trial. *JAMA, 331*(7), 573. https://doi.org/10.1001/jama.2023.27188 [Consensus](https://consensus.app/papers/details/w:4728d90d-8e41-4763-941f-12ad439ebeee/?utm_source=claude_desktop)
 - Loh, H. C., Ganasegeran, K., Lim, Y. F., & Looi, I. (2022). Comparison among demographics, risk factors, clinical manifestations, and outcomes of stroke subtypes: Findings from a Malaysian stroke-ready hospital. *Neurology Asia, 27*(1), 25–34. https://doi.org/10.54029/2022kdt [Consensus](https://consensus.app/papers/details/w:30fe4e23-43e3-4367-90af-853846f44a68/?utm_source=claude_desktop)
 - Måneheim, A., Persson, A. P., Slusarczyk, M., Healey, J., Engstrom, G., & Johnson, L. (2023). How reliable are single day electrocardiogram measurements to detect excessive supraventricular ectopic activity? [Abstract]. *European Heart Journal, 44*(Suppl. 2), Article ehad655.303. https://doi.org/10.1093/eurheartj/ehad655.303 [Consensus](https://consensus.app/papers/details/w:cff2d6f4-2b09-4a2f-9414-5115cec39d20/?utm_source=claude_desktop)
+- Ministry of Health Malaysia. (2020). *Clinical practice guidelines: Management of ischaemic stroke* (3rd ed.). https://neuro.org.my/assets/guideline/CPG%20Management%20of%20Ischaemic%20Stroke%203rd%20Edition%202020_Version%2003.04.2023%20(softcopy).pdf
+- National Stroke Registry Malaysia. (2026). *Malaysia National Stroke Registry report 2017–2024*. Ministry of Health Malaysia. https://www.acrm.org.my/nneur
 - Pinsky, P. F., & Gallas, B. (2012). Enriched designs for assessing discriminatory performance: Analysis of bias and variance. *Statistics in Medicine, 31*(6), 501–515. https://doi.org/10.1002/sim.4432 [Consensus](https://consensus.app/papers/details/w:224c21f2-4dde-4333-80f6-0a3ab07cee9b/?utm_source=claude_desktop)
 - Schroeder, S. C., Wasser, K., Weber-Krueger, M., Groeschel, K., Wachter, R., & Uhe, T. (2025). Risk of atrial fibrillation in patients with ischemic stroke and signs of left atrial cardiomyopathy [Abstract]. *European Heart Journal, 46*(Suppl. 1), Article ehaf784.3058. https://doi.org/10.1093/eurheartj/ehaf784.3058 [Consensus](https://consensus.app/papers/details/w:de1c350e-6fa8-4d43-8213-7f5232aaf5c5/?utm_source=claude_desktop)
 - Thießen, N., Olma, M. C., Tütüncü, S., Jawad-Ul-Qamar, M., Kunze, C., Thomalla, G., Nabavi, D. G., Röther, J., Laufs, U., Veltkamp, R., Heuschmann, P. U., Kirchhof, P., Endres, M., Haeusler, K. G., & Schnabel, R. B. (2026). Holter-ECG findings after acute ischemic stroke and TIA: A systematic analysis of the MonDAFIS randomized trial. *Scientific Reports, 16*(1), Article 16812. https://doi.org/10.1038/s41598-026-54603-z [Consensus](https://consensus.app/papers/details/w:0e9662ef-0be5-4c83-b88a-ecc4a21e333c/?utm_source=claude_desktop)
