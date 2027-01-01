@@ -49,7 +49,7 @@ The atria are the two upper chambers of the heart, where extra atrial beats begi
 |---|---|---|---|---|---|
 | **E1** | Diagnosis | Haemorrhagic stroke | The main cause is different, and no ESVEA threshold was found for it | Brain imaging report | Evidence |
 | **E2** | Diagnosis | Stroke mimic, or a clot in the brain's veins (cerebral venous thrombosis) | Not an arterial ischaemic event | Final diagnosis by the treating team | Design |
-| **E3** | Heart rhythm | Known AF or atrial flutter | The diagnosis is already made, and the irregular rhythm makes a count of extra beats unreliable | Clinic notes, ECG, Holter | Design |
+| **E3** | Heart rhythm | Known AF or atrial flutter | ESVEA is used to decide who needs monitoring to find AF. Here the AF is already found. This does not mean that AF and ESVEA cannot occur together (Section 6.7) | Clinic notes, ECG, Holter | Design |
 | **E4** | Treatment | Already needs long-term anticoagulation for another reason, such as a mechanical heart valve | Finding AF is less likely to change treatment. MonDAFIS used the same rule (Haeusler et al., 2025) | Medication list and clinic notes | Precedent |
 | **E5** | Device | Pacemaker, or an implanted device that can record AF | Paced beats change the intervals, and an AF-recording device already answers the clinical question | History and clinic notes | Design |
 | **E6** | Temporary illness | Clinically unstable, acutely unwell (such as an active infection), or **known untreated overactive thyroid. Defer and rescreen** once stable or treated | These can cause temporary extra beats. Treating an overactive thyroid cut them from 59 to 21 per day in 28 patients (Wustmann et al., 2008) | Treating doctor's judgement. Use existing thyroid results only | Evidence for thyroid; proposal for the rest |
@@ -266,7 +266,7 @@ If a full day shows fewer than 120 beats, the chance of averaging 480 or more pe
 | Risk in the watch count | Control |
 |---|---|
 | Beats from the ventricles (lower chambers) counted as atrial | Record any known ventricular count, and repeat the ESVEA analysis without participants known to have 480 or more ventricular beats per day |
-| Undetected AF counted as extra beats | Apply the suspected AF rule (Section 6.7): no ESVEA class, and refer for clinical review |
+| Undetected AF counted as extra beats | Apply the suspected AF rule (Section 6.7): leave out the irregular time, count extra beats in the rest, and refer for clinical review |
 | A short illness causing extra beats | Defer acutely unwell patients (E6) |
 | Medicines that lower extra beats | Record beta-blockers and antiarrhythmic drugs |
 
@@ -367,7 +367,7 @@ A beat counts only if **both** answers are yes:
 | Rhythm | Why it does not count | Why it can be confused | What this study does |
 |---|---|---|---|
 | **Extra ventricular beat (PVC), pair or short run** | Starts in the lower chambers | It is also early and followed by a pause | Record any known ventricular count. Repeat the analysis without participants known to have 480 or more per day (Section 5.6) |
-| **Atrial fibrillation (AF)** | The whole rhythm is irregular, so single extra beats cannot be separated. AF is also the later outcome that ESVEA points to | Many short and long gaps look like many extra beats | Known AF is excluded (E3). During the watch week, use the suspected AF rule (Section 6.7) |
+| **Atrial fibrillation (AF)** | During AF the whole rhythm is irregular, so single extra beats cannot be separated. They can be counted between AF episodes (Section 6.7). AF is also the later outcome that ESVEA points to | Many short and long gaps look like many extra beats | Known AF is excluded (E3). During the watch week, use the suspected AF rule (Section 6.7) |
 | **Atrial flutter** | One continuous electrical circuit | Spacing jumps when conduction changes. When conduction is steady, the pulse looks normal and it can be missed | Same as AF |
 | **AVNRT or AVRT** | An electrical circuit, not a series of extra atrial beats | A sudden fast group looks like an atrial run | Does not open Route D. Record it if known |
 | **Second-degree heart block or sinus pauses** | A beat is missing. None is added | The gap makes the next spacing look unusual | A gap with no early beat should not be counted |
@@ -427,14 +427,38 @@ These patients are **not excluded for this reason.** They can still have extra a
 
 | Watch result | ESVEA class | Other data | Action |
 |---|---|---|---|
-| **30 minutes or more irregular** | **None for the whole week** | Kept for RO3 wear time and coverage. Left out of RO4b | The study doctor informs the treating team. An ECG is needed to confirm AF, and the team decides on it |
+| **30 minutes or more irregular** | **Given from the AF-free time only,** if that time still meets the coverage rule. If not, no class | Kept for RO3 wear time and coverage. Left out of the main RO4b analysis, and added in a repeat analysis | The study doctor informs the treating team. An ECG is needed to confirm AF, and the team decides on it |
 | **Irregular, but under 30 minutes** | Given as normal | Kept | Mark the participant, and repeat the ESVEA analysis without them |
 | **Not irregular** | Given as normal | Kept | None |
+
+**AF and ESVEA in the same patient**
+
+Both can occur in one patient, at different times. In 208 patients with stroke or TIA, extra atrial beats were counted in a 24-hour period **free from AF**. Patients whose AF came and went had a median of **29 per hour**, against **4 per hour** in patients without AF (Weber-Krüger et al., 2013). Only 4 of 229 recordings had no AF-free 24-hour period.
+
+| Time in the recording | Can extra atrial beats be counted? |
+|---|---|
+| **During AF** | No. The atria have no regular beat, so no beat can be called "early" |
+| **Between AF episodes** | Yes |
+| **AF all the time** | No AF-free time, so no ESVEA class |
+
+So each participant with suspected AF is handled like this:
+
+1. Remove the irregular periods.
+2. Check that the time left still meets the normal coverage rule.
+3. Count extra beats in the time left, and give one of these results:
+
+| Count in the AF-free time | Result reported |
+|---|---|
+| **480 or more per day** | **Suspected AF with watch-estimated ESVEA** |
+| **Under 480 per day** | **Suspected AF, ESVEA not shown.** It is not called "no ESVEA", because some removed time may have been frequent extra beats |
+| **Not enough AF-free time** | Suspected AF, ESVEA not assessable |
+
+**Reporting:** the main ESVEA proportion uses participants without suspected AF. Those with suspected AF are shown as their own group, and a second proportion includes them. MonDAFIS also reported AF and ESVEA as separate groups (Haeusler et al., 2025).
 
 **Checks before the rule is used:**
 
 1. Test it on Icentia11k patients who were not used to set the cut-off. Their records carry labels for AF, atrial flutter and extra beats.
-2. Report how often it wrongly marks patients with **480 or more extra atrial beats per day**. This is the most important error, because it would remove true ESVEA cases.
+2. Report how often it wrongly marks patients with **480 or more extra atrial beats per day**. This is the most important error, because it would move true ESVEA cases out of the main result.
 3. Fix the cut-off, and agree it with cardiology, before recruitment starts.
 
 **Limits:**
@@ -523,7 +547,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 |---|---|---|
 | **RO3, 3 or more valid days** | Cut-offs stay at 50% and 75%, but the result describes this higher-risk, older group | Report as feasibility in the enriched group, not in all stroke survivors |
 | **RO3, daily count and stability** | Likely to improve, because more participants have high counts | Report overall, and for a route score of 1 against 2 or more. Describe the two groups only, because they are small |
-| **Suspected AF** | Slightly more likely, because the group is older and has more atrial signs | Apply the rule in Section 6.7. Report how many were marked, and give the number left for each ESVEA analysis |
+| **Suspected AF** | Slightly more likely, because the group is older and has more atrial signs | Apply the rule in Section 6.7. Report how many were marked, and how many of them also have ESVEA in their AF-free time. Give the ESVEA proportion without them (main) and with them |
 | **RO3, ESVEA proportion** | Raised by design | **Never report as how common ESVEA is after stroke** |
 | **RO4b, watch against risk scores** | Most participants are aged 70 or over, so scores that rely on age will separate them less well | Report agreement only. Do not claim that the watch is better than the scores |
 | **RO4b, link with left atrial size** | Slightly distorted, because an enlarged atrium is one way to enter | Keep it descriptive. Repeat it without participants who entered only through Route B |
@@ -539,7 +563,7 @@ The decision is made once, before recruitment starts, and written in the protoco
 
 **Suspected AF during the watch week (add to Section 3.5):**
 
-> Atrial fibrillation is suspected when beat intervals recorded at rest are irregular in 11 consecutive 5-minute windows, each overlapping the last by half, which equals at least 30 minutes (Lubitz et al., 2022). The irregularity cut-off is set on labelled Icentia11k records, tested in patients not used to set it, and fixed before recruitment. Participants who meet this rule receive no ESVEA class, and the study doctor informs the treating team. Their wear and coverage data are kept. The rule marks suspected AF and is not a diagnosis. Recordings are not reviewed in real time, and participants are told this before consent.
+> Atrial fibrillation is suspected when beat intervals recorded at rest are irregular in 11 consecutive 5-minute windows, each overlapping the last by half, which equals at least 30 minutes (Lubitz et al., 2022). The irregularity cut-off is set on labelled Icentia11k records, tested in patients not used to set it, and fixed before recruitment. For participants who meet this rule, the irregular periods are removed and the ectopy count uses only the remaining time, if it meets the coverage rule, because ectopy can be measured between AF episodes (Weber-Krüger et al., 2013). They are reported as a separate group and are left out of the main ESVEA proportion. A second analysis includes them. The study doctor informs the treating team. The rule marks suspected AF and is not a diagnosis. Recordings are not reviewed in real time, and participants are told this before consent.
 
 **Route F (add to the eligibility text only if approved):**
 
@@ -603,6 +627,7 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - van Steijn, N., Roos, J., Somsen, G. A., Blok, S., Knops, R. E., Tulevski, I. I., & Winter, M. M. (2025). Is a single-lead smartwatch ECG capable of detecting a wider spectrum of arrhythmias in clinical practice? [Abstract]. *European Heart Journal, 46*(Suppl. 1), Article ehaf784.4478. https://doi.org/10.1093/eurheartj/ehaf784.4478 [Consensus](https://consensus.app/papers/details/w:eb232b0b-2ab1-4cdf-9e6f-a9c77af031e2/?utm_source=claude_desktop)
 - Vargova, E., Nemcova, A., Saclova, L., Smisek, R., Saleny, V., Sepsi, M., & Nováková, Z. (2026). *Effortless beat-level classification of PACs and PVCs in PPG signals* [Accepted abstract]. Computing in Cardiology 2026. https://cinc.org/2026/Program/accepted/166.html
 - Wasser, K., Uhe, T., Schäbitz, W.-R., Köhrmann, M., Dichgans, M., Brachmann, J., Laufs, U., Gelbrich, G., Petroff, D., Prettin, C., Michalski, D., Pelz, J., Kraft, A., Etgen, T., Soda, H., Bethke, F., Schellinger, P. D., Althaus, K., Hamann, G. F., . . . Hlavac, O. (2025). Baseline characteristics of patients with acute ischaemic stroke included in the randomised controlled Find-AF 2 trial. *Neurological Research and Practice, 7*(1). https://doi.org/10.1186/s42466-025-00399-8 [Consensus](https://consensus.app/papers/details/w:8230d023-f35d-444f-b125-222f65252d6c/?utm_source=claude_desktop)
+- Weber-Krüger, M., Gröschel, K., Mende, M., Seegers, J., Lahno, R., Haase, B., Niehaus, C.-F., Edelmann, F., Hasenfuß, G., Wachter, R., & Stahrenberg, R. (2013). Excessive supraventricular ectopic activity is indicative of paroxysmal atrial fibrillation in patients with cerebral ischemia. *PLoS ONE, 8*(6), Article e67602. https://doi.org/10.1371/journal.pone.0067602 [Consensus](https://consensus.app/papers/details/w:c31218ce-b29b-49f9-8c72-0fe5f62340f4/?utm_source=claude_desktop)
 - Weber-Krüger, M., Zapf, A., Protsenko, E., Liman, J., Hamann, G. F., Kermer, P., Wasser, K., Uphaus, T., Gröschel, S., Gröschel, K., & Wachter, R. (2026). Evaluation of predictors indicating paroxysmal atrial fibrillation in patients with acute ischemic strokes: The Find-AF randomised trial. *Neurological Research and Practice, 8*(1). https://doi.org/10.1186/s42466-026-00471-x [Consensus](https://consensus.app/papers/details/w:e59c76c2-0053-42ef-95c7-1afd7e9ea8d3/?utm_source=claude_desktop)
 - Wustmann, K., Kucera, J. P., Zanchi, A., Burow, A., Stuber, T., Chappuis, B., Diem, P., & Delacrétaz, E. (2008). Activation of electrical triggers of atrial fibrillation in hyperthyroidism. *The Journal of Clinical Endocrinology & Metabolism, 93*(6), 2104–2108. https://doi.org/10.1210/jc.2008-0092 [Consensus](https://consensus.app/papers/details/w:46aba1f2-68ee-4304-b2f4-2d73b0c3c097/?utm_source=claude_desktop)
 
@@ -629,3 +654,4 @@ Each entry links to its Consensus record, except the Malaysian good clinical pra
 - Inconclusive watch ECGs: [View these results in Consensus](https://consensus.app/quick/?q=smartwatch+single-lead+ECG+inconclusive+or+unclassified+recordings+atrial+fibrillation+detection+rate+premature+beats&utm_source=claude_desktop)
 - The 30-minute AF rule: [View these results in Consensus](https://consensus.app/quick/?q=irregular+rhythm+detection+rule+consecutive+5-minute+windows+30+minutes+photoplethysmography+atrial+fibrillation+positive+predictive+value&utm_source=claude_desktop)
 - AF against frequent extra beats: [View these results in Consensus](https://consensus.app/quick/?q=distinguish+atrial+fibrillation+from+frequent+premature+atrial+contractions+using+RR+or+inter-beat+interval+irregularity&utm_source=claude_desktop)
+- AF and extra atrial beats in the same patient: [View these results in Consensus](https://consensus.app/quick/?q=premature+atrial+contraction+burden+or+excessive+supraventricular+ectopic+activity+in+patients+with+paroxysmal+atrial+fibrillation+during+sinus+rhythm+compared+with+patients+without+AF&utm_source=claude_desktop)
