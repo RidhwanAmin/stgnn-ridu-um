@@ -106,9 +106,10 @@ Cardioembolic stroke is one type of ischaemic stroke (Section 2.1), in which a c
 
 1. **It conflicts with the "no known AF" rule.** Cardioembolic stroke is mainly caused by AF (Murphy & Werring, 2020). In one Indonesian hospital, 60% of patients with cardioembolic stroke had AF (Harris et al., 2018). This rests on very few patients, because only 2.1% of 235 were cardioembolic.
 2. **Hidden AF occurs in other types too.** AF was found in 6.27% of patients whose stroke was attributed to large or small vessel disease (Florentin et al., 2024).
-3. **Suspected cause did not predict AF** in Find-AF randomised, whereas atrial premature beats did (Weber-Krüger et al., 2026).
+3. **The stroke label is a poor guide to hidden AF.** In Find-AF randomised, the suspected cause did not predict AF, whereas atrial premature beats did (Weber-Krüger et al., 2026). This supports measuring the heartbeat in all ischaemic subtypes, rather than selecting patients by label.
 4. **The threshold comes from the broader group.** Only 12.5% of MonDAFIS patients had a cardioembolic cause (Haeusler et al., 2025). This is below the general figure of about 25%, probably because known AF was excluded.
 5. **Recruitment would be impractical.** About 17% of ischaemic strokes in a Singapore hospital were cardioembolic (calculated from Venketasubramanian, 2024). Finding 40 would need about 230 ischaemic stroke patients, before removing those with AF or who decline.
+6. **ESVEA and cardioembolic stroke do not always share the same source.** ESVEA arises in or near the atria. A cardioembolic stroke can also come from an infected heart valve, or from a clot that crosses a hole between the atria (Murphy & Werring, 2020). A cardioembolic label therefore does not show that the atria are diseased.
 
 ### 2.5 Why not haemorrhagic stroke
 
