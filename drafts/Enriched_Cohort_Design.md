@@ -78,7 +78,7 @@ ESVEA becomes more common with age. In Find-AF 2, all patients had an ischaemic 
 | **Diameter 45 mm or more** | The high-risk value in the consensus (Weber-Krüger et al., 2026) |
 | **One beat on a 12-lead ECG** | At 480 beats per day, a beat occurs about every 3 minutes, so a 10-second ECG would catch one only about 5% of the time. At 50 beats per day it is about 0.6%. In my simulation, about 90% of patients with a beat on the ECG had 480 or more per day at that time. In a meta-analysis, this finding was also linked to later AF (risk ratio 3.71; Berry-Noronha et al., 2023) |
 
-**A normal ECG does not rule out ESVEA.** In the simulation, one ECG caught only about 11% to 30% of patients with 480 or more beats per day. An ECG with no extra beat therefore never excludes a patient; the next step is checked instead. **No study was found that measured how well a beat on the ECG predicts ESVEA**, so Route C rests on this calculation.
+**A normal ECG does not rule out ESVEA.** In the simulation, one ECG caught only about 11% to 30% of patients with 480 or more beats per day. An ECG with no extra beat therefore never excludes a patient; the next step is checked instead. The ARCADIA authors also state that a beat on a 12-lead ECG "likely indicates a higher burden" of premature atrial beats, but they did not measure the daily count (Elias et al., 2025). **No study was found that measured how well a beat on the ECG predicts ESVEA**, so Route C rests on this calculation and that expert view.
 
 ### 4.2 Precedent for this design
 
@@ -149,7 +149,7 @@ ESVEA here means an average of 480 or more premature atrial beats per day.
 
 - **Route A:** 41% of patients with a recorded count reached 120 beats per day in Find-AF randomised (79 of 194).
 - **Route B:** 23% of those measured had a left atrial diameter of 45 mm or more (32 of 141). Both figures were calculated from Weber-Krüger et al. (2026).
-- **Route C:** 5% of patients without a Holter, which is an assumption. The simulation gave 3% to 8%. In ARCADIA, 85 of 1,015 patients (8%) had a premature atrial beat on the ECG, but all had signs of atrial disease (Elias et al., 2025).
+- **Route C:** 5% of patients without a Holter, which is an assumption. The simulation gave 3% to 8%. In ARCADIA, 85 of 1,015 patients (8%) had a premature atrial beat on the first adequate ECG after the stroke, but all had signs of atrial disease, so a lower share is expected at PPUM (Elias et al., 2025).
 - **Limits:** the registry includes all types of stroke and does not report how long each Holter lasted, so the first column is approximate.
 
 **If the national rates apply, about 60% of participants would enter through Route A or C**, so the target of 20 is realistic.
