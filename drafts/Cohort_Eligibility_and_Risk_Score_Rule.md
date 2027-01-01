@@ -219,7 +219,7 @@ If a limit were wanted to find more ESVEA, this evidence would point nearer to 6
 3. RO3 tests whether the watch works in stroke survivors. Leaving out younger patients would narrow that answer.
 4. It agrees with the proposal, which already says "adults" and argues against enriching for high-risk patients.
 
-**Cost to state:** younger participants will seldom have ESVEA, so they add feasibility data but little to RO4b. If supervisors prefer to enrich the sample, 60 is easier to defend than 50, and the proposal's statement on enrichment would then need to change. The full case is in `drafts/Enrichment_Decision_for_PPUM_Cohort.md`.
+**Cost to state:** younger participants will seldom have ESVEA, so they add feasibility data but little to RO4b. If supervisors prefer to enrich the sample, 60 is easier to defend than 50, and the proposal's statement on enrichment would then need to change. The enriched version of this cohort, with age 60 or over and an atrial sign required, is in `drafts/Enriched_Cohort_Design.md`.
 
 ### 5.2 Time since the event (I4)
 
