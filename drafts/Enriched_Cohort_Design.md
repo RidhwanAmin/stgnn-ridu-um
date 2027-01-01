@@ -282,9 +282,20 @@ Some Garmin watches have an ECG app. The wearer touches the metal ring with a th
 
 | App label | What it means for ESVEA | Effect on entry |
 |---|---|---|
-| **AFib** | Possible AF, which this study excludes | **Opens no route.** Pause enrolment. The study doctor reads the tracing. If AF is confirmed or cannot be ruled out, do not enrol, and refer |
+| **AFib** | The rhythm looked irregular to the app. This may be AF, or frequent extra beats. It is not a diagnosis | **Pauses entry. It does not exclude the patient by itself.** The study doctor reads the tracing, and the next table decides |
 | **Inconclusive** | Unclear. In one study of adults aged 65 or over, 67.2% of the inconclusive tracings that could be read showed repeated extra beats and 0.2% showed AF. Those tracings were taken during symptoms or after an irregular rhythm alert (van Steijn et al., 2025) | **Opens no route by itself, and excludes nobody.** The study doctor reads the tracing |
 | **Sinus rhythm** | Normal for those 30 seconds only. An extra beat may still be on the tracing | **Opens no route by itself.** The study doctor reads the tracing |
+
+**After an AFib label:**
+
+| What the study doctor sees | Decision |
+|---|---|
+| **Not AF, and one or more extra atrial beats** | **Route F opens.** Enrol |
+| **Not AF, but only ventricular beats, or a poor signal** | Route F does not open. Repeat a poor reading once |
+| **AF or atrial flutter** | Do not enrol (E3). Refer to the treating team |
+| **Cannot tell** | Wait, and refer to the treating team. If they rule out AF and an extra atrial beat is recorded, Route F or C opens |
+
+**Why the AFib label is not enough by itself:** it does not say which arrhythmia is present. True AF would make the watch count falsely high, and ventricular beats do not count towards ESVEA. AF found after a stroke may also change treatment, so it must be checked first.
 
 **How it works:**
 
